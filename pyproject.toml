@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lakeqa"
+version = "0.1.0"
+description = "Competition-oriented multimodal data-lake question answering"
+requires-python = ">=3.11"
+dependencies = [
+  "beautifulsoup4>=4.12",
+  "charset-normalizer>=3.3",
+  "duckdb>=1.1",
+  "faster-whisper>=1.2",
+  "openpyxl>=3.1",
+  "Pillow>=10",
+  "PyMuPDF>=1.24",
+  "pyarrow>=18",
+  "pypdf>=5",
+  "PyYAML>=6",
+  "requests>=2.32",
+]
+
+[project.scripts]
+lakeqa = "lakeqa.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["lakeqa*"]
+
+[tool.setuptools.package-data]
+lakeqa = ["config.yaml", "README.md"]

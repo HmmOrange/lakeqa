@@ -1,0 +1,16 @@
+id,answer_correct,evidence_correct,overall_correct,verdict,reason
+1,1,1,1,correct,Exact answer and required workbook match.
+2,0,0,0,incorrect,Returned insufficient data with no evidence instead of CDK12 and SMARCA4 with the three required sources.
+3,0,1,0,incorrect,Uses the correct source but omits the Sun Quan alliance and resistance to Cao Cao while adding unsupported sequencing around Hanzhong.
+4,0,1,0,incorrect,Collection evidence is correct but predicted 0 instead of 8.
+5,0,1,0,incorrect,Collection evidence is correct but predicted 1 instead of 3.
+6,0,0,0,incorrect,Wrong scholarship and wrong image; expected SHINNYO from scholarship1.png.
+7,1,1,1,correct,Exact correlation and required CSV match.
+8,0,0,0,incorrect,Fallback answer with no evidence; expected project 5 from the AXIOM PDF.
+9,1,1,1,correct,Insufficient-data answer and empty evidence match the reference.
+10,1,0,0,incorrect,Answer is substantially semantically correct but cites unrelated sources instead of the required chapter presentation.
+11,0,0,0,incorrect,Describes the photograph instead of identifying its file and omits ise.md from evidence.
+12,0,0,0,incorrect,Says both projects and covers only two sources although the question and reference require all three projects.
+13,1,1,1,correct,Exact option and required SQL source match.
+14,1,1,1,correct,Exact participant count; the wildcard evidence resolves to the required audio file.
+15,0,0,0,incorrect,Fallback answer with no evidence instead of the three airlines and topic_16 page collection.

@@ -1,0 +1,20 @@
+STT,Question,Groundtruth,Data Sources,Answer Type
+1,How many are the significant genes by acetylproteomics?,16,"[""biomedical/1-s2.0-S0092867420301070-mmc3.xlsx""]",exact_match
+2,Which protein sites are found to be hyperactivated in CNV-high endometroid samples and are targeted by FDA-approved drugs?,CDK12 and SMARCA4,"[""biomedical/1-s2.0-S0092867420301070-mmc1.xlsx"",""biomedical/1-s2.0-S0092867420301070-mmc6.xlsx"",""biomedical/hyperactivated.csv""]",llm_judge
+3,诸葛亮在“隆中对”中为刘备提出了怎样的战略规划？,诸葛亮建议刘备占据荆州和益州，联合孙权对抗曹操，等待时机再北伐中原。,"[""诸葛亮 - 维基百科，自由的百科全书.html""]",llm_judge
+4,"How many images in ""number_image"" contain exactly one digit?",8,"[""number_image/*""]",exact_match
+5,"How many images in ""number_image"" contain a blue digit?",3,"[""number_image/*""]",exact_match
+6,"Học bổng ngoài ngân sách nào của Đại học Quốc gia Hà Nội có số lượng suất trao nhiều nhất? Yêu cầu trả về duy nhất tên học bổng viết dưới dạng chữ hoa, không kèm theo tên quốc gia.",SHINNYO,"[""scholarship1.png""]",exact_match
+7,"Determine the correlation coefficient between the ""Limit"" and ""Balance"" columns in the Credit.csv file where ""correlation_value"" is the calculated Pearson correlation coefficient between ""Limit"" and ""Balance"", rounded to two decimal places.",0.86,"[""da-dev-tables/Credit.csv""]",exact_match
+8,"Project core nào của AXIOM - iSE có nhiều thành viên hiện tại nhất, không tính số SV mới? Yêu cầu chỉ trả về đúng số thứ tự của project được định nghĩa trong tài liệu. ",5,"[""iSE-AXIOM-Internal Intro.pdf""]",exact_match
+9,What city contained in both the southern and western hemispheres has the highest population?,Not enough data to answer.,[],llm_judge
+10,"Đối với môn học Kinh tế chính trị, nền kinh tế thị trường định hướng XHCN ở Việt Nam là gì?","Là nền kinh tế vận hành theo các quy luật của thị trường, đồng thời hướng tới từng bước xác lập xã hội dân giàu, nước mạnh, dân chủ, công bằng, văn minh; có sự điều tiết của Nhà nước, do Đảng Cộng sản Việt Nam lãnh đạo.","[""KTCT/2NewCh5 KTTTrXHCNsửa.ppt""]",llm_judge
+11,Cho tôi xem ảnh các thành viên của nhóm iSE đi hihihi,"Ảnh các thành viên của nhóm iSE nằm trong file ""definitely-100-percent-not-ise-members-image.png"".","[""ise.md"", ""definitely-100-percent-not-ise-members-image.png""]",llm_judge
+12,"Điểm chung chính trong cách các dự án thư viện thông minh, làm sạch sông Minh Hoa và NovaCare tạo ra tác động bền vững là gì?","Cả ba dự án đều không chỉ dùng công nghệ hay dữ liệu như công cụ hỗ trợ, mà còn kết hợp với sự tham gia của con người và cơ chế duy trì lâu dài. Công nghệ giúp vận hành hiệu quả hơn, còn con người, phản hồi và cập nhật định kỳ giúp tác động tiếp tục được duy trì sau triển khai.","[""01_smart_library_renovation.txt"",""02_river_cleanup_community_project.txt"",""04_ai_customer_support_startup.txt""]",llm_judge
+13,"Điểm trung bình môn Toán của lớp 10A1 là bao nhiêu? Hãy lựa chọn đáp án đúng trong các đáp án dưới đây
+A. 7.45  
+B. 7.50  
+C. 7.55  
+D. 7.60",C,"[""class_grades.sql""]",exact_match
+14,"Based on the audio meeting summary for the AI workshop for first-year students on March 22, 2026, what was the total number of workshop participants?",48,"[""workshop_03.22.m4a""]",exact_match
+15,Các hãng hàng không xuất hiện trong báo cáo nghiên cứu tài chính ngành hàng không của Việt Nam là gì?,"Vietnam Airlines, Vietjet Air và Bamboo Airways","[""topic_16_page-*.jpg""]",llm_judge

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.lakeqa/
+.venv/
+submission.csv
+lakeqa/config.yaml
+*.tmp
+*.lakeqa-*
+.codegraph
+.agents
+Data-Lake/

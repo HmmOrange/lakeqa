@@ -1,0 +1,2 @@
+[console_scripts]
+lakeqa = lakeqa.cli:main
