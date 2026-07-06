@@ -1,0 +1,12 @@
+{
+  "files": 83,
+  "units": 1653,
+  "embedded_units": 1653,
+  "workdir": ".lakeqa",
+  "modalities": {
+    "audio": 1,
+    "document": 19,
+    "image": 41,
+    "table": 22
+  }
+}

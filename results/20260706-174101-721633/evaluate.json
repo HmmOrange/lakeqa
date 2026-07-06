@@ -1,0 +1,97 @@
+{
+  "has_groundtruth": true,
+  "rows": 15,
+  "exact_match": 0.3333333333333333,
+  "judged": [
+    {
+      "id": "1",
+      "prediction": "16",
+      "groundtruth": "16",
+      "exact": true
+    },
+    {
+      "id": "2",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "CDK12 and SMARCA4",
+      "exact": false
+    },
+    {
+      "id": "3",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "诸葛亮建议刘备占据荆州和益州，联合孙权对抗曹操，等待时机再北伐中原。",
+      "exact": false
+    },
+    {
+      "id": "4",
+      "prediction": "7",
+      "groundtruth": "8",
+      "exact": false
+    },
+    {
+      "id": "5",
+      "prediction": "3",
+      "groundtruth": "3",
+      "exact": true
+    },
+    {
+      "id": "6",
+      "prediction": "HỌC BỔNG ICCR 2026‑2027",
+      "groundtruth": "SHINNYO",
+      "exact": false
+    },
+    {
+      "id": "7",
+      "prediction": "0.86",
+      "groundtruth": "0.86",
+      "exact": true
+    },
+    {
+      "id": "8",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "5",
+      "exact": false
+    },
+    {
+      "id": "9",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "Not enough data to answer.",
+      "exact": true
+    },
+    {
+      "id": "10",
+      "prediction": "Nền kinh tế thị trường định hướng XHCN ở Việt Nam là nền kinh tế thị trường được **hướng dẫn, điều tiết và quản lý bởi nhà nước theo hướng xây dựng xã hội chủ nghĩa**. Nó bao gồm nhiều thành phần kinh tế (nước, tập thể, tư nhân), trong đó nhà nước giữ vai trò điều tiết, định hướng, bảo đảm ổn định kinh tế‑xã hội, tạo khung pháp luật và khắc phục mặt tiêu cực của cơ chế thị trường, hướng tới công bằng, nâng cao đời sống nhân dân, phát triển công nghiệp, hiện đại hóa và hội nhập quốc tế.",
+      "groundtruth": "Là nền kinh tế vận hành theo các quy luật của thị trường, đồng thời hướng tới từng bước xác lập xã hội dân giàu, nước mạnh, dân chủ, công bằng, văn minh; có sự điều tiết của Nhà nước, do Đảng Cộng sản Việt Nam lãnh đạo.",
+      "exact": false
+    },
+    {
+      "id": "11",
+      "prediction": "The photo shows a large group of about 40‑50 young adults posing outdoors in front of a building with a thatched roof. Some people are standing in the back, while others are kneeling or sitting in the front. They are wearing casual clothes (t‑shirts, polo shirts, jackets) and making hand gestures such as thumbs‑up or peace signs. On the right side of the group are several stacked cardboard boxes, one of which is labeled “VinaTissue,” and a large light‑blue plastic container. A red and white box with the text “Sinh Nhà” is also visible. The ground in the foreground is paved with a decorative tile pattern featuring green and brown geometric designs.",
+      "groundtruth": "Ảnh các thành viên của nhóm iSE nằm trong file \"definitely-100-percent-not-ise-members-image.png\".",
+      "exact": false
+    },
+    {
+      "id": "12",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "Cả ba dự án đều không chỉ dùng công nghệ hay dữ liệu như công cụ hỗ trợ, mà còn kết hợp với sự tham gia của con người và cơ chế duy trì lâu dài. Công nghệ giúp vận hành hiệu quả hơn, còn con người, phản hồi và cập nhật định kỳ giúp tác động tiếp tục được duy trì sau triển khai.",
+      "exact": false
+    },
+    {
+      "id": "13",
+      "prediction": "7.55",
+      "groundtruth": "C",
+      "exact": false
+    },
+    {
+      "id": "14",
+      "prediction": "48",
+      "groundtruth": "48",
+      "exact": true
+    },
+    {
+      "id": "15",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "Vietnam Airlines, Vietjet Air và Bamboo Airways",
+      "exact": false
+    }
+  ]
+}

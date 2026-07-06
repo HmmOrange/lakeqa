@@ -1,6 +1,3 @@
-"""Candidate retrieval and file-group expansion."""
+from .search import retrieve, select_useful_evidences
 
-from .search import Retriever
-
-__all__ = ["Retriever"]
-
+__all__ = ["retrieve", "select_useful_evidences"]

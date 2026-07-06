@@ -1,0 +1,8 @@
+STT,Question,Groundtruth,Data Sources,Answer Type
+13,"Điểm trung bình môn Toán của lớp 10A1 là bao nhiêu? Hãy lựa chọn đáp án đúng trong các đáp án dưới đây
+A. 7.45  
+B. 7.50  
+C. 7.55  
+D. 7.60",C,"[""class_grades.sql""]",exact_match
+14,"Based on the audio meeting summary for the AI workshop for first-year students on March 22, 2026, what was the total number of workshop participants?",48,"[""workshop_03.22.m4a""]",exact_match
+15,Các hãng hàng không xuất hiện trong báo cáo nghiên cứu tài chính ngành hàng không của Việt Nam là gì?,"Vietnam Airlines, Vietjet Air và Bamboo Airways","[""topic_16_page-*.jpg""]",llm_judge

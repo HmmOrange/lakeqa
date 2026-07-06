@@ -3,236 +3,243 @@ from __future__ import annotations
 import json
 import math
 import re
-from pathlib import PurePosixPath
-from typing import Iterable
+from collections import Counter
+from pathlib import Path
+from typing import Any
 
-from ..contracts import Candidate
-from ..indexing.catalog import Catalog
-from ..indexing.text import repair_mojibake
-from .groups import explicit_group
-
-
-def _tokens(value: str) -> set[str]:
-    return {
-        token
-        for token in re.findall(r"[^\W_]+", repair_mojibake(value).casefold(), re.UNICODE)
-        if len(token) >= 2
-    }
+from ..indexing.catalog import load_units
+from ..indexing.embeddings import EmbeddingClient, load_embeddings
+from ..indexing.units import EvidenceUnit, units_for_record
+from ..model_client import ModelClient
+from ..models import Evidence, FileRecord
+from ..text import normalize_text, tokens
 
 
-QUERY_STOPWORDS = {
-    "a", "an", "and", "are", "as", "at", "be", "by", "for", "from", "how", "in", "is",
-    "it", "of", "on", "or", "that", "the", "to", "what", "which", "with",
-    "bao", "các", "có", "của", "dạng", "dưới", "gì", "kèm", "là", "lượng", "nào",
-    "nhiều", "nhất", "số", "theo", "trả", "trong", "và", "về", "viết", "yêu", "cầu",
-}
+def _record_text(record: FileRecord, workdir: Path) -> str:
+    parts = [record.path.replace("/", " ")]
+    if record.extracted_text_path:
+        path = workdir / record.extracted_text_path
+        if path.exists():
+            parts.append(path.read_text(encoding="utf-8", errors="ignore")[:200_000])
+    return "\n".join(parts)
 
 
-def _query_tokens(value: str) -> set[str]:
-    return _tokens(value) - QUERY_STOPWORDS
+def _cosine(left: list[float], right: list[float]) -> float:
+    dot = sum(a * b for a, b in zip(left, right, strict=False))
+    left_norm = math.sqrt(sum(a * a for a in left))
+    right_norm = math.sqrt(sum(b * b for b in right))
+    if not left_norm or not right_norm:
+        return 0.0
+    return dot / (left_norm * right_norm)
 
 
-def _chunks(value: str, size: int = 900, overlap: int = 180) -> list[str]:
-    compact = re.sub(r"[ \t]+", " ", value).strip()
-    chunks: list[str] = []
-    for paragraph in re.split(r"\n\s*\n", compact):
-        paragraph = paragraph.strip()
-        if not paragraph:
-            continue
-        if len(paragraph) <= size:
-            chunks.append(paragraph)
-            continue
-        start = 0
-        while start < len(paragraph):
-            end = min(start + size, len(paragraph))
-            if end < len(paragraph):
-                boundary = paragraph.rfind(". ", start, end)
-                if boundary > start + size // 2:
-                    end = boundary + 1
-            chunks.append(paragraph[start:end].strip())
-            if end == len(paragraph):
-                break
-            start = max(start + 1, end - overlap)
-    return chunks
+def _fallback_units(records: list[FileRecord], workdir: Path) -> list[EvidenceUnit]:
+    units: list[EvidenceUnit] = []
+    for record in records:
+        units.extend(units_for_record(record, _record_text(record, workdir)))
+    return units
 
 
-class Retriever:
-    def __init__(self, catalog: Catalog):
-        self.catalog = catalog
+def retrieve(
+    question: str,
+    records: list[FileRecord],
+    workdir: Path,
+    top_k: int = 8,
+    config: dict[str, Any] | None = None,
+) -> list[Evidence]:
+    config = config or {}
+    record_by_path = {record.path: record for record in records}
+    units = load_units(workdir) or _fallback_units(records, workdir)
+    units = [unit for unit in units if unit.path in record_by_path and unit.content.strip()]
+    q_norm = normalize_text(question)
+    explicit_terms = [
+        normalize_text(next(item for item in phrase if item))
+        for phrase in re.findall(r'"([^"]+)"|“([^”]+)”', question)
+    ]
+    collection = _explicit_collection(explicit_terms, records)
+    if collection:
+        collection_limit = int(config.get("retrieval", {}).get("explicit_collection_limit", 80))
+        return [
+            Evidence(
+                record,
+                1000.0,
+                ("explicit-collection",),
+                None,
+                record.path.replace("/", " "),
+                {"kind": "file", "modality": record.modality},
+            )
+            for record in collection[:collection_limit]
+        ]
+    q_tokens = [tok for tok in tokens(question) if len(tok) > 1]
+    q_counts = Counter(q_tokens)
+    unit_counts: dict[str, Counter[str]] = {}
+    df: Counter[str] = Counter()
+    for unit in units:
+        counts = Counter(tokens(unit.content))
+        unit_counts[unit.id] = counts
+        df.update(set(counts))
 
-    def retrieve(
-        self,
-        question: str,
-        top_k: int = 8,
-        vector_hits: list[tuple[str, float]] | None = None,
-    ) -> list[Candidate]:
-        question_tokens = _tokens(question)
-        scores: dict[str, float] = {}
-        best_units: dict[str, dict] = {}
-        folded = repair_mojibake(question).casefold().replace("\\", "/")
+    query_embedding = None
+    stored_embeddings = load_embeddings(workdir / "index")
+    if stored_embeddings:
+        embedded = EmbeddingClient(config).embed([question])
+        if embedded and len(embedded) == 1:
+            query_embedding = embedded[0]
 
-        for item in self.catalog.list_files():
-            path = item["path"]
-            path_folded = path.casefold()
-            basename = PurePosixPath(path).name.casefold()
-            path_tokens = _tokens(path.replace("/", " ").replace("-", " "))
-            score = len(question_tokens & path_tokens) * 1.5
-            if basename and basename in folded:
-                score += 1000
-            if path_folded in folded:
-                score += 1200
-            parent = str(PurePosixPath(path).parent).casefold()
-            if parent not in {"", "."} and parent in folded:
-                score += 8
-            metadata_text = json.dumps(item["metadata"], ensure_ascii=False, default=str)
-            score += len(question_tokens & _tokens(metadata_text)) * 0.35
-            if score > 0:
-                scores[path] = score
-
-        fts_seen: set[str] = set()
-        for hit in self.catalog.search_units(question, limit=max(50, top_k * 8)):
-            rank = float(hit.get("rank", 0.0) or 0.0)
-            lexical = 5.0 + max(0.0, min(8.0, -rank))
-            path = hit["path"]
-            if lexical > scores.get(path, 0.0):
-                best_units[path] = hit
-            if path not in fts_seen:
-                scores[path] = scores.get(path, 0.0) + lexical
-                fts_seen.add(path)
-
-        group = explicit_group(question, self.catalog)
-        if group:
-            _, members = group
-            for path in members:
-                scores[path] = scores.get(path, 0.0) + 20
-
-        for path, similarity in vector_hits or []:
-            scores[path] = scores.get(path, 0.0) + max(0.0, similarity) * 25
-
-        ranked = sorted(scores.items(), key=lambda item: (-item[1], item[0]))[:top_k]
-        candidates: list[Candidate] = []
-        for path, score in ranked:
-            file_record = self.catalog.get_file(path) or {}
-            unit = best_units.get(path, {})
-            candidates.append(
-                Candidate(
-                    path=path,
-                    score=score,
-                    locator=unit.get("locator", ""),
-                    kind=unit.get("kind", file_record.get("modality", "file")),
-                    content=unit.get("content", "")[:8000],
-                    metadata=file_record,
+    n = max(len(units), 1)
+    scored: list[tuple[Evidence, str]] = []
+    for unit in units:
+        record = record_by_path[unit.path]
+        score = 0.0
+        reasons: list[str] = []
+        path_norm = normalize_text(record.path)
+        folder_parts = path_norm.replace("\\", "/").split("/")
+        for part in folder_parts:
+            if part and part in q_norm:
+                score += 25.0
+                reasons.append(f"path:{part}")
+        path_words = set(tokens(record.path.replace("/", " ")))
+        stem_words = set(tokens(Path(record.path).stem))
+        matched = stem_words & set(q_tokens)
+        if matched:
+            score += 8.0 * len(matched)
+            reasons.append("filename")
+        substring_hits = [word for word in path_words if len(word) >= 3 and word in q_norm]
+        if substring_hits:
+            score += 10.0 * len(substring_hits)
+            reasons.append("path-token")
+        initialism = "".join(tok[0] for tok in q_tokens if tok and tok[0].isalpha())
+        if len(initialism) >= 3 and initialism in path_norm.replace("-", "").replace("_", ""):
+            score += 35.0
+            reasons.append("initialism")
+        for phrase in re.findall(r'"([^"]+)"|“([^”]+)”', question):
+            term = normalize_text(next(item for item in phrase if item))
+            if term and term in path_norm:
+                score += 50.0
+                reasons.append(f"quoted:{term}")
+        tfidf = 0.0
+        counts = unit_counts[unit.id]
+        for tok, qtf in q_counts.items():
+            if tok in counts:
+                tfidf += (math.log((n + 1) / (df[tok] + 1)) + 1) * qtf
+        if tfidf:
+            score += tfidf
+            reasons.append("tfidf")
+        if query_embedding and unit.id in stored_embeddings:
+            similarity = _cosine(query_embedding, stored_embeddings[unit.id])
+            if similarity > 0:
+                score += similarity * 30.0
+                reasons.append("embedding")
+        if score > 0:
+            scored.append(
+                (
+                    Evidence(
+                        record,
+                        score,
+                        tuple(dict.fromkeys(reasons)),
+                        unit.id,
+                        unit.content,
+                        {"kind": unit.kind, **unit.metadata},
+                    ),
+                    unit.kind,
                 )
             )
-        return candidates
 
-    def collection_for(self, question: str) -> tuple[str, list[str]] | None:
-        return explicit_group(question, self.catalog)
+    scored.sort(key=lambda item: (-item[0].score, item[0].record.path, item[0].unit_id or ""))
+    selected: list[Evidence] = []
+    per_file: Counter[str] = Counter()
+    per_file_limit = int(config.get("retrieval", {}).get("per_file_units", 3))
+    for evidence, _kind in scored:
+        if per_file[evidence.record.path] >= per_file_limit:
+            continue
+        selected.append(evidence)
+        per_file[evidence.record.path] += 1
+        if len(selected) >= top_k:
+            break
+    protected = [item for item in selected if any(reason.startswith("quoted:") for reason in item.reasons)]
+    if len(protected) > top_k:
+        return protected
+    return selected
 
-    def planner_catalog(self, max_files: int = 500) -> str:
-        files = self.catalog.list_files()[:max_files]
-        groups = self.catalog.groups()
-        lines = ["FILES:"]
-        for item in files:
-            meta = item["metadata"]
-            summary = ""
-            if item["modality"] == "table":
-                sheet_names = [sheet.get("name", "") for sheet in meta.get("sheets", [])]
-                summary = (
-                    f" sheets={sheet_names or meta.get('sheet_count', '')} "
-                    f"columns={meta.get('columns', '')}"
-                )
-            elif item["modality"] == "document":
-                summary = f" pages={meta.get('pages', '')} title={meta.get('title', '')}"
-            lines.append(f"- {item['path']} [{item['modality']}/{item['status']}]{summary}")
-        if groups:
-            lines.append("GROUPS:")
-            for key, members in groups.items():
-                lines.append(f"- {key}: {len(members)} files")
-        return "\n".join(lines)
 
-    def context(self, candidates: Iterable[Candidate], max_chars: int) -> str:
-        blocks: list[str] = []
-        used = 0
-        for candidate in candidates:
-            units = self.catalog.get_units(candidate.path, limit=50)
-            text = "\n".join(
-                f"[{unit['locator']}] {unit['content']}" for unit in units if unit["content"]
-            )
-            block = f"SOURCE: {candidate.path}\n{text}"
-            if used + len(block) > max_chars:
-                block = block[: max(0, max_chars - used)]
-            if block:
-                blocks.append(block)
-                used += len(block)
-            if used >= max_chars:
-                break
-        return "\n\n".join(blocks)
+def select_useful_evidences(
+    question: str,
+    answer: str,
+    evidences: list[Evidence],
+    config: dict[str, Any],
+) -> list[Evidence]:
+    if not evidences or answer == "Not enough data to answer.":
+        return []
+    client = ModelClient(config, "text")
+    if not client.available:
+        return evidences
 
-    def focused_context(
-        self,
-        question: str,
-        candidates: Iterable[Candidate],
-        max_chars: int,
-        per_file: int = 12,
-    ) -> str:
-        candidates = list(candidates)
-        question_tokens = _query_tokens(question)
-        snippets: list[tuple[str, str, str, set[str], float]] = []
-        for candidate in candidates:
-            units = self.catalog.get_units(candidate.path, limit=1000)
-            content_units = [unit for unit in units if unit["kind"] != "retrieval_summary"]
-            for unit in content_units or units:
-                for snippet in _chunks(unit["content"]):
-                    snippet_tokens = _tokens(snippet)
-                    overlap = len(question_tokens & snippet_tokens)
-                    if not overlap:
-                        continue
-                    snippets.append(
-                        (candidate.path, unit["locator"], snippet, snippet_tokens, candidate.score)
-                    )
+    max_chars = int(config.get("retrieval", {}).get("max_context_chars", 12_000))
+    items: list[str] = []
+    used = 0
+    for index, evidence in enumerate(evidences):
+        content = evidence.content.strip() or evidence.record.path.replace("/", " ")
+        piece = f"E{index}\nPATH: {evidence.record.path}\nCONTENT: {content}\n"
+        remaining = max_chars - used
+        if remaining <= 0:
+            break
+        items.append(piece[:remaining])
+        used += len(items[-1])
 
-        if not snippets:
-            return self.context(candidates, max_chars)
+    reply = client.chat(
+        [
+            {
+                "role": "system",
+                "content": (
+                    "Select only the evidence that directly supports the answer. "
+                    "Return JSON only as {\"evidence_ids\": [\"E0\", ...]}. "
+                    "Use only listed IDs. Return an empty list when the answer has no support."
+                ),
+            },
+            {
+                "role": "user",
+                "content": (
+                    f"Question:\n{question}\n\nAnswer:\n{answer}\n\n"
+                    "Candidate evidence:\n" + "\n".join(items)
+                ),
+            },
+        ],
+        timeout=int(config.get("decomposition", {}).get("timeout_seconds", 90)),
+    )
+    selected_ids = _selected_evidence_ids(reply)
+    if selected_ids is None:
+        return evidences
+    selected: list[Evidence] = []
+    for item in selected_ids:
+        if not re.fullmatch(r"E\d+", item):
+            continue
+        index = int(item[1:])
+        if index < len(evidences) and evidences[index] not in selected:
+            selected.append(evidences[index])
+    return selected if selected or not selected_ids else evidences
 
-        document_frequency = {
-            token: sum(token in snippet_tokens for _, _, _, snippet_tokens, _ in snippets)
-            for token in question_tokens
-        }
-        ranked: list[tuple[float, str, str, str]] = []
-        for path, locator, snippet, snippet_tokens, candidate_score in snippets:
-            matched = question_tokens & snippet_tokens
-            relevance = sum(
-                math.log((len(snippets) + 1) / (document_frequency[token] + 1)) + 1
-                for token in matched
-            )
-            density = len(matched) / max(1, len(snippet_tokens))
-            quality = 0.1 if any(len(token) > 50 for token in snippet_tokens) else 1.0
-            ranked.append(
-                ((relevance + density) * quality + candidate_score * 0.001, path, locator, snippet)
-            )
 
-        selected: list[tuple[float, str, str, str]] = []
-        per_path: dict[str, int] = {}
-        ranked.sort(key=lambda row: (-row[0], row[1], row[2]))
-        minimum_score = ranked[0][0] * 0.25
-        for item in ranked:
-            if item[0] < minimum_score:
-                break
-            path = item[1]
-            if per_path.get(path, 0) >= per_file:
-                continue
-            selected.append(item)
-            per_path[path] = per_path.get(path, 0) + 1
+def _selected_evidence_ids(reply: str | None) -> list[str] | None:
+    if not reply:
+        return None
+    match = re.search(r"\{.*\}", reply, flags=re.DOTALL)
+    if not match:
+        return None
+    try:
+        payload = json.loads(match.group(0))
+    except json.JSONDecodeError:
+        return None
+    selected = payload.get("evidence_ids") if isinstance(payload, dict) else None
+    if not isinstance(selected, list) or not all(isinstance(item, str) for item in selected):
+        return None
+    return selected
 
-        blocks: list[str] = []
-        used = 0
-        for _, path, locator, snippet in selected:
-            block = f"SOURCE: {path}\n[{locator}] {snippet}"
-            remaining = max_chars - used
-            if remaining <= 0:
-                break
-            block = block[:remaining]
-            blocks.append(block)
-            used += len(block)
-        return "\n\n".join(blocks)
+
+def _explicit_collection(terms: list[str], records: list[FileRecord]) -> list[FileRecord]:
+    for term in terms:
+        if not term:
+            continue
+        matches = [record for record in records if term in normalize_text(record.path)]
+        if len(matches) > 1:
+            return sorted(matches, key=lambda record: record.path)
+    return []

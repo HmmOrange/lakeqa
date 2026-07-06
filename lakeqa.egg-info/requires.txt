@@ -9,3 +9,4 @@ pyarrow>=18
 pypdf>=5
 PyYAML>=6
 requests>=2.32
+tqdm>=4.66

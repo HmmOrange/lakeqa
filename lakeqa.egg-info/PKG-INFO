@@ -14,3 +14,4 @@ Requires-Dist: pyarrow>=18
 Requires-Dist: pypdf>=5
 Requires-Dist: PyYAML>=6
 Requires-Dist: requests>=2.32
+Requires-Dist: tqdm>=4.66

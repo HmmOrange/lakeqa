@@ -1,6 +1,3 @@
-"""Incremental, loss-aware data-lake indexing."""
+from .catalog import build_index, load_index, load_units
 
-from .catalog import Catalog, IngestReport
-
-__all__ = ["Catalog", "IngestReport"]
-
+__all__ = ["build_index", "load_index", "load_units"]

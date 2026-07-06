@@ -1,0 +1,69 @@
+step: Installing LakeQA
+command: C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Scripts\python.exe -m pip install -e .
+returncode: 0
+
+stdout:
+Obtaining file:///C:/Users/ADMIN/Documents/Data-Lake-20260622T160416Z-3-001
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Requirement already satisfied: beautifulsoup4>=4.12 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from lakeqa==0.1.0) (4.15.0)
+Requirement already satisfied: charset-normalizer>=3.3 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from lakeqa==0.1.0) (3.4.7)
+Requirement already satisfied: duckdb>=1.1 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from lakeqa==0.1.0) (1.5.4)
+Requirement already satisfied: faster-whisper>=1.2 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from lakeqa==0.1.0) (1.2.1)
+Requirement already satisfied: openpyxl>=3.1 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from lakeqa==0.1.0) (3.1.5)
+Requirement already satisfied: Pillow>=10 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from lakeqa==0.1.0) (12.3.0)
+Requirement already satisfied: PyMuPDF>=1.24 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from lakeqa==0.1.0) (1.28.0)
+Requirement already satisfied: pyarrow>=18 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from lakeqa==0.1.0) (24.0.0)
+Requirement already satisfied: pypdf>=5 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from lakeqa==0.1.0) (6.14.2)
+Requirement already satisfied: PyYAML>=6 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from lakeqa==0.1.0) (6.0.3)
+Requirement already satisfied: requests>=2.32 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from lakeqa==0.1.0) (2.34.2)
+Requirement already satisfied: tqdm>=4.66 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from lakeqa==0.1.0) (4.68.3)
+Requirement already satisfied: soupsieve>=1.6.1 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from beautifulsoup4>=4.12->lakeqa==0.1.0) (2.8.4)
+Requirement already satisfied: typing-extensions>=4.0.0 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from beautifulsoup4>=4.12->lakeqa==0.1.0) (4.16.0)
+Requirement already satisfied: ctranslate2<5,>=4.0 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from faster-whisper>=1.2->lakeqa==0.1.0) (4.8.1)
+Requirement already satisfied: huggingface-hub>=0.21 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from faster-whisper>=1.2->lakeqa==0.1.0) (1.22.0)
+Requirement already satisfied: tokenizers<1,>=0.13 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from faster-whisper>=1.2->lakeqa==0.1.0) (0.23.1)
+Requirement already satisfied: onnxruntime<2,>=1.14 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from faster-whisper>=1.2->lakeqa==0.1.0) (1.27.0)
+Requirement already satisfied: av>=11 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from faster-whisper>=1.2->lakeqa==0.1.0) (18.0.0)
+Requirement already satisfied: et-xmlfile in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from openpyxl>=3.1->lakeqa==0.1.0) (2.0.0)
+Requirement already satisfied: idna<4,>=2.5 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from requests>=2.32->lakeqa==0.1.0) (3.18)
+Requirement already satisfied: urllib3<3,>=1.26 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from requests>=2.32->lakeqa==0.1.0) (2.7.0)
+Requirement already satisfied: certifi>=2023.5.7 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from requests>=2.32->lakeqa==0.1.0) (2026.6.17)
+Requirement already satisfied: colorama in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from tqdm>=4.66->lakeqa==0.1.0) (0.4.6)
+Requirement already satisfied: setuptools in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from ctranslate2<5,>=4.0->faster-whisper>=1.2->lakeqa==0.1.0) (83.0.0)
+Requirement already satisfied: numpy in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from ctranslate2<5,>=4.0->faster-whisper>=1.2->lakeqa==0.1.0) (2.5.1)
+Requirement already satisfied: click<9.0.0,>=8.4.2 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from huggingface-hub>=0.21->faster-whisper>=1.2->lakeqa==0.1.0) (8.4.2)
+Requirement already satisfied: filelock>=3.10.0 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from huggingface-hub>=0.21->faster-whisper>=1.2->lakeqa==0.1.0) (3.29.5)
+Requirement already satisfied: fsspec>=2023.5.0 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from huggingface-hub>=0.21->faster-whisper>=1.2->lakeqa==0.1.0) (2026.6.0)
+Requirement already satisfied: hf-xet<2.0.0,>=1.5.1 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from huggingface-hub>=0.21->faster-whisper>=1.2->lakeqa==0.1.0) (1.5.1)
+Requirement already satisfied: httpx<1,>=0.23.0 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from huggingface-hub>=0.21->faster-whisper>=1.2->lakeqa==0.1.0) (0.28.1)
+Requirement already satisfied: packaging>=20.9 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from huggingface-hub>=0.21->faster-whisper>=1.2->lakeqa==0.1.0) (26.2)
+Requirement already satisfied: flatbuffers in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from onnxruntime<2,>=1.14->faster-whisper>=1.2->lakeqa==0.1.0) (25.12.19)
+Requirement already satisfied: protobuf>=4.25.8 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from onnxruntime<2,>=1.14->faster-whisper>=1.2->lakeqa==0.1.0) (7.35.1)
+Requirement already satisfied: anyio in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from httpx<1,>=0.23.0->huggingface-hub>=0.21->faster-whisper>=1.2->lakeqa==0.1.0) (4.14.1)
+Requirement already satisfied: httpcore==1.* in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from httpx<1,>=0.23.0->huggingface-hub>=0.21->faster-whisper>=1.2->lakeqa==0.1.0) (1.0.9)
+Requirement already satisfied: h11>=0.16 in c:\users\admin\documents\data-lake-20260622t160416z-3-001\.venv\lib\site-packages (from httpcore==1.*->httpx<1,>=0.23.0->huggingface-hub>=0.21->faster-whisper>=1.2->lakeqa==0.1.0) (0.16.0)
+Building wheels for collected packages: lakeqa
+  Building editable for lakeqa (pyproject.toml): started
+  Building editable for lakeqa (pyproject.toml): finished with status 'done'
+  Created wheel for lakeqa: filename=lakeqa-0.1.0-0.editable-py3-none-any.whl size=3090 sha256=1f33d6a3ec7978e05df893d793b6e93f6fef274720fcf04ab2a3bc5073b4deb0
+  Stored in directory: C:\Users\ADMIN\AppData\Local\Temp\pip-ephem-wheel-cache-t0wf4bl0\wheels\3d\df\48\2161846205a470925574ec94eac70d79698760f6fe798ff2b3
+Successfully built lakeqa
+Installing collected packages: lakeqa
+  Attempting uninstall: lakeqa
+    Found existing installation: lakeqa 0.1.0
+    Uninstalling lakeqa-0.1.0:
+      Successfully uninstalled lakeqa-0.1.0
+Successfully installed lakeqa-0.1.0
+
+
+stderr:
+
+[notice] A new release of pip is available: 24.0 -> 26.1.2
+[notice] To update, run: C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Scripts\python.exe -m pip install --upgrade pip

@@ -1,0 +1,32 @@
+step: Indexing data lake
+command: C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Scripts\python.exe -m lakeqa ingest --lake Data-Lake --workdir .lakeqa --config lakeqa/config.yaml
+returncode: 0
+
+stdout:
+{
+  "files": 83,
+  "units": 1653,
+  "embedded_units": 1653,
+  "workdir": ".lakeqa",
+  "modalities": {
+    "audio": 1,
+    "document": 19,
+    "image": 41,
+    "table": 22
+  }
+}
+
+
+stderr:
+
+Indexing files:   0%|          | 0/83 [00:00<?, ?item/s]
+Indexing files:  14%|█▍        | 12/83 [00:00<00:00, 71.21item/s]C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Lib\site-packages\openpyxl\worksheet\_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+
+Indexing files:  24%|██▍       | 20/83 [00:01<00:06, 10.37item/s]
+Indexing files:  35%|███▍      | 29/83 [00:01<00:03, 16.92item/s]
+Indexing files:  42%|████▏     | 35/83 [00:02<00:02, 16.68item/s]
+Indexing files:  48%|████▊     | 40/83 [00:02<00:02, 15.13item/s]
+Indexing files:  96%|█████████▋| 80/83 [00:05<00:00, 13.28item/s]
+Indexing files: 100%|██████████| 83/83 [00:05<00:00, 13.35item/s]
+Indexing files: 100%|██████████| 83/83 [00:05<00:00, 14.13item/s]

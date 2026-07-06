@@ -1,0 +1,2 @@
+STT,Question,Groundtruth,Data Sources,Answer Type
+14,"Based on the audio meeting summary for the AI workshop for first-year students on March 22, 2026, what was the total number of workshop participants?",48,"[""workshop_03.22.m4a""]",exact_match

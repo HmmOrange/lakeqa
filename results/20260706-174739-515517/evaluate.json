@@ -1,0 +1,97 @@
+{
+  "has_groundtruth": true,
+  "rows": 15,
+  "exact_match": 0.26666666666666666,
+  "judged": [
+    {
+      "id": "1",
+      "prediction": "16",
+      "groundtruth": "16",
+      "exact": true
+    },
+    {
+      "id": "2",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "CDK12 and SMARCA4",
+      "exact": false
+    },
+    {
+      "id": "3",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "诸葛亮建议刘备占据荆州和益州，联合孙权对抗曹操，等待时机再北伐中原。",
+      "exact": false
+    },
+    {
+      "id": "4",
+      "prediction": "7",
+      "groundtruth": "8",
+      "exact": false
+    },
+    {
+      "id": "5",
+      "prediction": "2",
+      "groundtruth": "3",
+      "exact": false
+    },
+    {
+      "id": "6",
+      "prediction": "HỌC BỔNG ICCR",
+      "groundtruth": "SHINNYO",
+      "exact": false
+    },
+    {
+      "id": "7",
+      "prediction": "0.86",
+      "groundtruth": "0.86",
+      "exact": true
+    },
+    {
+      "id": "8",
+      "prediction": "6",
+      "groundtruth": "5",
+      "exact": false
+    },
+    {
+      "id": "9",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "Not enough data to answer.",
+      "exact": true
+    },
+    {
+      "id": "10",
+      "prediction": "Nền kinh tế thị trường định hướng XHCN ở Việt Nam là **nền kinh tế thị trường xã hội chủ nghĩa**.",
+      "groundtruth": "Là nền kinh tế vận hành theo các quy luật của thị trường, đồng thời hướng tới từng bước xác lập xã hội dân giàu, nước mạnh, dân chủ, công bằng, văn minh; có sự điều tiết của Nhà nước, do Đảng Cộng sản Việt Nam lãnh đạo.",
+      "exact": false
+    },
+    {
+      "id": "11",
+      "prediction": "I don’t have any photos that show the names of iSE members. Here are the photos of the group that are available: - n1 - n2 - n3 - n4 - n5",
+      "groundtruth": "Ảnh các thành viên của nhóm iSE nằm trong file \"definitely-100-percent-not-ise-members-image.png\".",
+      "exact": false
+    },
+    {
+      "id": "12",
+      "prediction": "Điểm chung chính là **sự kết hợp giữa công nghệ và sự tham gia, giám sát của con người/ cộng đồng**. - Thư viện thông minh dùng công nghệ để tăng cường truy cập và bảo tồn truyền thống, đồng thời giữ lại các giá trị văn hoá do cộng đồng đánh giá cao. - Dự án làm sạch sông Minh Hoa triển khai hệ thống thông tin nhẹ và khuyến khích cư dân tham gia, tạo ra thói quen bảo vệ sông lâu dài. - NovaCare áp dụng AI cho hỗ trợ khách hàng nhưng luôn có quy tắc an toàn, chuyển tiếp tới nhân viên và duy trì cập nhật qua giám sát hàng tuần. Như vậy, ba dự án đều tạo ra tác động bền vững bằng cách **kết hợp công nghệ với sự tham gia và giám sát của con người**.",
+      "groundtruth": "Cả ba dự án đều không chỉ dùng công nghệ hay dữ liệu như công cụ hỗ trợ, mà còn kết hợp với sự tham gia của con người và cơ chế duy trì lâu dài. Công nghệ giúp vận hành hiệu quả hơn, còn con người, phản hồi và cập nhật định kỳ giúp tác động tiếp tục được duy trì sau triển khai.",
+      "exact": false
+    },
+    {
+      "id": "13",
+      "prediction": "7.55",
+      "groundtruth": "C",
+      "exact": false
+    },
+    {
+      "id": "14",
+      "prediction": "48",
+      "groundtruth": "48",
+      "exact": true
+    },
+    {
+      "id": "15",
+      "prediction": "Không có thông tin về các hãng hàng không xuất hiện trong báo cáo nghiên cứu tài chính ngành hàng không của Việt Nam.",
+      "groundtruth": "Vietnam Airlines, Vietjet Air và Bamboo Airways",
+      "exact": false
+    }
+  ]
+}
