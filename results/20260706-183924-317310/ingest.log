@@ -1,0 +1,38 @@
+step: Indexing data lake
+command: C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Scripts\python.exe -m lakeqa ingest --lake Data-Lake --workdir .lakeqa --config lakeqa/config.yaml
+returncode: 0
+
+stdout:
+{
+  "files": 83,
+  "units": 167380,
+  "embedded_units": 167371,
+  "workdir": ".lakeqa",
+  "modalities": {
+    "audio": 1,
+    "document": 19,
+    "image": 41,
+    "table": 22
+  }
+}
+
+
+stderr:
+
+Indexing files:   0%|          | 0/83 [00:00<?, ?item/s]C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Lib\site-packages\openpyxl\worksheet\_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Lib\site-packages\openpyxl\worksheet\_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Lib\site-packages\openpyxl\worksheet\_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Lib\site-packages\openpyxl\worksheet\_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+
+Indexing files:   1%|          | 1/83 [00:50<1:09:21, 50.76s/item]
+Indexing files:   2%|▏         | 2/83 [01:16<48:21, 35.82s/item]  
+Indexing files:   4%|▎         | 3/83 [02:23<1:06:45, 50.06s/item]
+Indexing files:   5%|▍         | 4/83 [03:07<1:03:09, 47.97s/item]
+Indexing files:  98%|█████████▊| 81/83 [04:44<00:04,  2.31s/item] 
+Indexing files:  99%|█████████▉| 82/83 [04:56<00:02,  2.48s/item]
+Indexing files: 100%|██████████| 83/83 [23:31<00:00, 30.08s/item]
+Indexing files: 100%|██████████| 83/83 [23:31<00:00, 17.00s/item]

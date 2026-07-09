@@ -6,6 +6,7 @@ import shutil
 import subprocess
 import sys
 import threading
+import time
 from datetime import datetime
 from pathlib import Path
 
@@ -33,6 +34,16 @@ def _json_from_stdout(stdout: str) -> object | None:
         return json.loads(stdout[start : end + 1])
     except json.JSONDecodeError:
         return None
+
+
+def _format_duration(seconds: float) -> str:
+    minutes, remainder = divmod(seconds, 60)
+    hours, minutes = divmod(int(minutes), 60)
+    if hours:
+        return f"{hours}h {minutes}m {remainder:.1f}s"
+    if minutes:
+        return f"{minutes}m {remainder:.1f}s"
+    return f"{remainder:.1f}s"
 
 
 def _stage_progress(total: int):
@@ -80,6 +91,7 @@ def run_command(
     _print(f"\n==> {name}")
     command_text = _quote_command(command)
     _print(command_text)
+    started_at = time.perf_counter()
     process = subprocess.Popen(
         command,
         cwd=PROJECT_ROOT,
@@ -98,6 +110,8 @@ def run_command(
         stdout_thread.join()
     if stderr_thread:
         stderr_thread.join()
+    elapsed = time.perf_counter() - started_at
+    _print(f"{name} finished in {_format_duration(elapsed)}")
     stdout = "".join(stdout_chunks)
     stderr = "".join(stderr_chunks)
     if log_path:
@@ -108,6 +122,7 @@ def run_command(
                     f"step: {name}",
                     f"command: {command_text}",
                     f"returncode: {returncode}",
+                    f"elapsed_seconds: {elapsed:.3f}",
                     "",
                     "stdout:",
                     stdout,
@@ -153,6 +168,7 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def main() -> None:
+    started_at = time.perf_counter()
     args = build_parser().parse_args()
     run_dir = Path(args.run_dir) if args.run_dir else Path(args.results_dir) / datetime.now().astimezone().strftime("%Y%m%d-%H%M%S-%f")
     run_dir = run_dir if run_dir.is_absolute() else PROJECT_ROOT / run_dir
@@ -262,9 +278,11 @@ def main() -> None:
             progress.close()
 
     manifest["completed_at"] = datetime.now().astimezone().isoformat()
+    manifest["elapsed_seconds"] = round(time.perf_counter() - started_at, 3)
     (run_dir / "run_manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"\nFull run completed: {output_path}")
     print(f"Artifacts saved in: {run_dir}")
+    print(f"Total time: {_format_duration(manifest['elapsed_seconds'])}")
 
 
 if __name__ == "__main__":

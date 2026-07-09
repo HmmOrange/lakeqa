@@ -1,0 +1,307 @@
+{
+  "has_groundtruth": true,
+  "rows": 50,
+  "exact_match": 0.14,
+  "judged": [
+    {
+      "id": "1",
+      "prediction": "1987",
+      "groundtruth": "1987",
+      "exact": true
+    },
+    {
+      "id": "2",
+      "prediction": "40",
+      "groundtruth": "40",
+      "exact": true
+    },
+    {
+      "id": "3",
+      "prediction": "Green Steps",
+      "groundtruth": "Green Steps",
+      "exact": true
+    },
+    {
+      "id": "4",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "15",
+      "exact": false
+    },
+    {
+      "id": "5",
+      "prediction": "12",
+      "groundtruth": "12",
+      "exact": true
+    },
+    {
+      "id": "6",
+      "prediction": "cinq minutes",
+      "groundtruth": "5 minutes",
+      "exact": false
+    },
+    {
+      "id": "7",
+      "prediction": "20",
+      "groundtruth": "20",
+      "exact": true
+    },
+    {
+      "id": "8",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "class_scores",
+      "exact": false
+    },
+    {
+      "id": "9",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "10",
+      "exact": false
+    },
+    {
+      "id": "10",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "Vo Linh",
+      "exact": false
+    },
+    {
+      "id": "11",
+      "prediction": "48 people",
+      "groundtruth": "48",
+      "exact": false
+    },
+    {
+      "id": "12",
+      "prediction": "Le 25 mars.",
+      "groundtruth": "March 25th",
+      "exact": false
+    },
+    {
+      "id": "13",
+      "prediction": "1",
+      "groundtruth": "4",
+      "exact": false
+    },
+    {
+      "id": "14",
+      "prediction": "139252",
+      "groundtruth": "3",
+      "exact": false
+    },
+    {
+      "id": "15",
+      "prediction": "15/04/2026",
+      "groundtruth": "15/04/2026",
+      "exact": true
+    },
+    {
+      "id": "16",
+      "prediction": "Đại học Hòa Sên",
+      "groundtruth": "Đại học Hoa Sen",
+      "exact": false
+    },
+    {
+      "id": "17",
+      "prediction": "40",
+      "groundtruth": "40",
+      "exact": true
+    },
+    {
+      "id": "18",
+      "prediction": "73",
+      "groundtruth": "400",
+      "exact": false
+    },
+    {
+      "id": "19",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "186.634",
+      "exact": false
+    },
+    {
+      "id": "20",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "15",
+      "exact": false
+    },
+    {
+      "id": "21",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "94",
+      "exact": false
+    },
+    {
+      "id": "22",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "Aug 25, 2017",
+      "exact": false
+    },
+    {
+      "id": "23",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "Italy",
+      "exact": false
+    },
+    {
+      "id": "24",
+      "prediction": "[[\"Northern Italy\", 342]]",
+      "groundtruth": "Northern Italy",
+      "exact": false
+    },
+    {
+      "id": "25",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "608",
+      "exact": false
+    },
+    {
+      "id": "26",
+      "prediction": "Bài học là cải tạo thư viện không chỉ là mua thiết bị mới mà là thay đổi cách mọi người sử dụng không gian, tạo ra môi trường học tập cộng đồng, thu hút người dùng và làm cho thư viện trở thành nơi mọi người cảm thấy được chào đón.",
+      "groundtruth": "The renovation shows that technology and tradition can support each other: the library added digital tools and flexible study spaces while preserving the historical reading room and restored furniture.",
+      "exact": false
+    },
+    {
+      "id": "27",
+      "prediction": "Parce qu’ils ont compris que le simple ramassage ne résolvait pas le problème : les déchets refaisaient surface rapidement. En ajoutant l’éducation, le signalement en ligne et la collaboration avec les commerces, le groupe a cherché à modifier les comportements des riverains, à faciliter la détection et la prise en charge des dépôts illégaux, et à impliquer les acteurs locaux pour réduire la production de déchets et maintenir la rivière propre de façon durable.",
+      "groundtruth": "Because trash returned after the first cleanup, Green Steps realized cleanup alone was insufficient, so it added student education, waste-sorting cooperation with riverside shops, resident reporting, and business support to change behavior and target repeated pollution.",
+      "exact": false
+    },
+    {
+      "id": "28",
+      "prediction": "Hợp tác xã Ban Lien giảm rủi ro khí hậu bằng cách áp dụng các biện pháp thích ứng như thử nghiệm giống ngô kháng hạn, trồng chè theo kỹ thuật canh ruộng dốc, đa dạng hoá cây trồng sang các loại dược liệu, và xây dựng bể chứa nước mưa. Các biện pháp này được triển khai theo giai đoạn, bắt đầu với 12 hộ thử nghiệm, sau đó mở rộng khi thấy hiệu quả. Việc áp dụng công nghệ mới được kết hợp với tri thức canh tác truyền thống, giữ nguyên lịch trình truyền thống và kinh nghiệm địa phương, giúp bảo tồn và phát triển tri thức canh tác lâu đời trong khi nâng cao độ bền vững của nông nghiệp trong điều kiện biến đổi khí hậu.",
+      "groundtruth": "Ban Lien combined traditional farming knowledge with new practices: drought-resistant corn, contour farming, water tanks for tea fields, and partial shifts to higher-value medicinal crops, first through 12 pilot households before wider adoption.",
+      "exact": false
+    },
+    {
+      "id": "29",
+      "prediction": "The chatbot could draft routine replies because those tasks were low‑risk and the system was trained on FAQs and policy documents, but it was blocked from giving medical diagnosis or medication advice because the policy explicitly prohibited the AI from diagnosing, prescribing, or making medical decisions, requiring such cases to be routed to licensed medical staff.",
+      "groundtruth": "NovaCare allowed the AI to draft routine support answers but prohibited diagnosis, medication recommendations, and medical decisions; sensitive health questions had to be routed to licensed staff or direct clinic contact to preserve safety and human responsibility.",
+      "exact": false
+    },
+    {
+      "id": "30",
+      "prediction": "Dữ liệu vận hành chỉ phản ánh các chỉ số kỹ thuật (tốc độ, thời gian, số chuyến) nhưng không ghi lại các yếu tố thực tế tại trạm như hành vi hành khách, tình trạng giao thông, thời tiết hay sự cố bất ngờ. Do đó, khi không có sự hỗ trợ của nhân viên tại trạm để thu thập, xác thực và bổ sung thông tin, dữ liệu trở nên thiếu sót và không đủ để thiết kế lộ trình, thời gian và tần suất xe một cách chính xác.",
+      "groundtruth": "GPS traces, smart-card counts, and driver feedback identified overloaded and underused routes, but passengers were confused by changed route numbers, so volunteers, a hotline, and feedback forms helped people adapt and made the redesign work in practice.",
+      "exact": false
+    },
+    {
+      "id": "31",
+      "prediction": "iSE là nhóm nghiên cứu tập trung vào các hướng nghiên cứu liên quan đến trí tuệ nhân tạo, kỹ nghệ phần mềm và các hệ thống phần mềm thông minh. Mục tiêu của nhóm là xây dựng những phương pháp, công cụ và nền tảng giúp phần mềm trở nên thông minh hơn, đáng tin cậy hơn và có khả năng hỗ trợ con người trong các tác vụ phức tạp. Nhóm quan tâm đến các bài toán như hệ thống hỏi đáp trên tài liệu, tác tử thông minh, phân tích dữ liệu, đánh giá độ tin cậy của mô hình và xây dựng các quy trình phần mềm có khả năng giải thích.",
+      "groundtruth": "The iSE group focuses on AI, software engineering, intelligent software systems, document QA, intelligent agents, data analysis, model trust evaluation, and explainable software workflows, with the practical goal of building intelligent, reliable tools and prototypes from real data.",
+      "exact": false
+    },
+    {
+      "id": "32",
+      "prediction": "Misunderstood KPI, Wrong table join, Temporal leakage, Dirty data, Wrong aggregation level",
+      "groundtruth": "It warns that fluent or plausible AI outputs are not necessarily correct: models may misunderstand KPIs, join tables incorrectly, leak time information, mishandle dirty data, or aggregate at the wrong level, leading to wrong decisions despite confident explanations.",
+      "exact": false
+    },
+    {
+      "id": "33",
+      "prediction": "Trong phần giới thiệu nhóm iSE, đoạn văn đề cập tới “Ảnh thành viên nhóm nghiên cứu iSE” và gắn nó với hình 1. Ảnh này là một bức chân dung nhóm, hiển thị các thành viên của iSE – thường là một bức ảnh nhóm đứng hoặc ngồi cùng nhau, thể hiện thành viên của nhóm nghiên cứu.",
+      "groundtruth": "The iSE introduction points to a group-member photo, and the image is described as a large group of young adults or students posing together outdoors.",
+      "exact": false
+    },
+    {
+      "id": "34",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "Liu Bei is presented as the ruler/founding emperor associated with Shu Han, Guan Yu as an important general and sworn brother figure, and Zhuge Liang as the strategist and statesman/chancellor who advised and served Liu Bei and Shu Han.",
+      "exact": false
+    },
+    {
+      "id": "35",
+      "prediction": "La reproduction sociale est expliquée comme le cycle de production, distribution, échange et consommation. Elle se compose de deux dimensions : les forces de production (moyens de production et travail) et les relations de production (propriété, organisation et distribution).",
+      "groundtruth": "It describes reproduction as production repeated and renewed continuously; the process includes production, distribution, exchange, and consumption, serving society's material needs over time.",
+      "exact": false
+    },
+    {
+      "id": "36",
+      "prediction": "Theo đề ôn tập giữa kỳ, môn kinh tế chính trị nghiên cứu các quan hệ xã hội giữa người với người trong sản xuất và trao đổi, và nghiên cứu trong mối quan hệ biện chứng với lực lượng sản xuất và kiến trúc thượng tầng.",
+      "groundtruth": "It studies economic relations, especially relations of production and exchange, in interaction with productive forces and the superstructure, in order to identify governing economic laws.",
+      "exact": false
+    },
+    {
+      "id": "37",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "The quiz contrasts monopoly capitalism with free-competition capitalism by emphasizing concentration of production, the rise of monopolies, and the role of state intervention, while still treating competition and economic laws as relevant.",
+      "exact": false
+    },
+    {
+      "id": "38",
+      "prediction": "La médecine, le paramédical, la mode, le droit et les programmes intégrés de 5 ans.",
+      "groundtruth": "The ICCR scholarship excludes Medicine, paramedical fields, Fashion, Law, and integrated five-year programs, while generally allowing other fields and noting special quotas for Indian culture fields such as dance, music, and drama.",
+      "exact": false
+    },
+    {
+      "id": "39",
+      "prediction": "Điều kiện điểm: ≥ 25 điểm trong 3 môn xét tuyển (không tính điểm cộng ưu tiên). Lộ trình học tập: bắt đầu từ năm 2 trở đi.",
+      "groundtruth": "The Duy Tan scholarship is for applicants with at least 25 total points across three THPT admission subjects, excluding priority points, who enroll in one of six Hospitality and Tourism Institute majors; students begin exchange study from year 2 and overseas results are transferred back to equivalent courses in Vietnam.",
+      "exact": false
+    },
+    {
+      "id": "40",
+      "prediction": "Una sola fila con los diez dígitos en orden ascendente: 1 2 3 4 5 6 7 8 9 10.",
+      "groundtruth": "The image shows the digits arranged as 1 2 3 on the first line, 4 5 6 7 on the second line, and 8 9 0 on the third line, under a Đức Huy Educational Resources header.",
+      "exact": false
+    },
+    {
+      "id": "41",
+      "prediction": "VJC chiếm thị phần nội địa 44% và được khuyến nghị mua với mục tiêu 104.400 đồng/cp, trong khi HVN chiếm 42% và chỉ được khuyến nghị theo dõi, phản ánh P/E thấp hơn (7,6x) và rủi ro tài chính cao hơn.",
+      "groundtruth": "The report shows Vietjet with 44% domestic market share and Vietnam Airlines with 42% in 2024. Its recommendation section favors Vietjet Air as a Buy with a 12-month view, while Vietnam Airlines is described more cautiously because of financial and cost risks.",
+      "exact": false
+    },
+    {
+      "id": "42",
+      "prediction": "Khi kết hợp biểu đồ donut về doanh thu Q1 2024 của Hòa Phát với trang lợi nhuận sau, câu chuyện mà chúng ta thấy là: doanh thu của tập đoàn hoàn toàn tập trung vào mảng thép (93 %), trong khi các mảng khác chỉ chiếm 7 % (nông nghiệp, bất động sản, điện máy & khác). Điều này cho thấy HPG đang dựa vào một nguồn doanh thu chính, giúp duy trì lợi nhuận cao nhờ chi phí đầu tư thấp và mô hình sản xuất khép kín. Tuy nhiên, sự phụ thuộc lớn vào thép cũng làm tăng độ nhạy cảm với chu kỳ ngành và rủi ro từ nhập khẩu thép giá rẻ, vì vậy lợi nhuận, mặc dù mạnh, vẫn có thể bị ảnh hưởng khi điều kiện thị trường thay đổi.",
+      "groundtruth": "The Hòa Phát images show Q1/2024 revenue dominated by steel at about 93%, with agriculture and real estate at about 2% each and appliances/other around 3%; later text says profit after tax in 2025 exceeds 15,500 billion VND and rises 29% from 2024, with gross margin recovering.",
+      "exact": false
+    },
+    {
+      "id": "43",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "The meeting covered an AI workshop for first-year students with 36 on-site and 12 online participants, from 9:30 to 11:00 a.m.; it approved a 25,000 VND certificate fee per attendee, 700,000 VND venue support, a 10% certificate-fee discount if attendance is at least 45, and assigned Linh to send the budget report by March 25.",
+      "exact": false
+    },
+    {
+      "id": "44",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "Vo Linh is the strongest overall student, with scores 9.5, 9.0, and 8.5 for an average of 9.0, higher than the other listed students.",
+      "exact": false
+    },
+    {
+      "id": "45",
+      "prediction": "[[\"FROEDTERT MEMORIAL LUTHERAN HOSPITAL\", \"520177\", \"WI\", \"READM-30-HIP-KNEE-HRRP\", \"242\", \"\", \"1.9095\", \"10.8\", \"5.6\", \"38\", \"07/01/2010\", \"06/30/2013\"]]",
+      "groundtruth": "It identifies FROEDTERT MEMORIAL LUTHERAN HOSPITAL in Wisconsin for the READM-30-HIP-KNEE-HRRP measure, with an excess readmission ratio of 1.9095, indicating the highest ratio in the dataset.",
+      "exact": false
+    },
+    {
+      "id": "46",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "The maximum total_vaccinations record belongs to the United States on 2021-02-17 with 56,281,827 total vaccinations, making it the largest cumulative vaccination value in the table.",
+      "exact": false
+    },
+    {
+      "id": "47",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "The highest-income customer has Income 186.634, Limit 13414, Balance 1809, is Female, is not a student, is married, and is African American.",
+      "exact": false
+    },
+    {
+      "id": "48",
+      "prediction": "tăng số bản sao (amplification)",
+      "groundtruth": "Most genes in the SCNA hotspot data are marked amplified, with only a small minority marked deleted: 251 amplified versus 9 deleted records.",
+      "exact": false
+    },
+    {
+      "id": "49",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "The records are concentrated in Italian regions, especially Northern Italy, which has the most records, followed by Southern Italy and Central Italy; island regions such as Sicily, Corsica, Sardinia, and Malta have fewer records.",
+      "exact": false
+    },
+    {
+      "id": "50",
+      "prediction": "Nếu kết hợp phần giới thiệu nhóm iSE với nội dung kickoff AXIOM, câu chuyện chung về nghiên cứu và động cơ xây dựng hệ thống là: > **Xây dựng một nền tảng phần mềm thông minh, có trách nhiệm và có thể kiểm tra được, nhằm biến dữ liệu thực tế – thường rối, thiếu đồng nhất và đầy bất đồng – thành các quy trình phân tích có thể thực thi, kiểm chứng và minh bạch.** Nhóm iSE tập trung vào việc phát triển các phương pháp, công cụ và quy trình phần mềm giúp hệ thống trở nên “thông minh hơn, đáng tin cậy hơn” và hỗ trợ con người trong các tác vụ phức tạp. AXIOM, trong phần kickoff, nhấn mạnh vào việc tạo ra một lớp “accountable data intelligence” – một tầng trung gian giữa dữ liệu thô và kết quả phân tích – với ba nguyên tắc cốt lõi: dữ liệu‑trung tâm, đặc tả‑đầu tiên và code‑động. Do đó, động cơ chung là: **đưa trí tuệ nhân tạo và kỹ thuật phần mềm vào một quy trình có thể kiểm tra, tái tạo và giải thích được, giúp các quyết định dựa trên dữ liệu trở nên tin cậy và có trách nhiệm.**",
+      "groundtruth": "Together they show a research group building reliable, explainable AI and data systems because fluent AI answers over messy data can be plausible but wrong, so accountable data intelligence must connect answers to evidence and trustworthy workflows.",
+      "exact": false
+    }
+  ]
+}

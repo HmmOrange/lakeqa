@@ -1,0 +1,97 @@
+{
+  "has_groundtruth": true,
+  "rows": 15,
+  "exact_match": 0.3333333333333333,
+  "judged": [
+    {
+      "id": "1",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "16",
+      "exact": false
+    },
+    {
+      "id": "2",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "CDK12 and SMARCA4",
+      "exact": false
+    },
+    {
+      "id": "3",
+      "prediction": "提出了刘备政权长期战略外交规划",
+      "groundtruth": "诸葛亮建议刘备占据荆州和益州，联合孙权对抗曹操，等待时机再北伐中原。",
+      "exact": false
+    },
+    {
+      "id": "4",
+      "prediction": "8",
+      "groundtruth": "8",
+      "exact": true
+    },
+    {
+      "id": "5",
+      "prediction": "2",
+      "groundtruth": "3",
+      "exact": false
+    },
+    {
+      "id": "6",
+      "prediction": "KUMHO ASIANA",
+      "groundtruth": "SHINNYO",
+      "exact": false
+    },
+    {
+      "id": "7",
+      "prediction": "0.86",
+      "groundtruth": "0.86",
+      "exact": true
+    },
+    {
+      "id": "8",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "5",
+      "exact": false
+    },
+    {
+      "id": "9",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "Not enough data to answer.",
+      "exact": true
+    },
+    {
+      "id": "10",
+      "prediction": "Nền kinh tế thị trường định hướng XHCN ở Việt Nam là mô hình kinh tế hoạt động theo các quy luật của thị trường nhưng đồng thời hướng tới xây dựng một xã hội dân chủ, công bằng, văn minh, nơi dân giàu, nước mạnh, với sự điều tiết của nhà nước và được lãnh đạo bởi Đảng Cộng sản Việt Nam.",
+      "groundtruth": "Là nền kinh tế vận hành theo các quy luật của thị trường, đồng thời hướng tới từng bước xác lập xã hội dân giàu, nước mạnh, dân chủ, công bằng, văn minh; có sự điều tiết của Nhà nước, do Đảng Cộng sản Việt Nam lãnh đạo.",
+      "exact": false
+    },
+    {
+      "id": "11",
+      "prediction": "definitely-100-percent-not-ise-members-image.png",
+      "groundtruth": "Ảnh các thành viên của nhóm iSE nằm trong file \"definitely-100-percent-not-ise-members-image.png\".",
+      "exact": false
+    },
+    {
+      "id": "12",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "Cả ba dự án đều không chỉ dùng công nghệ hay dữ liệu như công cụ hỗ trợ, mà còn kết hợp với sự tham gia của con người và cơ chế duy trì lâu dài. Công nghệ giúp vận hành hiệu quả hơn, còn con người, phản hồi và cập nhật định kỳ giúp tác động tiếp tục được duy trì sau triển khai.",
+      "exact": false
+    },
+    {
+      "id": "13",
+      "prediction": "C",
+      "groundtruth": "C",
+      "exact": true
+    },
+    {
+      "id": "14",
+      "prediction": "48",
+      "groundtruth": "48",
+      "exact": true
+    },
+    {
+      "id": "15",
+      "prediction": "Vietnam Airlines (HVN) và Vietjet Air (VJC).",
+      "groundtruth": "Vietnam Airlines, Vietjet Air và Bamboo Airways",
+      "exact": false
+    }
+  ]
+}

@@ -1,23 +1,28 @@
 from __future__ import annotations
 
-import re
-import zipfile
-from html.parser import HTMLParser
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
-import fitz
+from markitdown import MarkItDown
 
 from ..text import repair_mojibake
 
 
-class _HTMLText(HTMLParser):
-    def __init__(self) -> None:
-        super().__init__()
-        self.parts: list[str] = []
-
-    def handle_data(self, data: str) -> None:
-        if data.strip():
-            self.parts.append(data.strip())
+MARKITDOWN_EXT = {
+    ".csv",
+    ".doc",
+    ".docx",
+    ".htm",
+    ".html",
+    ".pdf",
+    ".ppt",
+    ".pptx",
+    ".tsv",
+    ".xls",
+    ".xlsm",
+    ".xlsx",
+}
+LEGACY_OFFICE_EXT = {".doc", ".ppt"}
 
 
 def read_text_file(path: Path) -> str:
@@ -30,37 +35,54 @@ def read_text_file(path: Path) -> str:
     return raw.decode("utf-8", errors="ignore")
 
 
-def _extract_docx(path: Path) -> str:
-    with zipfile.ZipFile(path) as zf:
-        chunks = []
-        for name in zf.namelist():
-            if name.startswith("word/") and name.endswith(".xml"):
-                xml = zf.read(name).decode("utf-8", errors="ignore")
-                chunks.extend(re.findall(r"<w:t[^>]*>(.*?)</w:t>", xml))
-        return " ".join(re.sub(r"<[^>]+>", " ", item) for item in chunks)
+def _markitdown_text(path: Path) -> str:
+    return MarkItDown(enable_plugins=False).convert(str(path)).text_content
 
 
-def _extract_pptx(path: Path) -> str:
-    with zipfile.ZipFile(path) as zf:
-        chunks = []
-        for name in zf.namelist():
-            if name.startswith("ppt/slides/") and name.endswith(".xml"):
-                xml = zf.read(name).decode("utf-8", errors="ignore")
-                chunks.extend(re.findall(r"<a:t>(.*?)</a:t>", xml))
-        return " ".join(chunks)
+def _convert_legacy_office(path: Path) -> str:
+    if path.suffix.lower() not in LEGACY_OFFICE_EXT:
+        raise ValueError(f"Not a legacy Office document: {path}")
+    try:
+        from win32com.client import DispatchEx
+    except ImportError as exc:
+        raise RuntimeError("Legacy .doc/.ppt conversion requires pywin32 and Microsoft Office") from exc
+
+    with TemporaryDirectory() as temp_dir:
+        if path.suffix.lower() == ".ppt":
+            converted = Path(temp_dir) / f"{path.stem}.pptx"
+            app = DispatchEx("PowerPoint.Application")
+            document = None
+            try:
+                app.AutomationSecurity = 3
+                document = app.Presentations.Open(str(path.resolve()), ReadOnly=True, WithWindow=False)
+                document.SaveAs(str(converted), 24)
+            finally:
+                if document is not None:
+                    document.Close()
+                app.Quit()
+        else:
+            converted = Path(temp_dir) / f"{path.stem}.docx"
+            app = DispatchEx("Word.Application")
+            document = None
+            try:
+                app.Visible = False
+                app.DisplayAlerts = 0
+                app.AutomationSecurity = 3
+                document = app.Documents.Open(
+                    str(path.resolve()), ReadOnly=True, AddToRecentFiles=False, Visible=False
+                )
+                document.SaveAs2(str(converted), FileFormat=16)
+            finally:
+                if document is not None:
+                    document.Close(False)
+                app.Quit()
+        return _markitdown_text(converted)
 
 
 def extract_document_text(path: Path) -> str:
     ext = path.suffix.lower()
-    if ext == ".pdf":
-        with fitz.open(path) as doc:
-            return repair_mojibake("\n".join(page.get_text("text") for page in doc))
-    if ext == ".docx":
-        return repair_mojibake(_extract_docx(path))
-    if ext == ".pptx":
-        return repair_mojibake(_extract_pptx(path))
-    if ext in {".html", ".htm"}:
-        parser = _HTMLText()
-        parser.feed(read_text_file(path))
-        return repair_mojibake("\n".join(parser.parts))
+    if ext in LEGACY_OFFICE_EXT:
+        return repair_mojibake(_convert_legacy_office(path))
+    if ext in MARKITDOWN_EXT:
+        return repair_mojibake(_markitdown_text(path))
     return repair_mojibake(read_text_file(path))

@@ -3,7 +3,7 @@ from tempfile import TemporaryDirectory
 from unittest import TestCase
 from unittest.mock import Mock, patch
 
-from lakeqa.decomposition import QueryNode, answer_with_dag
+from lakeqa.decomposition import QueryNode, answer_with_dag, decompose_question
 from lakeqa.models import Evidence, FileRecord
 from lakeqa.retrieval.search import select_useful_evidences
 
@@ -14,6 +14,65 @@ def _evidence(path: str, content: str) -> Evidence:
 
 
 class DagEvidenceTest(TestCase):
+    def test_decomposition_rejects_language_drift_for_english_question(self) -> None:
+        client = Mock(available=True)
+        client.chat.return_value = (
+            '{"nodes": ['
+            '{"id": "n1", "question": "Welche Datenquelle enthält acetylproteomics?"},'
+            '{"id": "final", "question": "How many significant genes by acetylproteomics?"}'
+            ']}'
+        )
+
+        with patch("lakeqa.decomposition.ModelClient", return_value=client):
+            nodes, source = decompose_question(
+                "How many significant genes by acetylproteomics?",
+                {},
+                {"key_terms": ["significant", "genes", "acetylproteomics"]},
+            )
+
+        self.assertEqual(source, "fallback:drifted-decomposition")
+        self.assertEqual(nodes, [QueryNode("final", "How many significant genes by acetylproteomics?")])
+
+    def test_failed_node_retries_three_times_with_wider_retrieval(self) -> None:
+        nodes = [QueryNode("final", "Find the answer")]
+        first = _evidence("first.txt", "first candidate")
+        second = _evidence("second.txt", "second candidate")
+        third = _evidence("third.txt", "supporting fact")
+        top_ks: list[int] = []
+
+        def fake_retrieve(_question, _records, _workdir, *, top_k, config):
+            top_ks.append(top_k)
+            return [[first], [first, second], [first, second, third]][len(top_ks) - 1]
+
+        with (
+            TemporaryDirectory() as temp_dir,
+            patch("lakeqa.decomposition.decompose_question", return_value=(nodes, "test")),
+            patch("lakeqa.decomposition.retrieve", side_effect=fake_retrieve),
+            patch(
+                "lakeqa.decomposition.solve",
+                side_effect=[
+                    "The provided context does not contain that information.",
+                    "Not enough data to answer.",
+                    "answer from the third candidate",
+                ],
+            ) as solve,
+            patch("lakeqa.decomposition.select_useful_evidences", return_value=[third]),
+        ):
+            answer, evidences, trace = answer_with_dag(
+                "Find the answer",
+                [],
+                Path(temp_dir),
+                4,
+                {"decomposition": {"max_attempts": 3}},
+            )
+
+        self.assertEqual(answer, "answer from the third candidate")
+        self.assertEqual(top_ks, [4, 8, 12])
+        self.assertEqual(solve.call_count, 3)
+        self.assertEqual(evidences, [third])
+        self.assertEqual(trace["nodes"][0]["attempts"], 3)
+        self.assertEqual(len(trace["nodes"][0]["retrieval_queries"]), 3)
+
     def test_selected_dependency_evidence_is_passed_to_child(self) -> None:
         first = _evidence("first.txt", "first fact")
         second = _evidence("second.txt", "second fact")

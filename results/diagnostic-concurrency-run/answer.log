@@ -1,0 +1,14 @@
+step: Answering questions
+command: C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Scripts\python.exe -m lakeqa answer --questions "0.Sample_Data - Sample Data.csv" --lake Data-Lake --workdir .lakeqa --config lakeqa/config.yaml --output C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\results\diagnostic-concurrency-run\submission.csv
+returncode: 2
+
+stdout:
+
+
+stderr:
+
+Answering questions:   0%|          | 0/15 [00:00<?, ?item/s]C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Lib\site-packages\openpyxl\worksheet\_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+lakeqa: Expecting ',' delimiter: line 1 column 4342 (char 4341)
+
+Answering questions:   0%|          | 0/15 [23:38<?, ?item/s]

@@ -1,0 +1,7 @@
+STT,Question,Groundtruth,Data Sources,Answer Type
+1,How many are the significant genes by acetylproteomics?,16,"[""biomedical/1-s2.0-S0092867420301070-mmc3.xlsx""]",exact_match
+2,Which protein sites are found to be hyperactivated in CNV-high endometroid samples and are targeted by FDA-approved drugs?,CDK12 and SMARCA4,"[""biomedical/1-s2.0-S0092867420301070-mmc1.xlsx"",""biomedical/1-s2.0-S0092867420301070-mmc6.xlsx"",""biomedical/hyperactivated.csv""]",llm_judge
+5,"How many images in ""number_image"" contain a blue digit?",3,"[""number_image/*""]",exact_match
+6,"Học bổng ngoài ngân sách nào của Đại học Quốc gia Hà Nội có số lượng suất trao nhiều nhất? Yêu cầu trả về duy nhất tên học bổng viết dưới dạng chữ hoa, không kèm theo tên quốc gia.",SHINNYO,"[""scholarship1.png""]",exact_match
+9,What city contained in both the southern and western hemispheres has the highest population?,Not enough data to answer.,[],llm_judge
+15,Các hãng hàng không xuất hiện trong báo cáo nghiên cứu tài chính ngành hàng không của Việt Nam là gì?,"Vietnam Airlines, Vietjet Air và Bamboo Airways","[""topic_16_page-*.jpg""]",llm_judge

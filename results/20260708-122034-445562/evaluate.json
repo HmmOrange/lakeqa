@@ -1,0 +1,97 @@
+{
+  "has_groundtruth": true,
+  "rows": 15,
+  "exact_match": 0.3333333333333333,
+  "judged": [
+    {
+      "id": "1",
+      "prediction": "16",
+      "groundtruth": "16",
+      "exact": true
+    },
+    {
+      "id": "2",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "CDK12 and SMARCA4",
+      "exact": false
+    },
+    {
+      "id": "3",
+      "prediction": "诸葛亮在“隆中对”中为刘备提出了三步战略规划： 1. **先击败曹操**，消除北方主要威胁； 2. **南下夺取益州**，为蜀汉奠定坚实的根据地； 3. **与孙权结盟**，稳固南方边疆，形成对抗魏国的联合力量。",
+      "groundtruth": "诸葛亮建议刘备占据荆州和益州，联合孙权对抗曹操，等待时机再北伐中原。",
+      "exact": false
+    },
+    {
+      "id": "4",
+      "prediction": "7",
+      "groundtruth": "8",
+      "exact": false
+    },
+    {
+      "id": "5",
+      "prediction": "2",
+      "groundtruth": "3",
+      "exact": false
+    },
+    {
+      "id": "6",
+      "prediction": "ICCR SCHOLARSHIP PROGRAM",
+      "groundtruth": "SHINNYO",
+      "exact": false
+    },
+    {
+      "id": "7",
+      "prediction": "0.86",
+      "groundtruth": "0.86",
+      "exact": true
+    },
+    {
+      "id": "8",
+      "prediction": "5",
+      "groundtruth": "5",
+      "exact": true
+    },
+    {
+      "id": "9",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "Not enough data to answer.",
+      "exact": true
+    },
+    {
+      "id": "10",
+      "prediction": "Nền kinh tế thị trường định hướng XHCN ở Việt Nam là mô hình kinh tế trong đó các quan hệ kinh tế được thực hiện trên thị trường (định giá, sản xuất, phân phối dựa trên cung‑cầu, cạnh tranh, v.v.) nhưng đồng thời được điều tiết, hướng tới mục tiêu xây dựng xã hội dân giàu, nước mạnh, xã hội dân chủ, công bằng, văn minh. Nền kinh tế này được lãnh đạo và điều tiết bởi Đảng Cộng sản và Nhà nước, nhằm kết hợp hiệu quả của thị trường với các mục tiêu xã hội và phát triển bền vững.",
+      "groundtruth": "Là nền kinh tế vận hành theo các quy luật của thị trường, đồng thời hướng tới từng bước xác lập xã hội dân giàu, nước mạnh, dân chủ, công bằng, văn minh; có sự điều tiết của Nhà nước, do Đảng Cộng sản Việt Nam lãnh đạo.",
+      "exact": false
+    },
+    {
+      "id": "11",
+      "prediction": "The image shows a group of approximately 25 people posing for a group photo outdoors in front of a building with a thatched roof.",
+      "groundtruth": "Ảnh các thành viên của nhóm iSE nằm trong file \"definitely-100-percent-not-ise-members-image.png\".",
+      "exact": false
+    },
+    {
+      "id": "12",
+      "prediction": "They all combine technology with human‑community involvement – a digital or automated tool (mobile app, reporting system, AI assistant) is paired with active participation, oversight, and continuous improvement to create a sustainable, scalable impact.",
+      "groundtruth": "Cả ba dự án đều không chỉ dùng công nghệ hay dữ liệu như công cụ hỗ trợ, mà còn kết hợp với sự tham gia của con người và cơ chế duy trì lâu dài. Công nghệ giúp vận hành hiệu quả hơn, còn con người, phản hồi và cập nhật định kỳ giúp tác động tiếp tục được duy trì sau triển khai.",
+      "exact": false
+    },
+    {
+      "id": "13",
+      "prediction": "7.55",
+      "groundtruth": "C",
+      "exact": false
+    },
+    {
+      "id": "14",
+      "prediction": "48",
+      "groundtruth": "48",
+      "exact": true
+    },
+    {
+      "id": "15",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "Vietnam Airlines, Vietjet Air và Bamboo Airways",
+      "exact": false
+    }
+  ]
+}

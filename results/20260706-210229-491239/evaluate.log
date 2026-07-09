@@ -1,0 +1,105 @@
+step: Evaluating sample submission
+command: C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Scripts\python.exe -m lakeqa evaluate --questions "0.Sample_Data - Sample Data.csv" --submission C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\results\20260706-210229-491239\submission.csv
+returncode: 0
+
+stdout:
+{
+  "has_groundtruth": true,
+  "rows": 15,
+  "exact_match": 0.26666666666666666,
+  "judged": [
+    {
+      "id": "1",
+      "prediction": "66801",
+      "groundtruth": "16",
+      "exact": false
+    },
+    {
+      "id": "2",
+      "prediction": "The hyper‑activated protein sites in CNV‑high endometroid samples that are also known targets of FDA‑approved drugs are: - **CDK12** - **CHMP1B** - **S100A14** - **SMARCA4** - **OLFM4** - **TMCO4**",
+      "groundtruth": "CDK12 and SMARCA4",
+      "exact": false
+    },
+    {
+      "id": "3",
+      "prediction": "诸葛亮在隆中对中为刘备提出的战略规划是：**先稳固荆州，先与东吴结盟，随后再进攻曹魏**。",
+      "groundtruth": "诸葛亮建议刘备占据荆州和益州，联合孙权对抗曹操，等待时机再北伐中原。",
+      "exact": false
+    },
+    {
+      "id": "4",
+      "prediction": "6",
+      "groundtruth": "8",
+      "exact": false
+    },
+    {
+      "id": "5",
+      "prediction": "2",
+      "groundtruth": "3",
+      "exact": false
+    },
+    {
+      "id": "6",
+      "prediction": "HỌC BỔNG N2",
+      "groundtruth": "SHINNYO",
+      "exact": false
+    },
+    {
+      "id": "7",
+      "prediction": "0.86",
+      "groundtruth": "0.86",
+      "exact": true
+    },
+    {
+      "id": "8",
+      "prediction": "5",
+      "groundtruth": "5",
+      "exact": true
+    },
+    {
+      "id": "9",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "Not enough data to answer.",
+      "exact": true
+    },
+    {
+      "id": "10",
+      "prediction": "Nền kinh tế thị trường định hướng xã hội chủ nghĩa.",
+      "groundtruth": "Là nền kinh tế vận hành theo các quy luật của thị trường, đồng thời hướng tới từng bước xác lập xã hội dân giàu, nước mạnh, dân chủ, công bằng, văn minh; có sự điều tiết của Nhà nước, do Đảng Cộng sản Việt Nam lãnh đạo.",
+      "exact": false
+    },
+    {
+      "id": "11",
+      "prediction": "The photos of the iSE group members are in the image file **`definitely-100-percent-not-ise-members-image.png`**.",
+      "groundtruth": "Ảnh các thành viên của nhóm iSE nằm trong file \"definitely-100-percent-not-ise-members-image.png\".",
+      "exact": false
+    },
+    {
+      "id": "12",
+      "prediction": "Điểm chung chính là **đặt dữ liệu lên hàng đầu và xây dựng quy trình theo mô hình “specification‑first → code‑driven → traceable & verifiable”**. Mỗi dự án (thư viện thông minh, làm sạch sông Minh Hoa, NovaCare) đều: 1. **Xác định rõ yêu cầu/đặt câu hỏi** trước khi bắt đầu xử lý dữ liệu. 2. **Chuyển yêu cầu thành mã thực thi** (workflow, pipeline) có thể chạy, gỡ lỗi và tái sử dụng. 3. **Kiểm tra, làm sạch và xác thực dữ liệu** để đảm bảo chất lượng. 4. **Ghi lại toàn bộ quá trình** (đầu vào, mã, kết quả) để có thể tái hiện, kiểm tra và đánh giá tác động. Nhờ cách tiếp cận này, các dự án không chỉ giải quyết vấn đề ngay lập tức mà còn tạo ra nền tảng bền vững, có thể mở rộng và tái sử dụng trong tương lai.",
+      "groundtruth": "Cả ba dự án đều không chỉ dùng công nghệ hay dữ liệu như công cụ hỗ trợ, mà còn kết hợp với sự tham gia của con người và cơ chế duy trì lâu dài. Công nghệ giúp vận hành hiệu quả hơn, còn con người, phản hồi và cập nhật định kỳ giúp tác động tiếp tục được duy trì sau triển khai.",
+      "exact": false
+    },
+    {
+      "id": "13",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "C",
+      "exact": false
+    },
+    {
+      "id": "14",
+      "prediction": "48",
+      "groundtruth": "48",
+      "exact": true
+    },
+    {
+      "id": "15",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "Vietnam Airlines, Vietjet Air và Bamboo Airways",
+      "exact": false
+    }
+  ]
+}
+
+
+stderr:

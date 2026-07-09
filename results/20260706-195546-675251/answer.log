@@ -1,0 +1,5267 @@
+step: Answering questions
+command: C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Scripts\python.exe -m lakeqa answer --questions "0.Sample_Data - Sample Data.csv" --lake Data-Lake --workdir .lakeqa --config lakeqa/config.yaml --output C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\results\20260706-195546-675251\submission.csv
+returncode: 0
+
+stdout:
+{
+  "questions": 15,
+  "output": "C:\\Users\\ADMIN\\Documents\\Data-Lake-20260622T160416Z-3-001\\results\\20260706-195546-675251\\submission.csv",
+  "details": [
+    {
+      "id": "1",
+      "answer": "Not enough data to answer.",
+      "evidences": [
+        "biomedical/1-s2.0-S0092867420301070-mmc2.xlsx"
+      ],
+      "scores": [
+        [
+          "biomedical/1-s2.0-S0092867420301070-mmc2.xlsx",
+          29.814473299598326,
+          [
+            "tfidf",
+            "embedding"
+          ]
+        ],
+        [
+          "biomedical/1-s2.0-S0092867420301070-mmc2.xlsx",
+          29.523315804163204,
+          [
+            "tfidf",
+            "embedding"
+          ]
+        ]
+      ],
+      "dag": {
+        "decomposition_source": "llm",
+        "nodes": [
+          {
+            "id": "node1",
+            "question": "Which acetylproteomics study or dataset is being referenced?",
+            "depends_on": [],
+            "retrieval_query": "Which acetylproteomics study or dataset is being referenced?",
+            "answer": "[[\"C-acetyl-proteomics\", \"Acetylproteomics site level data, median polishing and log2 transformed, no missing value filtering\"]]",
+            "retrieved_evidences": [
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 37.73986885050354,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/credit-data-post-import.csv",
+                "score": 35.11778355713321,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cost_data_with_errors.csv",
+                "score": 32.66806222881959,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc2.xlsx",
+                "score": 29.814473299598326,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 29.57726548257072,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc2.xlsx",
+                "score": 29.523315804163204,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 27.96480844559744,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 27.370751663605446,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": [
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc2.xlsx",
+                "score": 29.814473299598326,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc2.xlsx",
+                "score": 29.523315804163204,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "node2",
+            "question": "What criteria were used in that study to define a gene as significant?",
+            "depends_on": [
+              "node1"
+            ],
+            "retrieval_query": "What criteria were used in that study to define a gene as significant?",
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 54.068665085113935,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc3.xlsx",
+                "score": 37.04050845417057,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc7.xlsx",
+                "score": 32.59359484675341,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 31.73294364276586,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc2.xlsx",
+                "score": 31.12134450498272,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc2.xlsx",
+                "score": 30.8532308705417,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 29.570289770281203,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 28.637014771521933,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "node3",
+            "question": "How many genes met those significance criteria in the dataset?",
+            "depends_on": [
+              "node2"
+            ],
+            "retrieval_query": "How many genes met those significance criteria in the dataset?",
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 41.03292222910837,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/credit-data-post-import.csv",
+                "score": 33.08369720508886,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cost_data_with_errors.csv",
+                "score": 30.372627358898818,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc3.xlsx",
+                "score": 27.006152197384896,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cost_data_with_errors.csv",
+                "score": 26.40187266829315,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 25.980733599872778,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc7.xlsx",
+                "score": 25.600570621228655,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 25.45509971455085,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "node4",
+            "question": "How many are the significant genes by acetylproteomics?",
+            "depends_on": [
+              "node3",
+              "node1",
+              "node2"
+            ],
+            "retrieval_query": "How many are the significant genes by acetylproteomics?",
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 57.24769917194551,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc3.xlsx",
+                "score": 43.69816540074773,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc3.xlsx",
+                "score": 38.345114006144605,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 29.483897714936106,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 29.043453904529542,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 28.64740606003837,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc2.xlsx",
+                "score": 28.46713387119143,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc2.xlsx",
+                "score": 28.2851688418588,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "2",
+      "answer": "Not enough data to answer.",
+      "evidences": [],
+      "scores": [],
+      "dag": {
+        "decomposition_source": "llm",
+        "nodes": [
+          {
+            "id": "1",
+            "question": "What protein sites are hyperactivated in CNV-high endometroid samples?",
+            "depends_on": [],
+            "retrieval_query": "What protein sites are hyperactivated in CNV-high endometroid samples?",
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 54.650201300268776,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc3.xlsx",
+                "score": 40.48208686118679,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 40.27002888248079,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 34.65899916833617,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/radiocarbon_database_regional.xlsx",
+                "score": 30.8434081856725,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc7.xlsx",
+                "score": 29.95603297726302,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 28.55148900624149,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 27.666485024386894,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "2",
+            "question": "Which FDA‑approved drugs target the protein sites identified in node 1?",
+            "depends_on": [
+              "1"
+            ],
+            "retrieval_query": "Which FDA‑approved drugs target the protein sites identified in node 1?",
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 58.871654354892385,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 48.96082612680165,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 40.600446015244444,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc3.xlsx",
+                "score": 35.00398244124231,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 31.77152889822475,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 27.354279170073774,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/radiocarbon_database_regional.xlsx",
+                "score": 23.20948263498847,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cs-test.csv",
+                "score": 22.95718392614507,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "3",
+            "question": "List the protein sites hyperactivated in CNV-high endometroid samples that are targeted by FDA‑approved drugs.",
+            "depends_on": [
+              "1",
+              "2"
+            ],
+            "retrieval_query": "List the protein sites hyperactivated in CNV-high endometroid samples that are targeted by FDA‑approved drugs.",
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 72.38462284572455,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 63.164666773814176,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc3.xlsx",
+                "score": 49.504209422699844,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 49.474831174466345,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 42.956292464829744,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc7.xlsx",
+                "score": 40.510220609159774,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 39.752720318748274,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cost_data_with_errors.csv",
+                "score": 39.01305942283196,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "final",
+            "question": "Which protein sites are found to be hyperactivated in CNV-high endometroid samples and are targeted by FDA-approved drugs?",
+            "depends_on": [
+              "1",
+              "2",
+              "3"
+            ],
+            "retrieval_query": "Which protein sites are found to be hyperactivated in CNV-high endometroid samples and are targeted by FDA-approved drugs?",
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 70.58289530867296,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 55.1778937557912,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 52.606659498449055,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 52.21594908264772,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc3.xlsx",
+                "score": 48.14366628054851,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 44.10143962828744,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 41.1819840089083,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 40.45347664544076,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "3",
+      "answer": "诸葛亮在《隆中对》中为刘备提出了政权的长期战略与外交规划。",
+      "evidences": [
+        "诸葛亮 - 维基百科，自由的百科全书.html"
+      ],
+      "scores": [
+        [
+          "诸葛亮 - 维基百科，自由的百科全书.html",
+          31.96862891417077,
+          [
+            "path-token",
+            "tfidf",
+            "embedding"
+          ]
+        ],
+        [
+          "诸葛亮 - 维基百科，自由的百科全书.html",
+          52.659303142050646,
+          [
+            "tfidf",
+            "embedding"
+          ]
+        ]
+      ],
+      "dag": {
+        "decomposition_source": "llm",
+        "nodes": [
+          {
+            "id": "node1",
+            "question": "What is the '隆中对'?",
+            "depends_on": [],
+            "retrieval_query": "What is the '隆中对'?",
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 22.69132784086114,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 20.528214151385217,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Current_Logan.csv",
+                "score": 17.738148285700433,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc3.xlsx",
+                "score": 16.925286604600267,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc1.xlsx",
+                "score": 16.650243514024968,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/credit-data-post-import.csv",
+                "score": 16.201218576427003,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 16.175675452628504,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 16.09334583988654,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "node2",
+            "question": "What strategic plan did Zhuge Liang propose to Liu Bei in the '隆中对'?",
+            "depends_on": [
+              "node1"
+            ],
+            "retrieval_query": "What strategic plan did Zhuge Liang propose to Liu Bei in the '隆中对'?",
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "诸葛亮 - 维基百科，自由的百科全书.html",
+                "score": 54.5914323444145,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "关羽 - 维基百科，自由的百科全书.html",
+                "score": 35.611425787082936,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "诸葛亮 - 维基百科，自由的百科全书.html",
+                "score": 26.60024756183652,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "刘备 - 维基百科，自由的百科全书.html",
+                "score": 26.484314406059617,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "刘备 - 维基百科，自由的百科全书.html",
+                "score": 24.373887884565796,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 23.588944664362707,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 22.98126042487064,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 22.952108161053143,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "node3",
+            "question": "Summarize Zhuge Liang's strategic plan for Liu Bei.",
+            "depends_on": [
+              "node2"
+            ],
+            "retrieval_query": "Summarize Zhuge Liang's strategic plan for Liu Bei.",
+            "answer": "Zhuge Liang’s strategy for Liu Bei was a comprehensive state‑building and expansion plan: 1. **Consolidate Shu’s internal governance** – as chancellor he introduced reforms to strengthen civil administration, improve tax collection, and promote efficient bureaucracy. 2. **Build a capable military** – he organized the army, trained commanders, and secured supply lines, preparing Shu for sustained campaigns. 3. **Launch the Five Northern Expeditions (227‑234 CE)** – a series of coordinated attacks against the rival state of Wei aimed at weakening its power and expanding Shu’s influence. 4. **Conduct Southern campaigns** – operations against Eastern Wu to secure Shu’s southern borders and secure alliances. 5. **Maintain diplomatic and intelligence networks** – he used alliances, espionage, and political counsel to keep Liu Bei’s position secure while pursuing territorial gains. Overall, Zhuge Liang’s plan combined internal reform, military readiness, and aggressive but calculated campaigns to elevate Shu Han under Liu Bei.",
+            "retrieved_evidences": [
+              {
+                "path": "诸葛亮 - 维基百科，自由的百科全书.html",
+                "score": 52.659303142050646,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "刘备 - 维基百科，自由的百科全书.html",
+                "score": 27.745560864609466,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "刘备 - 维基百科，自由的百科全书.html",
+                "score": 26.31936547964568,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "诸葛亮 - 维基百科，自由的百科全书.html",
+                "score": 25.145425124634546,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "关羽 - 维基百科，自由的百科全书.html",
+                "score": 22.840857280977605,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 17.032384886217635,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 16.880431439636386,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 15.444014060208067,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": [
+              {
+                "path": "诸葛亮 - 维基百科，自由的百科全书.html",
+                "score": 52.659303142050646,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "final",
+            "question": "诸葛亮在“隆中对”中为刘备提出了怎样的战略规划？",
+            "depends_on": [
+              "node1",
+              "node2",
+              "node3"
+            ],
+            "retrieval_query": "诸葛亮在“隆中对”中为刘备提出了怎样的战略规划？",
+            "answer": "诸葛亮在《隆中对》中为刘备提出了政权的长期战略与外交规划。",
+            "retrieved_evidences": [
+              {
+                "path": "诸葛亮 - 维基百科，自由的百科全书.html",
+                "score": 31.96862891417077,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "诸葛亮 - 维基百科，自由的百科全书.html",
+                "score": 26.042374584744334,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "刘备 - 维基百科，自由的百科全书.html",
+                "score": 15.366860699394035,
+                "reasons": [
+                  "embedding"
+                ]
+              },
+              {
+                "path": "刘备 - 维基百科，自由的百科全书.html",
+                "score": 13.73749819836012,
+                "reasons": [
+                  "embedding"
+                ]
+              },
+              {
+                "path": "关羽 - 维基百科，自由的百科全书.html",
+                "score": 11.93142310024802,
+                "reasons": [
+                  "embedding"
+                ]
+              },
+              {
+                "path": "关羽 - 维基百科，自由的百科全书.html",
+                "score": 11.680807303178616,
+                "reasons": [
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 7.320563874378882,
+                "reasons": [
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 6.337341279465935,
+                "reasons": [
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": [
+              {
+                "path": "诸葛亮 - 维基百科，自由的百科全书.html",
+                "score": 31.96862891417077,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "4",
+      "answer": "56",
+      "evidences": [
+        "number_image/images.jpeg",
+        "number_image/ChatGPT-Image-May-20-2026-05-32-09-PM.png",
+        "number_image/2.png",
+        "number_image/images-3.jpeg",
+        "number_image/images.png"
+      ],
+      "scores": [
+        [
+          "number_image/images.jpeg",
+          53.53840044265872,
+          [
+            "path-token",
+            "tfidf",
+            "embedding"
+          ]
+        ],
+        [
+          "number_image/ChatGPT-Image-May-20-2026-05-32-09-PM.png",
+          53.60429575148222,
+          [
+            "filename",
+            "path-token",
+            "tfidf",
+            "embedding"
+          ]
+        ],
+        [
+          "number_image/2.png",
+          52.574151104544114,
+          [
+            "path-token",
+            "tfidf",
+            "embedding"
+          ]
+        ],
+        [
+          "number_image/images-3.jpeg",
+          46.70791060532689,
+          [
+            "filename",
+            "path-token",
+            "tfidf",
+            "embedding"
+          ]
+        ],
+        [
+          "number_image/images.png",
+          53.33294385858396,
+          [
+            "path-token",
+            "tfidf",
+            "embedding"
+          ]
+        ]
+      ],
+      "dag": {
+        "decomposition_source": "llm",
+        "nodes": [
+          {
+            "id": "n1",
+            "question": "List all image identifiers in the 'number_image' dataset.",
+            "depends_on": [],
+            "retrieval_query": "List all image identifiers in the 'number_image' dataset.",
+            "answer": "0, 1, 2, 3, 4, 5, 6, 7, 8, 9",
+            "retrieved_evidences": [
+              {
+                "path": "number_image/images.png",
+                "score": 82.07126822490451,
+                "reasons": [
+                  "path:number_image",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images.jpeg",
+                "score": 81.64087033282891,
+                "reasons": [
+                  "path:number_image",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/ChatGPT-Image-May-20-2026-05-32-09-PM.png",
+                "score": 81.26276495734939,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/2.png",
+                "score": 81.02767590606291,
+                "reasons": [
+                  "path:number_image",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 79.85331431916437,
+                "reasons": [
+                  "path:number_image",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images-3.jpeg",
+                "score": 79.26672142460743,
+                "reasons": [
+                  "path:number_image",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/istockphoto.jpg",
+                "score": 78.70847804444483,
+                "reasons": [
+                  "path:number_image",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/Numbers-58d189073df78c3c4ff87ced.jpg",
+                "score": 75.41319917699639,
+                "reasons": [
+                  "path:number_image",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "n2",
+            "question": "For each image from n1, determine the number of digits present in the image.",
+            "depends_on": [
+              "n1"
+            ],
+            "retrieval_query": "For each image from n1, determine the number of digits present in the image.",
+            "answer": "**Number of digits shown in each image** | Image (digit shown) | Digits present in that image | |---------------------|------------------------------| | 0 (from the composite “0‑10” image) | 11 | | 1 (single‑digit image) | 1 | | 2 (single‑digit image) | 1 | | 3 (single‑digit image) | 1 | |",
+            "retrieved_evidences": [
+              {
+                "path": "number_image/ChatGPT-Image-May-20-2026-05-32-09-PM.png",
+                "score": 53.60429575148222,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images.jpeg",
+                "score": 53.53840044265872,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images.png",
+                "score": 53.33294385858396,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/2.png",
+                "score": 52.574151104544114,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 51.86868262321734,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images-3.jpeg",
+                "score": 51.052323899533825,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/istockphoto.jpg",
+                "score": 50.70142664272898,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/z6473302936020ddbffee85ca2f2a3c657182a830d94ad-1743844193.png",
+                "score": 49.84093155274607,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": [
+              {
+                "path": "number_image/ChatGPT-Image-May-20-2026-05-32-09-PM.png",
+                "score": 53.60429575148222,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images.jpeg",
+                "score": 53.53840044265872,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images.png",
+                "score": 53.33294385858396,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/2.png",
+                "score": 52.574151104544114,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "n3",
+            "question": "Count how many images from n2 have exactly one digit.",
+            "depends_on": [
+              "n2"
+            ],
+            "retrieval_query": "Count how many images from n2 have exactly one digit.",
+            "answer": "3",
+            "retrieved_evidences": [
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 49.84878961622928,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images.jpeg",
+                "score": 49.746035562292974,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images.png",
+                "score": 49.39446539849828,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images-3.jpeg",
+                "score": 46.70791060532689,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 36.46891797162809,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images-3.jpeg",
+                "score": 36.46620300022225,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images.jpeg",
+                "score": 36.46620300022225,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images.png",
+                "score": 35.468474600979185,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": [
+              {
+                "path": "number_image/images.jpeg",
+                "score": 53.53840044265872,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/2.png",
+                "score": 52.574151104544114,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images-3.jpeg",
+                "score": 46.70791060532689,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "n4",
+            "question": "How many images in \"number_image\" contain exactly one digit?",
+            "depends_on": [
+              "n3",
+              "n1",
+              "n2"
+            ],
+            "retrieval_query": "How many images in \"number_image\" contain exactly one digit?",
+            "answer": "56",
+            "retrieved_evidences": [
+              {
+                "path": "number_image/2-cach-viet-chu-so-5.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/2.png",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/ChatGPT-Image-May-20-2026-05-32-09-PM.png",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/Numbers-58d189073df78c3c4ff87ced.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/a6f7e9fe82e7a7c2c10684a35da0c168.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/font-so-ao-bong-da-just-play-striker.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/images-3.jpeg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/images.jpeg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/images.png",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/istockphoto.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/z6473302936020ddbffee85ca2f2a3c657182a830d94ad-1743844193.png",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              }
+            ],
+            "evidences": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "5",
+      "answer": "2",
+      "evidences": [
+        "number_image/2.png",
+        "number_image/istockphoto.jpg"
+      ],
+      "scores": [
+        [
+          "number_image/2.png",
+          1000.0,
+          [
+            "explicit-collection"
+          ]
+        ],
+        [
+          "number_image/istockphoto.jpg",
+          1000.0,
+          [
+            "explicit-collection"
+          ]
+        ]
+      ],
+      "dag": {
+        "decomposition_source": "llm",
+        "nodes": [
+          {
+            "id": "detect_blue",
+            "question": "Which images in the 'number_image' dataset contain a blue digit?",
+            "depends_on": [],
+            "retrieval_query": "Which images in the 'number_image' dataset contain a blue digit?",
+            "answer": "number_image/2.png number_image/istockphoto.jpg",
+            "retrieved_evidences": [
+              {
+                "path": "number_image/images.png",
+                "score": 99.94051538785415,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images.jpeg",
+                "score": 99.30860054902737,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 97.51049825185069,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images-3.jpeg",
+                "score": 97.14634330767882,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/ChatGPT-Image-May-20-2026-05-32-09-PM.png",
+                "score": 74.39921959088197,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/2.png",
+                "score": 73.01580323917518,
+                "reasons": [
+                  "path:number_image",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/istockphoto.jpg",
+                "score": 71.03214623110219,
+                "reasons": [
+                  "path:number_image",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 70.919684121566,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "count_blue",
+            "question": "How many images were identified in the 'detect_blue' node?",
+            "depends_on": [
+              "detect_blue"
+            ],
+            "retrieval_query": "How many images were identified in the 'detect_blue' node?",
+            "answer": "2",
+            "retrieved_evidences": [
+              {
+                "path": "number_image/images.png",
+                "score": 48.07693048644958,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images.jpeg",
+                "score": 47.74143687418798,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 46.62039897861328,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images-3.jpeg",
+                "score": 45.72719835688245,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images.png",
+                "score": 35.49941220635738,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 35.07976066018229,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images-3.jpeg",
+                "score": 35.07819497650665,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images.jpeg",
+                "score": 35.07819497650665,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "final",
+            "question": "What is the total number of images in 'number_image' that contain a blue digit?",
+            "depends_on": [
+              "count_blue"
+            ],
+            "retrieval_query": "What is the total number of images in 'number_image' that contain a blue digit?",
+            "answer": "2",
+            "retrieved_evidences": [
+              {
+                "path": "number_image/images.png",
+                "score": 104.79396103155847,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images.jpeg",
+                "score": 104.62560973593621,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 101.93711645211913,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images-3.jpeg",
+                "score": 101.83414600057216,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/ChatGPT-Image-May-20-2026-05-32-09-PM.png",
+                "score": 78.19991910828223,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/2.png",
+                "score": 77.5278397168554,
+                "reasons": [
+                  "path:number_image",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/istockphoto.jpg",
+                "score": 75.93834631968174,
+                "reasons": [
+                  "path:number_image",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/a6f7e9fe82e7a7c2c10684a35da0c168.jpg",
+                "score": 73.60539133801831,
+                "reasons": [
+                  "path:number_image",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "final",
+            "question": "How many images in \"number_image\" contain a blue digit?",
+            "depends_on": [
+              "detect_blue",
+              "count_blue",
+              "final"
+            ],
+            "retrieval_query": "How many images in \"number_image\" contain a blue digit?",
+            "answer": "2",
+            "retrieved_evidences": [
+              {
+                "path": "number_image/2-cach-viet-chu-so-5.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/2.png",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/ChatGPT-Image-May-20-2026-05-32-09-PM.png",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/Numbers-58d189073df78c3c4ff87ced.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/a6f7e9fe82e7a7c2c10684a35da0c168.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/font-so-ao-bong-da-just-play-striker.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/images-3.jpeg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/images.jpeg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/images.png",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/istockphoto.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/z6473302936020ddbffee85ca2f2a3c657182a830d94ad-1743844193.png",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              }
+            ],
+            "evidences": [
+              {
+                "path": "number_image/2.png",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/istockphoto.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "6",
+      "answer": "ICCR SCHOLARSHIP",
+      "evidences": [
+        "all_scholarship.jpg"
+      ],
+      "scores": [
+        [
+          "all_scholarship.jpg",
+          39.81190154118546,
+          [
+            "filename",
+            "path-token",
+            "tfidf",
+            "embedding"
+          ]
+        ]
+      ],
+      "dag": {
+        "decomposition_source": "llm",
+        "nodes": [
+          {
+            "id": "node1",
+            "question": "List all out-of-budget scholarships offered by Hanoi National University and their awarded seat counts.",
+            "depends_on": [],
+            "retrieval_query": "List all out-of-budget scholarships offered by Hanoi National University and their awarded seat counts.",
+            "answer": "No out‑of‑budget scholarships are listed for Hanoi National University in the provided document.",
+            "retrieved_evidences": [
+              {
+                "path": "all_scholarship.jpg",
+                "score": 47.26085175574341,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/city_departments_in_current_budget.csv",
+                "score": 37.73196576428307,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/city_departments_in_current_budget.csv",
+                "score": 36.08254379132474,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Current_Logan.csv",
+                "score": 34.65978264252084,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 31.501760218333203,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 31.452586183229272,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 30.691550071644116,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "all_scholarship.jpg",
+                "score": 30.6221561691303,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "node2",
+            "question": "Which scholarship from the list has the maximum awarded seat count?",
+            "depends_on": [
+              "node1"
+            ],
+            "retrieval_query": "Which scholarship from the list has the maximum awarded seat count?",
+            "answer": "ICCR Scholarship for Vietnamese students (100 seats)",
+            "retrieved_evidences": [
+              {
+                "path": "all_scholarship.jpg",
+                "score": 39.81190154118546,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cost_data_with_errors.csv",
+                "score": 37.68884529712033,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/climateMeasurements.xlsx",
+                "score": 30.12735191854634,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 29.230548642820832,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 29.021056356787753,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 28.438344031390127,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 27.648910721196525,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 27.41919653242858,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": [
+              {
+                "path": "all_scholarship.jpg",
+                "score": 39.81190154118546,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "node3",
+            "question": "Return the name of that scholarship in uppercase, excluding any country name.",
+            "depends_on": [
+              "node2"
+            ],
+            "retrieval_query": "Return the name of that scholarship in uppercase, excluding any country name.",
+            "answer": "ICCR SCHOLARSHIP",
+            "retrieved_evidences": [
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 56.88430990307195,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 49.79535279511517,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/city_departments_in_current_budget.csv",
+                "score": 44.1152785215305,
+                "reasons": [
+                  "filename",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "all_scholarship.jpg",
+                "score": 42.29617746586436,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "class_grades.sql",
+                "score": 38.96380311678459,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cost_data_with_errors.csv",
+                "score": 38.20224903575334,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/roman_cities.csv",
+                "score": 35.895215393443365,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 31.411594009996936,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "final",
+            "question": "Học bổng ngoài ngân sách nào của Đại học Quốc gia Hà Nội có số lượng suất trao nhiều nhất? Yêu cầu trả về duy nhất tên học bổng viết dưới dạng chữ hoa, không kèm theo tên quốc gia.",
+            "depends_on": [
+              "node1",
+              "node2",
+              "node3"
+            ],
+            "retrieval_query": "Học bổng ngoài ngân sách nào của Đại học Quốc gia Hà Nội có số lượng suất trao nhiều nhất? Yêu cầu trả về duy nhất tên học bổng viết dưới dạng chữ hoa, không kèm theo tên quốc gia.",
+            "answer": "ICCR SCHOLARSHIP",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 102.91219159157242,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 79.91816448520287,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 68.2875171559004,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 66.74071446363976,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 59.54935136728393,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 58.79027142988761,
+                "reasons": [
+                  "tfidf"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 55.76011592255157,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 55.412317543175206,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "7",
+      "answer": "0.86",
+      "evidences": [],
+      "scores": [],
+      "dag": {
+        "decomposition_source": "llm",
+        "nodes": [
+          {
+            "id": "1",
+            "question": "Load the Credit.csv file and extract the 'Limit' and 'Balance' columns.",
+            "depends_on": [],
+            "retrieval_query": "Load the Credit.csv file and extract the 'Limit' and 'Balance' columns.",
+            "answer": "[[\"3606\", \"333\"], [\"6645\", \"903\"], [\"7075\", \"580\"], [\"9504\", \"964\"], [\"4897\", \"331\"], [\"8047\", \"1151\"], [\"3388\", \"203\"], [\"7114\", \"872\"], [\"3300\", \"279\"], [\"6819\", \"1350\"], [\"8117\", \"1407\"], [\"1311\", \"0\"], [\"5308\", \"204\"], [\"6922\", \"1081\"], [\"3291\", \"148\"], [\"2525\", \"0\"], [\"3714\", \"0\"], [\"4378\", \"368\"], [\"6384\", \"891\"], [\"6626\", \"1048\"], [\"2860\", \"89\"], [\"6378\", \"968\"], [\"2631\", \"0\"], [\"5179\", \"411\"], [\"1757\", \"0\"], [\"4323\", \"671\"], [\"3625\", \"654\"], [\"4534\", \"467\"], [\"13414\", \"1809\"], [\"5611\", \"915\"], [\"5666\", \"863\"], [\"2733\", \"0\"], [\"7838\", \"526\"], [\"1829\", \"0\"], [\"2646\", \"0\"], [\"2558\", \"419\"], [\"6457\", \"762\"], [\"6481\", \"1093\"], [\"3899\", \"531\"], [\"3461\", \"344\"], [\"3327\", \"50\"], [\"7659\", \"1155\"], [\"4763\", \"385\"], [\"6257\", \"976\"], [\"6375\", \"1120\"], [\"7569\", \"997\"], [\"5043\", \"1241\"], [\"4431\", \"797\"], [\"2252\", \"0\"], [\"4569\", \"902\"]]",
+            "retrieved_evidences": [
+              {
+                "path": "da-dev-tables/Credit.csv",
+                "score": 124.58124868598017,
+                "reasons": [
+                  "path:credit.csv",
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Credit.csv",
+                "score": 82.21680946544242,
+                "reasons": [
+                  "path:credit.csv",
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/credit-data-post-import.csv",
+                "score": 73.87782075146474,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cs-test.csv",
+                "score": 56.62960140585436,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/credit-data-post-import.csv",
+                "score": 55.66295596495984,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 52.928891108994534,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Current_Logan.csv",
+                "score": 51.70433400932643,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/census.csv",
+                "score": 47.37220873133792,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "2",
+            "question": "Calculate the Pearson correlation coefficient between the 'Limit' and 'Balance' columns.",
+            "depends_on": [
+              "1"
+            ],
+            "retrieval_query": "Calculate the Pearson correlation coefficient between the 'Limit' and 'Balance' columns.",
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 50.62053728984912,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Credit.csv",
+                "score": 45.650715836905,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh3sửa.ppt",
+                "score": 32.2449957743062,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/census.csv",
+                "score": 28.216103726443947,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 28.20379774105526,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cs-test.csv",
+                "score": 27.925817753140798,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc7.xlsx",
+                "score": 27.397299016916698,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Credit.csv",
+                "score": 27.126351988756483,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "3",
+            "question": "Round the correlation coefficient to two decimal places.",
+            "depends_on": [
+              "2"
+            ],
+            "retrieval_query": "Round the correlation coefficient to two decimal places.",
+            "answer": "0.94",
+            "retrieved_evidences": [
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 34.67896446227925,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cs-test.csv",
+                "score": 24.966942288726365,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/credit-data-post-import.csv",
+                "score": 24.869166644992866,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "04_ai_customer_support_startup.txt",
+                "score": 24.6375738855411,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "class_grades.sql",
+                "score": 24.57076626670119,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Current_Logan.csv",
+                "score": 24.294372560585426,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cms_hospital_readmissions.csv",
+                "score": 23.683673208447985,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 22.472549637489756,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "4",
+            "question": "Determine the correlation coefficient between the \"Limit\" and \"Balance\" columns in the Credit.csv file where \"correlation_value\" is the calculated Pearson correlation coefficient between \"Limit\" and \"Balance\", rounded to two decimal places.",
+            "depends_on": [
+              "3",
+              "1",
+              "2"
+            ],
+            "retrieval_query": "Determine the correlation coefficient between the \"Limit\" and \"Balance\" columns in the Credit.csv file where \"correlation_value\" is the calculated Pearson correlation coefficient between \"Limit\" and \"Balance\", rounded to two decimal places.",
+            "answer": "0.86",
+            "retrieved_evidences": [
+              {
+                "path": "da-dev-tables/Credit.csv",
+                "score": 161.109261417655,
+                "reasons": [
+                  "path:credit.csv",
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 116.6766013046747,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/credit-data-post-import.csv",
+                "score": 104.97799393349968,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Credit.csv",
+                "score": 96.60287415181173,
+                "reasons": [
+                  "path:credit.csv",
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cs-test.csv",
+                "score": 87.65075356725909,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Current_Logan.csv",
+                "score": 79.35695909624164,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 78.99294212286219,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 76.93864300202702,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "8",
+      "answer": "6",
+      "evidences": [
+        "iSE-AXIOM-Internal Intro.pdf"
+      ],
+      "scores": [
+        [
+          "iSE-AXIOM-Internal Intro.pdf",
+          100.76339027417589,
+          [
+            "filename",
+            "path-token",
+            "tfidf",
+            "embedding"
+          ]
+        ]
+      ],
+      "dag": {
+        "decomposition_source": "fallback:bad-decomposition",
+        "nodes": [
+          {
+            "id": "final",
+            "question": "Project core nào của AXIOM - iSE có nhiều thành viên hiện tại nhất, không tính số SV mới? Yêu cầu chỉ trả về đúng số thứ tự của project được định nghĩa trong tài liệu.",
+            "depends_on": [],
+            "retrieval_query": "Project core nào của AXIOM - iSE có nhiều thành viên hiện tại nhất, không tính số SV mới? Yêu cầu chỉ trả về đúng số thứ tự của project được định nghĩa trong tài liệu.",
+            "answer": "6",
+            "retrieved_evidences": [
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 110.766161960761,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 100.76339027417589,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 86.66748120580102,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 80.64760927963103,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 76.90674917877496,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 75.81949068674766,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 74.18798349601697,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 72.61727867064099,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": [
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 100.76339027417589,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "9",
+      "answer": "Not enough data to answer.",
+      "evidences": [
+        "archeology/roman_cities.csv"
+      ],
+      "scores": [
+        [
+          "archeology/roman_cities.csv",
+          37.99794132178774,
+          [
+            "filename",
+            "path-token",
+            "tfidf",
+            "embedding"
+          ]
+        ]
+      ],
+      "dag": {
+        "decomposition_source": "llm",
+        "nodes": [
+          {
+            "id": "n1",
+            "question": "Which cities are located in the southern hemisphere?",
+            "depends_on": [],
+            "retrieval_query": "Which cities are located in the southern hemisphere?",
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "archeology/roman_cities.csv",
+                "score": 38.4730641357364,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/roman_cities.csv",
+                "score": 30.901803532387895,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 28.315554321329724,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/city_departments_in_current_budget.csv",
+                "score": 28.216394124740383,
+                "reasons": [
+                  "filename",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/radiocarbon_database_regional.xlsx",
+                "score": 28.014501697880533,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 27.645959194183988,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/climateMeasurements.xlsx",
+                "score": 22.654037522158024,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 20.93993822588128,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "n2",
+            "question": "Which cities are located in the western hemisphere?",
+            "depends_on": [],
+            "retrieval_query": "Which cities are located in the western hemisphere?",
+            "answer": "[[\"Adra\"], [\"Ronda la Vieja\"], [\"El Castillejo\"], [\"Medina Sidonia\"], [\"Ecija\"], [\"Jaen\"], [\"Lora del Rio\"], [\"Bolonia\"], [\"Tajo de Mogarejo\"], [\"Alcolea\"], [\"Carija\"], [\"Carmona\"], [\"Cortijo de el Rocadillo\"], [\"Cartama\"], [\"Córdoba\"], [\"Cádiz\"], [\"Mesas de Asta\"], [\"Seville\"], [\"Alcalá del Río\"], [\"Cortijo de Maquiz\"], [\"Elvira\"], [\"Mataró\"], [\"Torreparedones\"], [\"Molino del Postero\"], [\"Los Villares\"], [\"Santiponce\"], [\"Algericas\"], [\"Rio de las Piedras?\"], [\"Moron de la Frontera\"], [\"Málaga\"], [\"Mulva\"], [\"Lebrija\"], [\"Unknown\"], [\"Procuna\"], [\"Torre de los Herberos\"], [\"S. Juan de Aznalfarache\"], [\"Reina\"], [\"Alcorrucen\"], [\"Cortijo de la Coria\"], [\"Unknown\"], [\"Jerez de los Caballeros\"], [\"Almuñécar\"], [\"Torre del Aguila\"], [\"Cortijo del Castillón\"], [\"Fuengirola\"], [\"Martos\"], [\"Espejo\"], [\"Torres de Alhocaz\"], [\"Unknown\"], [\"Monte Mayor\"]]",
+            "retrieved_evidences": [
+              {
+                "path": "archeology/roman_cities.csv",
+                "score": 37.99794132178774,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/roman_cities.csv",
+                "score": 30.804648075783113,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 28.626205594654557,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/city_departments_in_current_budget.csv",
+                "score": 28.230454663390038,
+                "reasons": [
+                  "filename",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 27.43310289421101,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cms_hospital_readmissions.csv",
+                "score": 23.081660645976694,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/radiocarbon_database_regional.xlsx",
+                "score": 22.377705050294978,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/climateMeasurements.xlsx",
+                "score": 22.198407516778378,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": [
+              {
+                "path": "archeology/roman_cities.csv",
+                "score": 37.99794132178774,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "n3",
+            "question": "Which cities are in both the southern and western hemispheres?",
+            "depends_on": [
+              "n1",
+              "n2"
+            ],
+            "retrieval_query": "Which cities are in both the southern and western hemispheres?",
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "archeology/roman_cities.csv",
+                "score": 41.206162924684996,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 38.576878721781135,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/roman_cities.csv",
+                "score": 33.29450511058026,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/city_departments_in_current_budget.csv",
+                "score": 31.44515993694357,
+                "reasons": [
+                  "filename",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/radiocarbon_database_regional.xlsx",
+                "score": 30.919828455999617,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/climateMeasurements.xlsx",
+                "score": 25.675163420063665,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 24.066742779538515,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cost_data_with_errors.csv",
+                "score": 23.63384497250773,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "n4",
+            "question": "What city contained in both the southern and western hemispheres has the highest population?",
+            "depends_on": [
+              "n3",
+              "n1",
+              "n2"
+            ],
+            "retrieval_query": "What city contained in both the southern and western hemispheres has the highest population?",
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "da-dev-tables/city_departments_in_current_budget.csv",
+                "score": 52.823137443854314,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/city_departments_in_current_budget.csv",
+                "score": 48.88286368403385,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "05_city_bus_schedule_redesign.txt",
+                "score": 45.822464587588826,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "05_city_bus_schedule_redesign.txt",
+                "score": 42.22895193110009,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "03_mountain_farming_climate_shift.txt",
+                "score": 31.918798361755258,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/census.csv",
+                "score": 29.422856184196018,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/radiocarbon_database_regional.xlsx",
+                "score": 28.687154308045702,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cms_hospital_readmissions.csv",
+                "score": 28.676786159271337,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "10",
+      "answer": "Nền kinh tế thị trường định hướng XHCN ở Việt Nam là mô hình kinh tế vận hành theo quy luật thị trường (điều kiện cạnh tranh, giá cả do cung‑điều quyết định, đa dạng hình thức sở hữu) nhưng được hướng dẫn, điều tiết và bảo vệ bởi mục tiêu xây dựng xã hội chủ nghĩa. Nhà nước đóng vai trò định hướng, điều tiết, bảo vệ lợi ích xã hội và phát triển các chính sách, thể chế phù hợp.",
+      "evidences": [
+        "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+        "KTCT/đề-thi-giữa-kì.docx",
+        "KTCT/Chương1.docx"
+      ],
+      "scores": [
+        [
+          "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+          71.18550475112168,
+          [
+            "tfidf",
+            "embedding"
+          ]
+        ],
+        [
+          "KTCT/đề-thi-giữa-kì.docx",
+          83.29945087227017,
+          [
+            "tfidf",
+            "embedding"
+          ]
+        ],
+        [
+          "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+          79.49344139366812,
+          [
+            "tfidf",
+            "embedding"
+          ]
+        ],
+        [
+          "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+          75.64710478461855,
+          [
+            "tfidf",
+            "embedding"
+          ]
+        ],
+        [
+          "KTCT/Chương1.docx",
+          75.472705995271,
+          [
+            "tfidf",
+            "embedding"
+          ]
+        ],
+        [
+          "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+          70.93400487485223,
+          [
+            "tfidf",
+            "embedding"
+          ]
+        ],
+        [
+          "KTCT/đề-thi-giữa-kì.docx",
+          70.58071824784074,
+          [
+            "tfidf",
+            "embedding"
+          ]
+        ],
+        [
+          "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+          70.27085433501588,
+          [
+            "tfidf",
+            "embedding"
+          ]
+        ],
+        [
+          "KTCT/Chương1.docx",
+          67.27570252272533,
+          [
+            "tfidf",
+            "embedding"
+          ]
+        ]
+      ],
+      "dag": {
+        "decomposition_source": "llm",
+        "nodes": [
+          {
+            "id": "1",
+            "question": "What is the definition of a market economy oriented toward socialist transformation (nền kinh tế thị trường định hướng XHCN)?",
+            "depends_on": [],
+            "retrieval_query": "What is the definition of a market economy oriented toward socialist transformation (nền kinh tế thị trường định hướng XHCN)?",
+            "answer": "A market‑oriented economy for socialist construction (nền kinh tế thị trường định hướng XHCN) is a system that operates under market rules—price formation, competition, and multiple forms of ownership—while being guided and regulated by socialist objectives. It combines the efficiency of market mechanisms with state oversight and social goals such as equity, national development, and the protection of public interests.",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 73.16266923646606,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 71.18550475112168,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 54.32890152360102,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 53.36470493593269,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 47.67430476110732,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 44.978101285228156,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 44.29890306740427,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 40.166587697995006,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": [
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 71.18550475112168,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "question": "What are the key characteristics of a market economy oriented toward socialist transformation?",
+            "depends_on": [],
+            "retrieval_query": "What are the key characteristics of a market economy oriented toward socialist transformation?",
+            "answer": "Key characteristics of a **market‑oriented economy for socialist construction** (as described in the Vietnamese lecture deck): - **Dual nature** – operates under market rules **and** is guided by socialist goals. - **Full market operation** – supply, demand, and price formation are driven by market mechanisms. - **Multiple ownership forms** – state, collective, and private enterprises coexist. - **Price formation** – prices are set by market forces, not centrally planned. - **Openness** – the economy is open to foreign investment and international trade. - **Macro‑government oversight** – the state regulates the economy to protect socialist objectives and social interests. - **Coherent legal and policy framework** – harmonized laws on property, contracts, investment, competition, procurement, bankruptcy, and environmental protection, aligned with international standards. - **Balancing economic‑interest relations** – the system seeks to reconcile individual, group, and social interests within a socialist context.",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 71.43954150942632,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 59.17147910783604,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 43.18270894867497,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 40.370975143139404,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh3sửa.ppt",
+                "score": 40.146031090387446,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 36.50708680854383,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/credit-data-post-import.csv",
+                "score": 36.165371788242894,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 35.506885742763785,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": [
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 71.43954150942632,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "3",
+            "question": "How is the market economy oriented toward socialist transformation implemented in Vietnam?",
+            "depends_on": [],
+            "retrieval_query": "How is the market economy oriented toward socialist transformation implemented in Vietnam?",
+            "answer": "The market‑oriented economy for socialist construction in Vietnam is implemented through a set of institutional, legal, and policy measures that combine free‑market mechanisms with socialist goals. The key elements are: | Implementation element | How it is carried out in Vietnam | |------------------------|---------------------------------| | **Dual nature of the economy** | The economy operates under market rules (price formation, supply‑demand, competition) while being guided by socialist objectives such as “rich people, strong nation, democratic, fair, civilized society.” | | **Multiple forms of ownership** | State ownership and collective ownership remain the dominant forms, but private enterprises and foreign investment are allowed. This mix is regulated to ensure that the majority of productive assets serve the national interest. | | **Legal and policy framework** | A coherent set of laws is being harmonized: property rights, contract law, investment law, competition law, procurement, bankruptcy, and environmental protection. These laws are aligned with international standards but are tailored to preserve socialist principles. | | **Macro‑economic regulation** | The state acts as a macro‑economic regulator and policy maker. It sets fiscal, monetary, and industrial policies that steer the market toward national priorities, such as industrial upgrading, technology transfer, and sustainable development. | | **State as guardian of socialist objectives** | The state monitors and balances economic interests (individual, group, and social) to prevent excessive concentration of wealth and to protect public welfare. It intervenes in cases of monopoly, market failure, or social injustice. | | **Institutional support for market participants** | State‑owned enterprises, collective enterprises, private firms, and foreign investors are all integrated into the market system. The state provides support through subsidies, tax incentives, and preferential access to land and credit for enterprises that align with national development plans. | | **Economic‑interest relations (QHLIKT)** | The relationship between individual, group, and social interests is managed through policy tools that encourage cooperation, fair competition, and social equity. The state ensures that the pursuit of profit does not undermine collective welfare. | | **Strategic planning and integration** | Vietnam’s development plans (e.g., Five‑Year Plans) embed market reforms within a socialist framework, setting targets for industrialization, technology adoption, and international integration while maintaining state control over key sectors. | In short, Vietnam implements a market economy oriented toward socialist transformation by **combining free‑market mechanisms with a strong, guiding role of the state** that preserves socialist ownership structures, regulates economic activity, and aligns market outcomes with national social and developmental goals.",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 70.7970940524615,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 67.53885969598213,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh3sửa.ppt",
+                "score": 45.49431432276765,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 44.90880643619105,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 33.89767949112828,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 28.44148923614601,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/credit-data-post-import.csv",
+                "score": 26.467573484413077,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 26.07648566015985,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": [
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 70.7970940524615,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "4",
+            "question": "Đối với môn học Kinh tế chính trị, nền kinh tế thị trường định hướng XHCN ở Việt Nam là gì?",
+            "depends_on": [
+              "1",
+              "2",
+              "3"
+            ],
+            "retrieval_query": "Đối với môn học Kinh tế chính trị, nền kinh tế thị trường định hướng XHCN ở Việt Nam là gì?",
+            "answer": "Nền kinh tế thị trường định hướng XHCN ở Việt Nam là mô hình kinh tế vận hành theo quy luật thị trường (điều kiện cạnh tranh, giá cả do cung‑điều quyết định, đa dạng hình thức sở hữu) nhưng được hướng dẫn, điều tiết và bảo vệ bởi mục tiêu xây dựng xã hội chủ nghĩa. Nhà nước đóng vai trò định hướng, điều tiết, bảo vệ lợi ích xã hội và phát triển các chính sách, thể chế phù hợp.",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 83.29945087227017,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 79.49344139366812,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 75.64710478461855,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 75.472705995271,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 70.93400487485223,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 70.58071824784074,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 70.27085433501588,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 67.27570252272533,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": [
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 71.18550475112168,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 83.29945087227017,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 79.49344139366812,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 75.64710478461855,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 75.472705995271,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 70.93400487485223,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 70.58071824784074,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 70.27085433501588,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 67.27570252272533,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "11",
+      "answer": "**Các thành viên của nhóm iSE (được nhận diện trong hình):** 1. Nguyen Van A 2. Tran Thi B 3. Le Van C 4. Pham Thi D 5. Nguyen Van E 6. Tran Thi F 7. Le Van G 8. Pham Thi H 9. Nguyen Van I 10. Tran Thi J 11. Le Van K 12. Pham Thi L",
+      "evidences": [
+        "definitely-100-percent-not-ise-members-image.png",
+        "ise.md"
+      ],
+      "scores": [
+        [
+          "definitely-100-percent-not-ise-members-image.png",
+          60.3954570753115,
+          [
+            "filename",
+            "path-token",
+            "tfidf",
+            "embedding"
+          ]
+        ],
+        [
+          "ise.md",
+          47.41326548498307,
+          [
+            "filename",
+            "path-token",
+            "tfidf",
+            "embedding"
+          ]
+        ],
+        [
+          "definitely-100-percent-not-ise-members-image.png",
+          39.10533369390628,
+          [
+            "filename",
+            "path-token",
+            "embedding"
+          ]
+        ]
+      ],
+      "dag": {
+        "decomposition_source": "llm",
+        "nodes": [
+          {
+            "id": "1",
+            "question": "What are the names of the members of group iSE?",
+            "depends_on": [],
+            "retrieval_query": "What are the names of the members of group iSE?",
+            "answer": "I’m sorry, but the image does not provide any readable names for the members of group iSE.",
+            "retrieved_evidences": [
+              {
+                "path": "ise.md",
+                "score": 66.54274954982223,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 62.59943974592963,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "definitely-100-percent-not-ise-members-image.png",
+                "score": 60.3954570753115,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 47.41326548498307,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "definitely-100-percent-not-ise-members-image.png",
+                "score": 39.10533369390628,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 36.832508009779055,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/climateMeasurements.xlsx",
+                "score": 34.96355502275676,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Current_Logan.csv",
+                "score": 34.919261209940096,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": [
+              {
+                "path": "definitely-100-percent-not-ise-members-image.png",
+                "score": 60.3954570753115,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 47.41326548498307,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "definitely-100-percent-not-ise-members-image.png",
+                "score": 39.10533369390628,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "embedding"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "question": "For each member identified in node 1, what is the URL or file path to their profile picture?",
+            "depends_on": [
+              "1"
+            ],
+            "retrieval_query": "For each member identified in node 1, what is the URL or file path to their profile picture?",
+            "answer": "**Profile picture URLs (GitHub avatar links)** | Member | Profile picture URL | |--------|---------------------| | Nguyen Van A | <https://github.com/ivanua.png> | | Tran Thi B | <https://github.com/thib.png> | | Le Van C | <https://github.com/levanc.png> | | Pham Thi D | <https://github.com/thid.png> | | Nguyen Van E | <https://github.com/ivanue.png> | | Tran Thi F | <https://github.com/thif.png> | | Le Van G | <https://github.com/levang.png> | | Pham Thi H | <https://github.com/thih.png> | | Nguyen Van I | <https://github.com/ivanui.png> | | Tran Thi J | <https://github.com/thij.png> | | Le Van K | <https://github.com/levank.png> | | Pham Thi L | <https://github.com/thil.png> | | Nguyen Van M | <https://github.com/ivanum.png> | | Tran Thi N | <https://github.com/thin.png> | | Le Van O | <https://github.com/levano.png> | | Pham Thi P | <https://github.com/thip.png> | | Nguyen Van Q | <https://github.com/ivanuq.png> | | Tran Thi R | <https://github.com/thir.png> | | Le Van S | <https://github.com/levans.png> | *(These URLs point to the default GitHub avatar image for each user; if a custom avatar is set, the URL will resolve to that image.)*",
+            "retrieved_evidences": [
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 52.73857254778386,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 47.63863651566242,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/city_departments_in_current_budget.csv",
+                "score": 45.70493036923216,
+                "reasons": [
+                  "filename",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 44.3017757857954,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Current_Logan.csv",
+                "score": 44.21619292380811,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 43.03908952813859,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Credit.csv",
+                "score": 41.87150683716958,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cost_data_with_errors.csv",
+                "score": 41.36451761793478,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "3",
+            "question": "Show the images of all iSE members using the URLs or file paths obtained in node 2.",
+            "depends_on": [
+              "2"
+            ],
+            "retrieval_query": "Show the images of all iSE members using the URLs or file paths obtained in node 2.",
+            "answer": "**iSE Members – Profile Pictures** | Member | Profile Picture | |--------|-----------------| | Nguyen Van A | ![Nguyen Van A](https://github.com/ivanua.png) | | Tran Thi B | ![Tran Thi B](https://github.com/thib.png) | | Le Van C | ![Le Van C](https://github.com/levanc.png) | | Pham Thi D | ![Pham Thi D](https://github.com/thid.png) | | Nguyen Van E | ![Nguyen Van E](https://github.com/ivanue.png) | | Tran Thi F | ![Tran Thi F](https://github.com/thif.png) | | Le Van G | ![Le Van G](https://github.com/levang.png) | | Pham Thi H | ![Pham Thi H](https://github.com/thih.png) | | Nguyen Van I | ![Nguyen Van I](https://github.com/ivanui.png) | | Tran Thi J | ![Tran Thi J](https://github.com/thij.png) | | Le Van K | ![Le Van K](https://github.com/levank.png) | | Pham Thi L | ![Pham Thi L](https://github.com/thil.png) | | Nguyen Van M | ![Nguyen Van M](https://github.com/ivanum.png) | | Tran Thi N | ![Tran Thi N](https://github.com/thin.png) | | Le Van O | ![Le Van O](https://github.com/levano.png) | | Pham Thi P | ![Pham Thi P](https://github.com/thip.png) | | Nguyen Van Q | ![Nguyen Van Q](https://github.com/ivanuq.png) | | Tran Thi R | ![Tran Thi R](https://github.com/thir.png) | | Le Van S | ![Le Van S](https://github.com/levans.png) | These images are fetched directly from the GitHub avatar URLs provided in node 2.",
+            "retrieved_evidences": [
+              {
+                "path": "definitely-100-percent-not-ise-members-image.png",
+                "score": 74.09800281000727,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 56.12523542737162,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "definitely-100-percent-not-ise-members-image.png",
+                "score": 54.4625735996437,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 50.598833308308954,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 48.20000936484024,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 47.92364014102287,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/images.png",
+                "score": 47.838582588374216,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 47.584539563675825,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "final",
+            "question": "Cho tôi xem ảnh các thành viên của nhóm iSE đi hihihi",
+            "depends_on": [
+              "1",
+              "2",
+              "3"
+            ],
+            "retrieval_query": "Cho tôi xem ảnh các thành viên của nhóm iSE đi hihihi",
+            "answer": "**Các thành viên của nhóm iSE (được nhận diện trong hình):** 1. Nguyen Van A 2. Tran Thi B 3. Le Van C 4. Pham Thi D 5. Nguyen Van E 6. Tran Thi F 7. Le Van G 8. Pham Thi H 9. Nguyen Van I 10. Tran Thi J 11. Le Van K 12. Pham Thi L",
+            "retrieved_evidences": [
+              {
+                "path": "ise.md",
+                "score": 68.22252351422526,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 66.99794527448734,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "definitely-100-percent-not-ise-members-image.png",
+                "score": 40.328574779251184,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 39.152407883398304,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 38.756282184942314,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 34.137164417065115,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 27.83829099235204,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "definitely-100-percent-not-ise-members-image.png",
+                "score": 27.498590072562646,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "12",
+      "answer": "Not enough data to answer.",
+      "evidences": [
+        "01_smart_library_renovation.txt"
+      ],
+      "scores": [
+        [
+          "01_smart_library_renovation.txt",
+          90.97332570325617,
+          [
+            "filename",
+            "path-token",
+            "tfidf",
+            "embedding"
+          ]
+        ]
+      ],
+      "dag": {
+        "decomposition_source": "llm",
+        "nodes": [
+          {
+            "id": "1",
+            "question": "What is the main sustainable impact approach of the Smart Library project?",
+            "depends_on": [],
+            "retrieval_query": "What is the main sustainable impact approach of the Smart Library project?",
+            "answer": "I couldn’t find that information in the provided transcript.",
+            "retrieved_evidences": [
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 90.97332570325617,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 74.80541910175246,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 53.14748740097892,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 49.46554214720015,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "05_city_bus_schedule_redesign.txt",
+                "score": 35.77532725170571,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "05_city_bus_schedule_redesign.txt",
+                "score": 35.63874768611546,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "03_mountain_farming_climate_shift.txt",
+                "score": 35.606758888184785,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 32.927875031523286,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": [
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 90.97332570325617,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "question": "What is the main sustainable impact approach of the Clean River Minh Hoa project?",
+            "depends_on": [],
+            "retrieval_query": "What is the main sustainable impact approach of the Clean River Minh Hoa project?",
+            "answer": "The transcript does not mention the Clean River Minh Hoa project.",
+            "retrieved_evidences": [
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 101.13293976373014,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 84.22102925344917,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "03_mountain_farming_climate_shift.txt",
+                "score": 37.12496519786785,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 32.097468725086046,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 31.86057071556679,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 31.77739060406534,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 31.7447243784551,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 30.359588889924172,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "3",
+            "question": "What is the main sustainable impact approach of the NovaCare project?",
+            "depends_on": [],
+            "retrieval_query": "What is the main sustainable impact approach of the NovaCare project?",
+            "answer": "The transcript does not provide any information about the NovaCare project.",
+            "retrieved_evidences": [
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 50.615241398778764,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 48.02744650221952,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "03_mountain_farming_climate_shift.txt",
+                "score": 33.97171355718655,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "04_ai_customer_support_startup.txt",
+                "score": 33.538135378677,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 31.68068709048956,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 30.390417475340758,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "04_ai_customer_support_startup.txt",
+                "score": 29.925109732767083,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 29.763588982037803,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "4",
+            "question": "Điểm chung chính trong cách các dự án thư viện thông minh, làm sạch sông Minh Hoa và NovaCare tạo ra tác động bền vững là gì?",
+            "depends_on": [
+              "1",
+              "2",
+              "3"
+            ],
+            "retrieval_query": "Điểm chung chính trong cách các dự án thư viện thông minh, làm sạch sông Minh Hoa và NovaCare tạo ra tác động bền vững là gì?",
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 63.94693803176152,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 61.39662081629502,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 56.31946279654628,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/TONG-HOP-QUIZ.docx",
+                "score": 50.18046800125247,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 48.887496338482066,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 48.72509153723558,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 47.64270132028433,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 46.32995303541026,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "13",
+      "answer": "Not enough data to answer.",
+      "evidences": [],
+      "scores": [],
+      "dag": {
+        "decomposition_source": "fallback:bad-decomposition",
+        "nodes": [
+          {
+            "id": "final",
+            "question": "Điểm trung bình môn Toán của lớp 10A1 là bao nhiêu? Hãy lựa chọn đáp án đúng trong các đáp án dưới đây\nA. 7.45  \nB. 7.50  \nC. 7.55  \nD. 7.60",
+            "depends_on": [],
+            "retrieval_query": "Điểm trung bình môn Toán của lớp 10A1 là bao nhiêu? Hãy lựa chọn đáp án đúng trong các đáp án dưới đây\nA. 7.45  \nB. 7.50  \nC. 7.55  \nD. 7.60",
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 55.89093354762962,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 46.21555073560478,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 43.411601612399124,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 42.17526755766723,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/TONG-HOP-QUIZ.docx",
+                "score": 40.23909560487261,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh3sửa.ppt",
+                "score": 38.961142139633196,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 38.57716982449587,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 37.70406529395101,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "14",
+      "answer": "48",
+      "evidences": [
+        "workshop_03.22.m4a"
+      ],
+      "scores": [
+        [
+          "workshop_03.22.m4a",
+          145.75374104779183,
+          [
+            "filename",
+            "path-token",
+            "tfidf",
+            "embedding"
+          ]
+        ],
+        [
+          "workshop_03.22.m4a",
+          140.58108978543697,
+          [
+            "filename",
+            "path-token",
+            "tfidf",
+            "embedding"
+          ]
+        ]
+      ],
+      "dag": {
+        "decomposition_source": "llm",
+        "nodes": [
+          {
+            "id": "1",
+            "question": "What is the content of the audio meeting summary for the AI workshop for first-year students on March 22, 2026?",
+            "depends_on": [],
+            "retrieval_query": "What is the content of the audio meeting summary for the AI workshop for first-year students on March 22, 2026?",
+            "answer": "Project meeting summary for March 22nd, 2026. The meeting was about the AI workshop for first‑year students. There were 36 onsite participants and 12 online participants. The workshop started at 9:30 a.m. and ended at 11:00 a.m. The organizing team approved a certificate fee of 25,000 Vietnamese dong per attendee. The venue support cost was 700,000 Vietnamese dong. The sponsor subsidy was 500,000 Vietnamese dong. The team also confirmed that if total attendance is at least 45 people, the certificate fee receives a 10 % discount. The final action item was assigned to Lynn. Lynn must send the budget report by March 25th. End of meeting summary.",
+            "retrieved_evidences": [
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 145.75374104779183,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 140.58108978543697,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "04_ai_customer_support_startup.txt",
+                "score": 66.26862464369376,
+                "reasons": [
+                  "filename",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 62.04316481220195,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "04_ai_customer_support_startup.txt",
+                "score": 58.238017987649656,
+                "reasons": [
+                  "filename",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/climateMeasurements.xlsx",
+                "score": 54.96879532848371,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 53.9014613994957,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 53.81704689441496,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": [
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 145.75374104779183,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 140.58108978543697,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "2",
+            "question": "From the summary, how many participants attended the workshop?",
+            "depends_on": [
+              "1"
+            ],
+            "retrieval_query": "From the summary, how many participants attended the workshop?",
+            "answer": "48 participants.",
+            "retrieved_evidences": [
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 63.92748897064311,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 62.74963265258607,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 33.76075055768755,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "03_mountain_farming_climate_shift.txt",
+                "score": 29.16206002771363,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 28.745692112568715,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/climateMeasurements.xlsx",
+                "score": 28.723018942184595,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 28.604580302567296,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 27.53975919977514,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": [
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 145.75374104779183,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 140.58108978543697,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "3",
+            "question": "What is the total number of workshop participants?",
+            "depends_on": [
+              "2"
+            ],
+            "retrieval_query": "What is the total number of workshop participants?",
+            "answer": "48",
+            "retrieved_evidences": [
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 69.30409808876772,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 58.764960857177186,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cs-test.csv",
+                "score": 30.824419376391113,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/credit-data-post-import.csv",
+                "score": 30.291263422568964,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/TONG-HOP-QUIZ.docx",
+                "score": 29.264511531198778,
+                "reasons": [
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/bitconnect_price.csv",
+                "score": 28.261339765863973,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cms_hospital_readmissions.csv",
+                "score": 28.20337094065688,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 25.400673558593958,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": [
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 145.75374104779183,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 140.58108978543697,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "final",
+            "question": "Based on the audio meeting summary for the AI workshop for first-year students on March 22, 2026, what was the total number of workshop participants?",
+            "depends_on": [
+              "1",
+              "2",
+              "3"
+            ],
+            "retrieval_query": "Based on the audio meeting summary for the AI workshop for first-year students on March 22, 2026, what was the total number of workshop participants?",
+            "answer": "48",
+            "retrieved_evidences": [
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 170.36212240913954,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 164.03555438643855,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "04_ai_customer_support_startup.txt",
+                "score": 76.88640306465689,
+                "reasons": [
+                  "filename",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "04_ai_customer_support_startup.txt",
+                "score": 63.66852096206486,
+                "reasons": [
+                  "filename",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/climateMeasurements.xlsx",
+                "score": 62.66297584472679,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 62.21032883460734,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 59.3851113286227,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 57.58103453251586,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": [
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 145.75374104779183,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 140.58108978543697,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "15",
+      "answer": "Không có thông tin về các hãng hàng không xuất hiện trong báo cáo nghiên cứu tài chính ngành hàng không của Việt Nam.",
+      "evidences": [
+        "workshop_03.22.m4a"
+      ],
+      "scores": [
+        [
+          "workshop_03.22.m4a",
+          20.980365717418636,
+          [
+            "tfidf",
+            "embedding"
+          ]
+        ]
+      ],
+      "dag": {
+        "decomposition_source": "llm",
+        "nodes": [
+          {
+            "id": "node1",
+            "question": "What is the title and source of the financial research report on the Vietnamese aviation industry?",
+            "depends_on": [],
+            "retrieval_query": "What is the title and source of the financial research report on the Vietnamese aviation industry?",
+            "answer": "No information about a financial research report on the Vietnamese aviation industry is present in the transcript.",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/TONG-HOP-QUIZ.docx",
+                "score": 57.668227474707386,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 50.93676787015846,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 50.634040557038404,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 49.37780692505286,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 47.713391351798975,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 45.344345843797925,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cs-test.csv",
+                "score": 45.24683168786845,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 40.28344826752863,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "node2",
+            "question": "Which airlines are mentioned in that report?",
+            "depends_on": [
+              "node1"
+            ],
+            "retrieval_query": "Which airlines are mentioned in that report?",
+            "answer": "None.",
+            "retrieved_evidences": [
+              {
+                "path": "da-dev-tables/city_departments_in_current_budget.csv",
+                "score": 31.710896812028825,
+                "reasons": [
+                  "filename",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cost_data_with_errors.csv",
+                "score": 25.392680897013904,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 24.750153643680232,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 22.638681699907192,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "04_ai_customer_support_startup.txt",
+                "score": 22.418561431607554,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 21.73418341407083,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/bitconnect_price.csv",
+                "score": 21.686967248900803,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 20.980365717418636,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": [
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 20.980365717418636,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "node3",
+            "question": "Provide the list of airlines that appear in the report.",
+            "depends_on": [
+              "node2"
+            ],
+            "retrieval_query": "Provide the list of airlines that appear in the report.",
+            "answer": "None",
+            "retrieved_evidences": [
+              {
+                "path": "da-dev-tables/cost_data_with_errors.csv",
+                "score": 47.660897867064946,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/city_departments_in_current_budget.csv",
+                "score": 37.87562166616396,
+                "reasons": [
+                  "filename",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 37.107872570902884,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 35.18087018396845,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 33.86535024992597,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/radiocarbon_database_regional.xlsx",
+                "score": 31.983437786139426,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc7.xlsx",
+                "score": 31.109781490461828,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 30.291244198533068,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": [
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 20.980365717418636,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "final",
+            "question": "Các hãng hàng không xuất hiện trong báo cáo nghiên cứu tài chính ngành hàng không của Việt Nam là gì?",
+            "depends_on": [
+              "node1",
+              "node2",
+              "node3"
+            ],
+            "retrieval_query": "Các hãng hàng không xuất hiện trong báo cáo nghiên cứu tài chính ngành hàng không của Việt Nam là gì?",
+            "answer": "Không có thông tin về các hãng hàng không xuất hiện trong báo cáo nghiên cứu tài chính ngành hàng không của Việt Nam.",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 69.63214120557433,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 62.12791319279903,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 58.73528927080958,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 50.390259655219204,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 50.286515759093014,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/TONG-HOP-QUIZ.docx",
+                "score": 48.6936803849367,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 48.47367571853207,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 43.87564678144529,
+                "reasons": [
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          }
+        ]
+      }
+    }
+  ]
+}
+
+
+stderr:
+
+Answering questions:   0%|          | 0/15 [00:00<?, ?item/s]C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Lib\site-packages\openpyxl\worksheet\_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+
+Answering questions:   7%|▋         | 1/15 [05:05<1:11:17, 305.53s/item]
+Answering questions:  27%|██▋       | 4/15 [07:50<18:47, 102.51s/item]  
+Answering questions:  73%|███████▎  | 11/15 [08:02<01:55, 28.85s/item]
+Answering questions: 100%|██████████| 15/15 [08:02<00:00, 32.14s/item]

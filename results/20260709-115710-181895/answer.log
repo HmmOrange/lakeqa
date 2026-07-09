@@ -1,0 +1,6007 @@
+step: Answering questions
+command: C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Scripts\python.exe -m lakeqa answer --questions "0.Sample_Data - Sample Data.csv" --lake Data-Lake --workdir .lakeqa --config lakeqa/config.yaml --output C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\results\20260709-115710-181895\submission.csv
+returncode: 0
+elapsed_seconds: 332.341
+
+stdout:
+{
+  "questions": 15,
+  "output": "C:\\Users\\ADMIN\\Documents\\Data-Lake-20260622T160416Z-3-001\\results\\20260709-115710-181895\\submission.csv",
+  "details": [
+    {
+      "id": "1",
+      "answer": "546",
+      "evidences": [
+        "biomedical/1-s2.0-S0092867420301070-mmc3.xlsx",
+        "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+        "da-dev-tables/country_vaccinations.csv",
+        "biomedical/1-s2.0-S0092867420301070-mmc2.xlsx",
+        "biomedical/1-s2.0-S0092867420301070-mmc7.xlsx"
+      ],
+      "scores": [
+        [
+          "biomedical/1-s2.0-S0092867420301070-mmc3.xlsx",
+          68.88397120402144,
+          [
+            "source",
+            "tfidf",
+            "embedding"
+          ]
+        ],
+        [
+          "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+          73.87915825790103,
+          [
+            "source",
+            "tfidf",
+            "embedding"
+          ]
+        ],
+        [
+          "da-dev-tables/country_vaccinations.csv",
+          67.55810139027233,
+          [
+            "source",
+            "tfidf",
+            "embedding"
+          ]
+        ],
+        [
+          "biomedical/1-s2.0-S0092867420301070-mmc2.xlsx",
+          67.44444500888679,
+          [
+            "source",
+            "tfidf",
+            "embedding"
+          ]
+        ],
+        [
+          "biomedical/1-s2.0-S0092867420301070-mmc7.xlsx",
+          64.01793070201893,
+          [
+            "source",
+            "tfidf",
+            "embedding"
+          ]
+        ]
+      ],
+      "dag": {
+        "mode": "iterative",
+        "contract": {
+          "language": "same as the user question",
+          "answer_format": "count",
+          "key_terms": [
+            "significant",
+            "genes",
+            "acetylproteomics"
+          ]
+        },
+        "attempts": [
+          {
+            "query": "How many are the significant genes by acetylproteomics?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Key original terms: significant, genes, acetylproteomics",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 84.32739805191409,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc3.xlsx",
+                "score": 83.32415736386334,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 75.35643376929463,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 73.87915825790103,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc3.xlsx",
+                "score": 68.88397120402144,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 67.55810139027233,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc2.xlsx",
+                "score": 67.44444500888679,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc7.xlsx",
+                "score": 64.01793070201893,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 63.07157385351201,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc2.xlsx",
+                "score": 61.13352597263538,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 61.000769772361764,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 60.90345322583021,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Credit.csv",
+                "score": 59.74214871535673,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 55.953515428056185,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 54.2838925871585,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 54.14318038384502,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 53.01148694047881,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 52.838965153243265,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cms_hospital_readmissions.csv",
+                "score": 52.72706808027054,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 51.950107865198426,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/climateMeasurements.xlsx",
+                "score": 51.32644955643484,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cs-test.csv",
+                "score": 49.68792727300184,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "scholarship3.jpg",
+                "score": 49.44711082108166,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 49.44172134870916,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "draft_answer": "546",
+            "support": {
+              "supported": true,
+              "answer": "546",
+              "supporting_evidence_ids": [],
+              "missing_information": "",
+              "retry_query": null,
+              "method": "deterministic_structured_tool"
+            }
+          }
+        ],
+        "final_support": {
+          "supported": true,
+          "answer": "546",
+          "supporting_evidence_ids": [],
+          "missing_information": "",
+          "retry_query": null
+        }
+      }
+    },
+    {
+      "id": "2",
+      "answer": "Not enough data to answer.",
+      "evidences": [],
+      "scores": [],
+      "dag": {
+        "mode": "iterative",
+        "contract": {
+          "language": "same as the user question",
+          "answer_format": "natural_language",
+          "path_hints": [
+            "hyperactivated"
+          ],
+          "key_terms": [
+            "protein",
+            "sites",
+            "found",
+            "hyperactivated",
+            "cnv",
+            "high",
+            "endometroid",
+            "samples",
+            "targeted",
+            "fda",
+            "approved",
+            "drugs"
+          ]
+        },
+        "attempts": [
+          {
+            "query": "Which protein sites are found to be hyperactivated in CNV-high endometroid samples and are targeted by FDA-approved drugs?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Source or path hints: hyperactivated\n- Key original terms: protein, sites, found, hyperactivated, cnv, high, endometroid, samples, targeted, fda, approved, drugs\n\nPrioritize sources matching: hyperactivated",
+            "retrieved_evidences": [
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 172.3932677649051,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 145.57120320511558,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 140.10457198706706,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 110.58887928527136,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 109.05902702185519,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 95.7850276700346,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 92.50940358094216,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 91.95665183423061,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/radiocarbon_database_regional.xlsx",
+                "score": 90.39359749596544,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 84.9231623250856,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc1.xlsx",
+                "score": 82.78129750268391,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc2.xlsx",
+                "score": 82.52921992965469,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/2-cach-viet-chu-so-5.jpg",
+                "score": 81.38010562385402,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 81.01212593125908,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 80.28165954783121,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 79.6185608548344,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cms_hospital_readmissions.csv",
+                "score": 77.27726418957941,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0002.jpg",
+                "score": 76.83103460901812,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0004.jpg",
+                "score": 75.19881649556731,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/roman_cities.csv",
+                "score": 74.24097318032996,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "all_scholarship.jpg",
+                "score": 73.76426535778697,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "scholarship3.jpg",
+                "score": 73.32434833510169,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/bitconnect_price.csv",
+                "score": 71.88646145646698,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "05_city_bus_schedule_redesign.txt",
+                "score": 69.85363035356254,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "draft_answer": "[[\"CDK12\"], [\"SMARCA4\"]]",
+            "support": {
+              "supported": false,
+              "answer": null,
+              "supporting_evidence_ids": [],
+              "missing_information": "The provided evidence does not specify which protein sites are hyperactivated in CNV‑high endometroid samples nor list FDA‑approved drugs that target those sites.",
+              "retry_query": null
+            }
+          },
+          {
+            "query": "Which protein sites are found to be hyperactivated in CNV-high endometroid samples and are targeted by FDA-approved drugs?\nMissing information to find: The provided evidence does not specify which protein sites are hyperactivated in CNV‑high endometroid samples nor list FDA‑approved drugs that target those sites.\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Source or path hints: hyperactivated\n- Key original terms: protein, sites, found, hyperactivated, cnv, high, endometroid, samples, targeted, fda, approved, drugs\n\nPrioritize sources matching: hyperactivated",
+            "retrieved_evidences": [
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 207.95886587263863,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 202.8073643510345,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 155.2023099821744,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 154.4173878060369,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 153.27791781689302,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 128.23346686526858,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/radiocarbon_database_regional.xlsx",
+                "score": 125.28280251853532,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 124.67805577912948,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 124.17045119035149,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 122.73640641307905,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 115.063028105169,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc1.xlsx",
+                "score": 113.24177388906877,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "scholarship3.jpg",
+                "score": 110.61610744456036,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0002.jpg",
+                "score": 109.06770924236176,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cms_hospital_readmissions.csv",
+                "score": 108.79477285034302,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc2.xlsx",
+                "score": 106.55249606078755,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc7.xlsx",
+                "score": 104.05809916646956,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "all_scholarship.jpg",
+                "score": 101.26273191359752,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/2-cach-viet-chu-so-5.jpg",
+                "score": 100.81011172767211,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 100.59799228152394,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 100.01909192985642,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "05_city_bus_schedule_redesign.txt",
+                "score": 97.27282092026694,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/bitconnect_price.csv",
+                "score": 96.89077709406939,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cs-test.csv",
+                "score": 96.71845342400013,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "draft_answer": null,
+            "support": {
+              "supported": false,
+              "answer": null,
+              "supporting_evidence_ids": [],
+              "missing_information": "No evidence provided lists protein sites that are hyperactivated specifically in CNV‑high endometroid samples and indicates which FDA‑approved drugs target those sites.",
+              "retry_query": "Please provide the dataset or file that contains CNV‑high endometroid sample information, identifies hyperactivated protein sites, and lists FDA‑approved drugs that target those sites."
+            }
+          },
+          {
+            "query": "Please provide the dataset or file that contains CNV‑high endometroid sample information, identifies hyperactivated protein sites, and lists FDA‑approved drugs that target those sites.\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Source or path hints: hyperactivated\n- Key original terms: protein, sites, found, hyperactivated, cnv, high, endometroid, samples, targeted, fda, approved, drugs\n\nPrioritize sources matching: hyperactivated",
+            "retrieved_evidences": [
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 222.39095397369317,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 189.01554196619009,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 146.5690758459146,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 118.46760720654214,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/credit-data-post-import.csv",
+                "score": 108.13903149668855,
+                "reasons": [
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc7.xlsx",
+                "score": 102.7990590859484,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc2.xlsx",
+                "score": 102.13495009808076,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 101.88449877682713,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 100.89266532156728,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 100.80288825085765,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 93.25762360119192,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/roman_cities.csv",
+                "score": 90.99895063940025,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/radiocarbon_database_regional.xlsx",
+                "score": 89.65716311309899,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/bitconnect_price.csv",
+                "score": 88.99328501966338,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cost_data_with_errors.csv",
+                "score": 88.09930190085933,
+                "reasons": [
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 87.46829292479005,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "scholarship2.jpeg",
+                "score": 86.76058410992115,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc1.xlsx",
+                "score": 85.30563494552997,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "all_scholarship.jpg",
+                "score": 81.79258573399456,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cs-test.csv",
+                "score": 79.0475808009731,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 78.22710156034513,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/census.csv",
+                "score": 77.91950677417391,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Credit.csv",
+                "score": 77.63194015787367,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cms_hospital_readmissions.csv",
+                "score": 77.30028253487535,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "draft_answer": null,
+            "support": {
+              "supported": false,
+              "answer": null,
+              "supporting_evidence_ids": [],
+              "missing_information": "['CNV-high endometroid samples', 'protein sites hyperactivated in CNV-high endometroid samples', 'FDA‑approved drugs targeting those sites']",
+              "retry_query": "Provide the list of protein sites hyperactivated in CNV‑high endometroid samples and the FDA‑approved drugs that target them."
+            }
+          }
+        ],
+        "final_support": {
+          "supported": false,
+          "answer": null,
+          "supporting_evidence_ids": [],
+          "missing_information": "['CNV-high endometroid samples', 'protein sites hyperactivated in CNV-high endometroid samples', 'FDA‑approved drugs targeting those sites']",
+          "retry_query": "Provide the list of protein sites hyperactivated in CNV‑high endometroid samples and the FDA‑approved drugs that target them."
+        }
+      }
+    },
+    {
+      "id": "3",
+      "answer": "诸葛亮在《隆中对》中为刘备提出了政权长期战略外交规划。",
+      "evidences": [
+        "诸葛亮 - 维基百科，自由的百科全书.html"
+      ],
+      "scores": [
+        [
+          "诸葛亮 - 维基百科，自由的百科全书.html",
+          101.21505029152297,
+          [
+            "path-token",
+            "source",
+            "tfidf",
+            "embedding",
+            "contract"
+          ]
+        ]
+      ],
+      "dag": {
+        "mode": "iterative",
+        "contract": {
+          "language": "same as the Chinese question",
+          "answer_format": "natural_language",
+          "quoted_terms": [
+            "隆中对"
+          ],
+          "key_terms": [
+            "诸葛亮在",
+            "隆中对",
+            "中为刘备提出了怎样的战略规划"
+          ]
+        },
+        "attempts": [
+          {
+            "query": "诸葛亮在“隆中对”中为刘备提出了怎样的战略规划？\n\nQuestion contract:\n- Answer language: same as the Chinese question\n- Required answer format: natural_language\n- Exact terms to preserve: 隆中对\n- Key original terms: 诸葛亮在, 隆中对, 中为刘备提出了怎样的战略规划\n\nPrioritize sources matching: 隆中对",
+            "retrieved_evidences": [
+              {
+                "path": "诸葛亮 - 维基百科，自由的百科全书.html",
+                "score": 101.21505029152297,
+                "reasons": [
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 78.95873643899056,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 77.21094517512081,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 64.32279194538307,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "诸葛亮 - 维基百科，自由的百科全书.html",
+                "score": 62.04638656866182,
+                "reasons": [
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "关羽 - 维基百科，自由的百科全书.html",
+                "score": 59.80345582049988,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "scholarship2.jpeg",
+                "score": 53.449941374727366,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "all_scholarship.jpg",
+                "score": 51.02450874080117,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 49.829647837372406,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 47.78894970201818,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 44.40857407025763,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0002.jpg",
+                "score": 41.328294811126696,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0019.jpg",
+                "score": 40.144963715498655,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "05_city_bus_schedule_redesign.txt",
+                "score": 38.67572845418901,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 38.67184549089872,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0016.jpg",
+                "score": 38.17752437234453,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc7.xlsx",
+                "score": 35.49945945908705,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_2_page-0005.jpg",
+                "score": 35.33160678200675,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Current_Logan.csv",
+                "score": 35.05922473567016,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0005.jpg",
+                "score": 34.15052837959173,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0017.jpg",
+                "score": 33.78159656962313,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 33.75078629899029,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/2.png",
+                "score": 33.0797107012151,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0014.jpg",
+                "score": 32.81657835800722,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "draft_answer": null,
+            "support": {
+              "supported": true,
+              "answer": "诸葛亮在《隆中对》中为刘备提出了政权长期战略外交规划。",
+              "supporting_evidence_ids": [
+                "E0"
+              ],
+              "missing_information": "",
+              "retry_query": "False"
+            }
+          }
+        ],
+        "final_support": {
+          "supported": true,
+          "answer": "诸葛亮在《隆中对》中为刘备提出了政权长期战略外交规划。",
+          "supporting_evidence_ids": [
+            "E0"
+          ],
+          "missing_information": "",
+          "retry_query": "False"
+        }
+      }
+    },
+    {
+      "id": "4",
+      "answer": "8",
+      "evidences": [
+        "number_image/2-cach-viet-chu-so-5.jpg",
+        "number_image/2.png",
+        "number_image/ChatGPT-Image-May-20-2026-05-32-09-PM.png",
+        "number_image/Numbers-58d189073df78c3c4ff87ced.jpg",
+        "number_image/a6f7e9fe82e7a7c2c10684a35da0c168.jpg"
+      ],
+      "scores": [
+        [
+          "number_image/2-cach-viet-chu-so-5.jpg",
+          1000.0,
+          [
+            "explicit-collection"
+          ]
+        ],
+        [
+          "number_image/2.png",
+          1000.0,
+          [
+            "explicit-collection"
+          ]
+        ],
+        [
+          "number_image/ChatGPT-Image-May-20-2026-05-32-09-PM.png",
+          1000.0,
+          [
+            "explicit-collection"
+          ]
+        ],
+        [
+          "number_image/Numbers-58d189073df78c3c4ff87ced.jpg",
+          1000.0,
+          [
+            "explicit-collection"
+          ]
+        ],
+        [
+          "number_image/a6f7e9fe82e7a7c2c10684a35da0c168.jpg",
+          1.0,
+          [
+            "general-tool"
+          ]
+        ],
+        [
+          "number_image/font-so-ao-bong-da-just-play-striker.jpg",
+          1.0,
+          [
+            "general-tool"
+          ]
+        ],
+        [
+          "number_image/images-2.jpeg",
+          1000.0,
+          [
+            "explicit-collection"
+          ]
+        ],
+        [
+          "number_image/images-3.jpeg",
+          1000.0,
+          [
+            "explicit-collection"
+          ]
+        ]
+      ],
+      "dag": {
+        "mode": "iterative",
+        "contract": {
+          "language": "same as the user question",
+          "answer_format": "count",
+          "modalities": [
+            "image"
+          ],
+          "quoted_terms": [
+            "number_image"
+          ],
+          "path_hints": [
+            "number_image",
+            "images"
+          ],
+          "key_terms": [
+            "images",
+            "number",
+            "image",
+            "contain",
+            "exactly",
+            "one",
+            "digit"
+          ]
+        },
+        "attempts": [
+          {
+            "query": "How many images in \"number_image\" contain exactly one digit?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Likely data modalities: image\n- Exact terms to preserve: number_image\n- Source or path hints: number_image, images\n- Key original terms: images, number, image, contain, exactly, one, digit\n\nPrioritize sources matching: number_image, images",
+            "retrieved_evidences": [
+              {
+                "path": "number_image/2-cach-viet-chu-so-5.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/2.png",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/ChatGPT-Image-May-20-2026-05-32-09-PM.png",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/Numbers-58d189073df78c3c4ff87ced.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/a6f7e9fe82e7a7c2c10684a35da0c168.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/font-so-ao-bong-da-just-play-striker.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/images-3.jpeg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/images.jpeg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/images.png",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/istockphoto.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/z6473302936020ddbffee85ca2f2a3c657182a830d94ad-1743844193.png",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              }
+            ],
+            "draft_answer": "8",
+            "support": {
+              "supported": true,
+              "answer": "8",
+              "supporting_evidence_ids": [],
+              "missing_information": "",
+              "retry_query": null,
+              "method": "deterministic_general_tool"
+            }
+          }
+        ],
+        "final_support": {
+          "supported": true,
+          "answer": "8",
+          "supporting_evidence_ids": [],
+          "missing_information": "",
+          "retry_query": null
+        }
+      }
+    },
+    {
+      "id": "5",
+      "answer": "2",
+      "evidences": [
+        "number_image/2-cach-viet-chu-so-5.jpg",
+        "number_image/2.png",
+        "number_image/ChatGPT-Image-May-20-2026-05-32-09-PM.png",
+        "number_image/Numbers-58d189073df78c3c4ff87ced.jpg",
+        "number_image/a6f7e9fe82e7a7c2c10684a35da0c168.jpg"
+      ],
+      "scores": [
+        [
+          "number_image/2-cach-viet-chu-so-5.jpg",
+          1000.0,
+          [
+            "explicit-collection"
+          ]
+        ],
+        [
+          "number_image/2.png",
+          1000.0,
+          [
+            "explicit-collection"
+          ]
+        ],
+        [
+          "number_image/ChatGPT-Image-May-20-2026-05-32-09-PM.png",
+          1000.0,
+          [
+            "explicit-collection"
+          ]
+        ],
+        [
+          "number_image/Numbers-58d189073df78c3c4ff87ced.jpg",
+          1000.0,
+          [
+            "explicit-collection"
+          ]
+        ],
+        [
+          "number_image/a6f7e9fe82e7a7c2c10684a35da0c168.jpg",
+          1.0,
+          [
+            "general-tool"
+          ]
+        ],
+        [
+          "number_image/font-so-ao-bong-da-just-play-striker.jpg",
+          1.0,
+          [
+            "general-tool"
+          ]
+        ],
+        [
+          "number_image/images-2.jpeg",
+          1000.0,
+          [
+            "explicit-collection"
+          ]
+        ],
+        [
+          "number_image/images-3.jpeg",
+          1000.0,
+          [
+            "explicit-collection"
+          ]
+        ]
+      ],
+      "dag": {
+        "mode": "iterative",
+        "contract": {
+          "language": "same as the user question",
+          "answer_format": "count",
+          "modalities": [
+            "image"
+          ],
+          "quoted_terms": [
+            "number_image"
+          ],
+          "path_hints": [
+            "number_image",
+            "images"
+          ],
+          "key_terms": [
+            "images",
+            "number",
+            "image",
+            "contain",
+            "blue",
+            "digit"
+          ]
+        },
+        "attempts": [
+          {
+            "query": "How many images in \"number_image\" contain a blue digit?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Likely data modalities: image\n- Exact terms to preserve: number_image\n- Source or path hints: number_image, images\n- Key original terms: images, number, image, contain, blue, digit\n\nPrioritize sources matching: number_image, images",
+            "retrieved_evidences": [
+              {
+                "path": "number_image/2-cach-viet-chu-so-5.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/2.png",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/ChatGPT-Image-May-20-2026-05-32-09-PM.png",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/Numbers-58d189073df78c3c4ff87ced.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/a6f7e9fe82e7a7c2c10684a35da0c168.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/font-so-ao-bong-da-just-play-striker.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/images-3.jpeg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/images.jpeg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/images.png",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/istockphoto.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/z6473302936020ddbffee85ca2f2a3c657182a830d94ad-1743844193.png",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              }
+            ],
+            "draft_answer": "2",
+            "support": {
+              "supported": true,
+              "answer": "2",
+              "supporting_evidence_ids": [],
+              "missing_information": "",
+              "retry_query": null,
+              "method": "deterministic_general_tool"
+            }
+          }
+        ],
+        "final_support": {
+          "supported": true,
+          "answer": "2",
+          "supporting_evidence_ids": [],
+          "missing_information": "",
+          "retry_query": null
+        }
+      }
+    },
+    {
+      "id": "6",
+      "answer": "KUMHO ASIANA",
+      "evidences": [
+        "scholarship1.png"
+      ],
+      "scores": [
+        [
+          "scholarship1.png",
+          181.3623533768367,
+          [
+            "source",
+            "tfidf",
+            "embedding"
+          ]
+        ]
+      ],
+      "dag": {
+        "mode": "iterative",
+        "contract": {
+          "language": "same as the Vietnamese question",
+          "answer_format": "uppercase_name",
+          "key_terms": [
+            "học",
+            "bổng",
+            "ngoài",
+            "ngân",
+            "sách",
+            "nào",
+            "đại",
+            "quốc",
+            "gia",
+            "nội",
+            "lượng",
+            "suất",
+            "trao",
+            "nhiều",
+            "nhất"
+          ]
+        },
+        "attempts": [
+          {
+            "query": "Học bổng ngoài ngân sách nào của Đại học Quốc gia Hà Nội có số lượng suất trao nhiều nhất? Yêu cầu trả về duy nhất tên học bổng viết dưới dạng chữ hoa, không kèm theo tên quốc gia.\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: uppercase_name\n- Key original terms: học, bổng, ngoài, ngân, sách, nào, đại, quốc, gia, nội, lượng, suất, trao, nhiều, nhất",
+            "retrieved_evidences": [
+              {
+                "path": "scholarship1.png",
+                "score": 181.3623533768367,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 156.91995243544017,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "scholarship1.png",
+                "score": 145.53787246951688,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "scholarship3.jpg",
+                "score": 136.68802889776552,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "scholarship3.jpg",
+                "score": 131.08567789193472,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 117.06132533695889,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 109.51362975471247,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 108.94831877688578,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 105.31444586452584,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 103.26643393837185,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 103.06669451690358,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "scholarship2.jpeg",
+                "score": 102.46817769492806,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0005.jpg",
+                "score": 99.6288963581067,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_2_page-0005.jpg",
+                "score": 99.47390274203018,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "all_scholarship.jpg",
+                "score": 99.31147008253664,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 98.74645035383432,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "scholarship2.jpeg",
+                "score": 97.96192305318137,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0011.jpg",
+                "score": 94.20841197275931,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "all_scholarship.jpg",
+                "score": 93.44561670887809,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0011.jpg",
+                "score": 92.65714149883998,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0005.jpg",
+                "score": 91.41103201127248,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 91.28405506048794,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0009.jpg",
+                "score": 87.20882120180761,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 83.97294564688495,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "draft_answer": "SHINNOY",
+            "support": {
+              "supported": true,
+              "answer": "KUMHO ASIANA",
+              "supporting_evidence_ids": [
+                "E0"
+              ],
+              "missing_information": "",
+              "retry_query": null
+            }
+          }
+        ],
+        "final_support": {
+          "supported": true,
+          "answer": "KUMHO ASIANA",
+          "supporting_evidence_ids": [
+            "E0"
+          ],
+          "missing_information": "",
+          "retry_query": null
+        }
+      }
+    },
+    {
+      "id": "7",
+      "answer": "0.86",
+      "evidences": [
+        "da-dev-tables/Credit.csv",
+        "da-dev-tables/credit-data-post-import.csv",
+        "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+        "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+        "da-dev-tables/cs-test.csv"
+      ],
+      "scores": [
+        [
+          "da-dev-tables/Credit.csv",
+          296.32379357043646,
+          [
+            "path:credit.csv",
+            "filename",
+            "path-token",
+            "source",
+            "tfidf",
+            "embedding",
+            "contract"
+          ]
+        ],
+        [
+          "da-dev-tables/credit-data-post-import.csv",
+          202.4800430612248,
+          [
+            "filename",
+            "path-token",
+            "source",
+            "tfidf",
+            "embedding",
+            "contract"
+          ]
+        ],
+        [
+          "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+          230.17470516737475,
+          [
+            "source",
+            "tfidf",
+            "embedding",
+            "contract"
+          ]
+        ],
+        [
+          "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+          197.66941403262243,
+          [
+            "source",
+            "tfidf",
+            "embedding",
+            "contract"
+          ]
+        ],
+        [
+          "da-dev-tables/cs-test.csv",
+          194.6604378521109,
+          [
+            "path-token",
+            "source",
+            "tfidf",
+            "embedding",
+            "contract"
+          ]
+        ]
+      ],
+      "dag": {
+        "mode": "iterative",
+        "contract": {
+          "language": "same as the user question",
+          "answer_format": "filename_or_path",
+          "modalities": [
+            "table"
+          ],
+          "quoted_terms": [
+            "Limit",
+            "Balance",
+            "correlation_value"
+          ],
+          "path_hints": [
+            "Credit",
+            "correlation_value"
+          ],
+          "key_terms": [
+            "determine",
+            "correlation",
+            "coefficient",
+            "between",
+            "limit",
+            "balance",
+            "columns",
+            "credit",
+            "csv",
+            "file",
+            "where",
+            "value",
+            "calculated",
+            "pearson"
+          ]
+        },
+        "attempts": [
+          {
+            "query": "Determine the correlation coefficient between the \"Limit\" and \"Balance\" columns in the Credit.csv file where \"correlation_value\" is the calculated Pearson correlation coefficient between \"Limit\" and \"Balance\", rounded to two decimal places.\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: filename_or_path\n- Likely data modalities: table\n- Exact terms to preserve: Limit, Balance, correlation_value\n- Source or path hints: Credit, correlation_value\n- Key original terms: determine, correlation, coefficient, between, limit, balance, columns, credit, csv, file, where, value, calculated, pearson\n\nPrioritize sources matching: Limit, Balance, correlation_value, Credit",
+            "retrieved_evidences": [
+              {
+                "path": "da-dev-tables/Credit.csv",
+                "score": 408.9000424932493,
+                "reasons": [
+                  "path:credit.csv",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Credit.csv",
+                "score": 296.32379357043646,
+                "reasons": [
+                  "path:credit.csv",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "da-dev-tables/credit-data-post-import.csv",
+                "score": 265.8652602603126,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 230.17470516737475,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "topic_16_page-0002.jpg",
+                "score": 219.6891568868466,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "da-dev-tables/credit-data-post-import.csv",
+                "score": 202.4800430612248,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 197.66941403262243,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cs-test.csv",
+                "score": 194.6604378521109,
+                "reasons": [
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 184.16182449849498,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 175.47364303790647,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "da-dev-tables/bitconnect_price.csv",
+                "score": 172.65800531626368,
+                "reasons": [
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "archeology/radiocarbon_database_regional.xlsx",
+                "score": 166.38441140534684,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 159.6449614154077,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 154.41936457801967,
+                "reasons": [
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Current_Logan.csv",
+                "score": 153.45677745698936,
+                "reasons": [
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc2.xlsx",
+                "score": 152.00171497161477,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 151.28143778392746,
+                "reasons": [
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 150.32024033819658,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "archeology/roman_cities.csv",
+                "score": 150.20682334644073,
+                "reasons": [
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "da-dev-tables/census.csv",
+                "score": 149.88337340145608,
+                "reasons": [
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "topic_16_page-0008.jpg",
+                "score": 148.82630396924782,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 146.28023676410038,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cost_data_with_errors.csv",
+                "score": 142.77602944749015,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc1.xlsx",
+                "score": 140.76638478705158,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              }
+            ],
+            "draft_answer": "0.86",
+            "support": {
+              "supported": true,
+              "answer": "0.86",
+              "supporting_evidence_ids": [],
+              "missing_information": "",
+              "retry_query": null,
+              "method": "deterministic_structured_tool"
+            }
+          }
+        ],
+        "final_support": {
+          "supported": true,
+          "answer": "0.86",
+          "supporting_evidence_ids": [],
+          "missing_information": "",
+          "retry_query": null
+        }
+      }
+    },
+    {
+      "id": "8",
+      "answer": "Not enough data to answer.",
+      "evidences": [],
+      "scores": [],
+      "dag": {
+        "mode": "iterative",
+        "contract": {
+          "language": "same as the Vietnamese question",
+          "answer_format": "natural_language",
+          "path_hints": [
+            "ise"
+          ],
+          "key_terms": [
+            "project",
+            "core",
+            "nào",
+            "axiom",
+            "ise",
+            "nhiều",
+            "thành",
+            "viên",
+            "hiện",
+            "tại",
+            "nhất",
+            "không",
+            "tính",
+            "mới",
+            "yêu",
+            "cầu"
+          ]
+        },
+        "attempts": [
+          {
+            "query": "Project core nào của AXIOM - iSE có nhiều thành viên hiện tại nhất, không tính số SV mới? Yêu cầu chỉ trả về đúng số thứ tự của project được định nghĩa trong tài liệu.\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: natural_language\n- Source or path hints: ise\n- Key original terms: project, core, nào, axiom, ise, nhiều, thành, viên, hiện, tại, nhất, không, tính, mới, yêu, cầu\n\nPrioritize sources matching: ise",
+            "retrieved_evidences": [
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 269.5794991331626,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 212.86879048361214,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 198.3823396153959,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 173.49175741233066,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 133.43042950805494,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 129.47402709886643,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 128.63784646960747,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "definitely-100-percent-not-ise-members-image.png",
+                "score": 127.57331050142723,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 121.24162004444071,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0011.jpg",
+                "score": 118.78740529872742,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0009.jpg",
+                "score": 111.85256391439746,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 109.24847711242997,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "definitely-100-percent-not-ise-members-image.png",
+                "score": 109.14429846962008,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "topic_16_page-0006.jpg",
+                "score": 107.5379240835929,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0003.jpg",
+                "score": 103.48685512951492,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 102.67637991534421,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 101.24163663217297,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 96.99383268161263,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 95.8058181427658,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "all_scholarship.jpg",
+                "score": 94.8613422598368,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 94.2330924936732,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 92.25732598242651,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 92.06162924696467,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0011.jpg",
+                "score": 90.62039657374856,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "draft_answer": "5",
+            "support": {
+              "supported": false,
+              "answer": null,
+              "supporting_evidence_ids": [],
+              "missing_information": "No evidence provided for member counts of other AXIOM-iSE project cores to determine which has the most current members (excluding new students).",
+              "retry_query": null
+            }
+          },
+          {
+            "query": "Project core nào của AXIOM - iSE có nhiều thành viên hiện tại nhất, không tính số SV mới? Yêu cầu chỉ trả về đúng số thứ tự của project được định nghĩa trong tài liệu.\nMissing information to find: No evidence provided for member counts of other AXIOM-iSE project cores to determine which has the most current members (excluding new students).\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: natural_language\n- Source or path hints: ise\n- Key original terms: project, core, nào, axiom, ise, nhiều, thành, viên, hiện, tại, nhất, không, tính, mới, yêu, cầu\n\nPrioritize sources matching: ise",
+            "retrieved_evidences": [
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 317.12492179699694,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 222.45199352344977,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 204.9682266309804,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 192.48711272344426,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "definitely-100-percent-not-ise-members-image.png",
+                "score": 168.35657532657513,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "definitely-100-percent-not-ise-members-image.png",
+                "score": 159.51880632692,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 136.87141801219738,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 133.15236384413026,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 128.55628168671777,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 128.2886865573607,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 120.98799153063649,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 120.03195919441046,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_2_page-0004.jpg",
+                "score": 119.99148061911906,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0011.jpg",
+                "score": 118.67161029698589,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 116.73813753059646,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Current_Logan.csv",
+                "score": 115.28863913021121,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0006.jpg",
+                "score": 114.93139095271088,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_2_page-0006.jpg",
+                "score": 114.72430696014513,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "05_city_bus_schedule_redesign.txt",
+                "score": 114.54215590966398,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 114.14962582578904,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 112.98996454693312,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0009.jpg",
+                "score": 111.58266095228561,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0005.jpg",
+                "score": 105.72271907431201,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0019.jpg",
+                "score": 105.57380960199029,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "draft_answer": "5",
+            "support": {
+              "supported": false,
+              "answer": null,
+              "supporting_evidence_ids": [],
+              "missing_information": "Need evidence of other project cores or a rule to break a tie when multiple projects have the same number of current members.",
+              "retry_query": "Please provide additional project information or clarify how to choose between projects with equal member counts."
+            }
+          },
+          {
+            "query": "Please provide additional project information or clarify how to choose between projects with equal member counts.\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: natural_language\n- Source or path hints: ise\n- Key original terms: project, core, nào, axiom, ise, nhiều, thành, viên, hiện, tại, nhất, không, tính, mới, yêu, cầu\n\nPrioritize sources matching: ise",
+            "retrieved_evidences": [
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 228.63739279081702,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 175.63724105839736,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 164.5500394238697,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 149.85304369430662,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "definitely-100-percent-not-ise-members-image.png",
+                "score": 130.29203961336964,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "definitely-100-percent-not-ise-members-image.png",
+                "score": 128.32431159254486,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 102.35039830467957,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 94.44193164796451,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0019.jpg",
+                "score": 82.54524982042452,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "scholarship2.jpeg",
+                "score": 80.63186486202461,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 79.21329842614541,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "all_scholarship.jpg",
+                "score": 78.87417012679839,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Current_Logan.csv",
+                "score": 78.14699253779445,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "05_city_bus_schedule_redesign.txt",
+                "score": 76.0953049373832,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 74.65401612599864,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_2_page-0006.jpg",
+                "score": 74.41674184127245,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "scholarship3.jpg",
+                "score": 74.06825388605127,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0009.jpg",
+                "score": 72.51121386053299,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 71.59847419845465,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_2_page-0005.jpg",
+                "score": 70.88852961602501,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 69.00482659843597,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_2_page-0004.jpg",
+                "score": 68.78392726571265,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cs-test.csv",
+                "score": 68.06804619838489,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "04_ai_customer_support_startup.txt",
+                "score": 67.27163138911814,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "draft_answer": "5",
+            "support": {
+              "supported": false,
+              "answer": null,
+              "supporting_evidence_ids": [],
+              "missing_information": "Insufficient lexical signal for fallback support.",
+              "retry_query": null
+            }
+          }
+        ],
+        "final_support": {
+          "supported": false,
+          "answer": null,
+          "supporting_evidence_ids": [],
+          "missing_information": "Insufficient lexical signal for fallback support.",
+          "retry_query": null
+        }
+      }
+    },
+    {
+      "id": "9",
+      "answer": "94",
+      "evidences": [
+        "da-dev-tables/Current_Logan.csv",
+        "da-dev-tables/city_departments_in_current_budget.csv"
+      ],
+      "scores": [
+        [
+          "da-dev-tables/Current_Logan.csv",
+          86.9985343073123,
+          [
+            "source",
+            "tfidf",
+            "embedding"
+          ]
+        ],
+        [
+          "da-dev-tables/city_departments_in_current_budget.csv",
+          75.02581955045773,
+          [
+            "filename",
+            "path-token",
+            "source",
+            "tfidf",
+            "embedding"
+          ]
+        ]
+      ],
+      "dag": {
+        "mode": "iterative",
+        "contract": {
+          "language": "same as the user question",
+          "answer_format": "natural_language",
+          "key_terms": [
+            "city",
+            "contained",
+            "both",
+            "southern",
+            "western",
+            "hemispheres",
+            "has",
+            "highest",
+            "population"
+          ]
+        },
+        "attempts": [
+          {
+            "query": "What city contained in both the southern and western hemispheres has the highest population?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Key original terms: city, contained, both, southern, western, hemispheres, has, highest, population",
+            "retrieved_evidences": [
+              {
+                "path": "da-dev-tables/Current_Logan.csv",
+                "score": 86.9985343073123,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 84.86629812013126,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/city_departments_in_current_budget.csv",
+                "score": 84.13117890985963,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 75.78787306694916,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 75.46891323705351,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "05_city_bus_schedule_redesign.txt",
+                "score": 75.03330812347228,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/city_departments_in_current_budget.csv",
+                "score": 75.02581955045773,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "05_city_bus_schedule_redesign.txt",
+                "score": 73.57991001232303,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/bitconnect_price.csv",
+                "score": 73.40512720714635,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/census.csv",
+                "score": 71.2403313534261,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "all_scholarship.jpg",
+                "score": 66.5982899839289,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "scholarship2.jpeg",
+                "score": 65.99023848019456,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 64.31880245748387,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/radiocarbon_database_regional.xlsx",
+                "score": 63.94384767756983,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 62.995001345122965,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/roman_cities.csv",
+                "score": 61.189232808018,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/font-so-ao-bong-da-just-play-striker.jpg",
+                "score": 58.376154344544375,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0004.jpg",
+                "score": 56.5403387715825,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0002.jpg",
+                "score": 56.17636742091177,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 55.459046112767204,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cms_hospital_readmissions.csv",
+                "score": 55.434180087527665,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0012.jpg",
+                "score": 53.98853850399979,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0004.jpg",
+                "score": 53.11159813930352,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 53.089268494888074,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "draft_answer": "94",
+            "support": {
+              "supported": true,
+              "answer": "94",
+              "supporting_evidence_ids": [],
+              "missing_information": "",
+              "retry_query": null,
+              "method": "deterministic_structured_tool"
+            }
+          }
+        ],
+        "final_support": {
+          "supported": true,
+          "answer": "94",
+          "supporting_evidence_ids": [],
+          "missing_information": "",
+          "retry_query": null
+        }
+      }
+    },
+    {
+      "id": "10",
+      "answer": "Nền kinh tế thị trường định hướng XHCN ở Việt Nam là mô hình kinh tế hoạt động theo các quy luật của thị trường nhưng đồng thời hướng tới xây dựng một xã hội dân chủ, công bằng, văn minh, nơi dân giàu, nước mạnh, với sự điều tiết của nhà nước và được lãnh đạo bởi Đảng Cộng sản Việt Nam.",
+      "evidences": [
+        "KTCT/2NewCh5KTTTrXHCNsửa.ppt"
+      ],
+      "scores": [
+        [
+          "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+          144.76081878420695,
+          [
+            "source",
+            "tfidf",
+            "embedding"
+          ]
+        ]
+      ],
+      "dag": {
+        "mode": "iterative",
+        "contract": {
+          "language": "same as the Vietnamese question",
+          "answer_format": "natural_language",
+          "key_terms": [
+            "đối",
+            "với",
+            "môn",
+            "học",
+            "kinh",
+            "chính",
+            "trị",
+            "nền",
+            "thị",
+            "trường",
+            "định",
+            "hướng",
+            "xhcn",
+            "việt",
+            "nam"
+          ]
+        },
+        "attempts": [
+          {
+            "query": "Đối với môn học Kinh tế chính trị, nền kinh tế thị trường định hướng XHCN ở Việt Nam là gì?\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: natural_language\n- Key original terms: đối, với, môn, học, kinh, chính, trị, nền, thị, trường, định, hướng, xhcn, việt, nam",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 146.59029672181723,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 144.76081878420695,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 134.88018209848,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 129.43425055036082,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 129.3642726677711,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 126.40580647602089,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0006.jpg",
+                "score": 123.46095434184387,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0011.jpg",
+                "score": 121.39705889147638,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 119.79146375707589,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 119.59422175552352,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0005.jpg",
+                "score": 113.0331395322376,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 111.09190980169839,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0009.jpg",
+                "score": 111.03736756686378,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 109.420700045897,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0005.jpg",
+                "score": 108.41011337230557,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 107.89233792802676,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0006.jpg",
+                "score": 105.38492134048528,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 102.81832015124179,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0009.jpg",
+                "score": 98.49796535504511,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0003.jpg",
+                "score": 96.49776387479609,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0002.jpg",
+                "score": 95.16333648912892,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_2_page-0005.jpg",
+                "score": 94.29525039707245,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0003.jpg",
+                "score": 93.79933109663261,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0013.jpg",
+                "score": 89.47102959153897,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "draft_answer": "Nền kinh tế thị trường định hướng XHCN ở Việt Nam là mô hình kinh tế hoạt động theo các quy luật của thị trường nhưng đồng thời hướng tới xây dựng một xã hội dân chủ, công bằng, văn minh, nơi dân giàu, nước mạnh, với sự điều tiết của nhà nước và được lãnh đạo bởi Đảng Cộng sản Việt Nam.",
+            "support": {
+              "supported": true,
+              "answer": "Nền kinh tế thị trường định hướng XHCN ở Việt Nam là mô hình kinh tế hoạt động theo các quy luật của thị trường nhưng đồng thời hướng tới xây dựng một xã hội dân chủ, công bằng, văn minh, nơi dân giàu, nước mạnh, với sự điều tiết của nhà nước và được lãnh đạo bởi Đảng Cộng sản Việt Nam.",
+              "supporting_evidence_ids": [
+                "E1"
+              ],
+              "missing_information": "",
+              "retry_query": "False"
+            }
+          }
+        ],
+        "final_support": {
+          "supported": true,
+          "answer": "Nền kinh tế thị trường định hướng XHCN ở Việt Nam là mô hình kinh tế hoạt động theo các quy luật của thị trường nhưng đồng thời hướng tới xây dựng một xã hội dân chủ, công bằng, văn minh, nơi dân giàu, nước mạnh, với sự điều tiết của nhà nước và được lãnh đạo bởi Đảng Cộng sản Việt Nam.",
+          "supporting_evidence_ids": [
+            "E1"
+          ],
+          "missing_information": "",
+          "retry_query": "False"
+        }
+      }
+    },
+    {
+      "id": "11",
+      "answer": "definitely-100-percent-not-ise-members-image.png",
+      "evidences": [
+        "ise.md"
+      ],
+      "scores": [
+        [
+          "ise.md",
+          195.3100708400079,
+          [
+            "filename",
+            "path-token",
+            "source",
+            "tfidf",
+            "embedding",
+            "contract"
+          ]
+        ],
+        [
+          "ise.md",
+          194.6122741163591,
+          [
+            "filename",
+            "path-token",
+            "source",
+            "tfidf",
+            "embedding",
+            "contract"
+          ]
+        ]
+      ],
+      "dag": {
+        "mode": "iterative",
+        "contract": {
+          "language": "same as the Vietnamese question",
+          "answer_format": "filename_or_path",
+          "modalities": [
+            "image"
+          ],
+          "path_hints": [
+            "ise"
+          ],
+          "key_terms": [
+            "xem",
+            "ảnh",
+            "thành",
+            "viên",
+            "nhóm",
+            "ise",
+            "hihihi"
+          ]
+        },
+        "attempts": [
+          {
+            "query": "Cho tôi xem ảnh các thành viên của nhóm iSE đi hihihi\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: filename_or_path\n- Likely data modalities: image\n- Source or path hints: ise\n- Key original terms: xem, ảnh, thành, viên, nhóm, ise, hihihi\n\nPrioritize sources matching: ise",
+            "retrieved_evidences": [
+              {
+                "path": "ise.md",
+                "score": 195.3100708400079,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 194.6122741163591,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 187.99129276719066,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "definitely-100-percent-not-ise-members-image.png",
+                "score": 182.74839579846724,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "definitely-100-percent-not-ise-members-image.png",
+                "score": 180.8594385288342,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 142.9646324023164,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/2-cach-viet-chu-so-5.jpg",
+                "score": 106.10643100573746,
+                "reasons": [
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "all_scholarship.jpg",
+                "score": 102.8241436776129,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "all_scholarship.jpg",
+                "score": 90.11684263963475,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 86.17707984562257,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/font-so-ao-bong-da-just-play-striker.jpg",
+                "score": 85.74869356280239,
+                "reasons": [
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "scholarship3.jpg",
+                "score": 85.60574242456704,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "scholarship2.jpeg",
+                "score": 84.84138095197603,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "topic_16_page-0019.jpg",
+                "score": 84.40595698959011,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/z6473302936020ddbffee85ca2f2a3c657182a830d94ad-1743844193.png",
+                "score": 82.91728291031176,
+                "reasons": [
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "scholarship3.jpg",
+                "score": 81.783904392177,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/2.png",
+                "score": 81.20605266576497,
+                "reasons": [
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "topic_16_page-0005.jpg",
+                "score": 75.44824916549388,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/2-cach-viet-chu-so-5.jpg",
+                "score": 75.37911520763745,
+                "reasons": [
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "topic_16_page-0003.jpg",
+                "score": 75.1783634133235,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 75.03043129228304,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0003.jpg",
+                "score": 74.12072481827121,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/Numbers-58d189073df78c3c4ff87ced.jpg",
+                "score": 73.90804267684469,
+                "reasons": [
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/a6f7e9fe82e7a7c2c10684a35da0c168.jpg",
+                "score": 73.88435021404004,
+                "reasons": [
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              }
+            ],
+            "draft_answer": "definitely-100-percent-not-ise-members-image.png",
+            "support": {
+              "supported": true,
+              "answer": "definitely-100-percent-not-ise-members-image.png",
+              "supporting_evidence_ids": [
+                "E2",
+                "E3"
+              ],
+              "missing_information": "",
+              "retry_query": "False"
+            }
+          }
+        ],
+        "final_support": {
+          "supported": true,
+          "answer": "definitely-100-percent-not-ise-members-image.png",
+          "supporting_evidence_ids": [
+            "E2",
+            "E3"
+          ],
+          "missing_information": "",
+          "retry_query": "False"
+        }
+      }
+    },
+    {
+      "id": "12",
+      "answer": "Not enough data to answer.",
+      "evidences": [],
+      "scores": [],
+      "dag": {
+        "mode": "iterative",
+        "contract": {
+          "language": "same as the Vietnamese question",
+          "answer_format": "natural_language",
+          "key_terms": [
+            "điểm",
+            "chung",
+            "chính",
+            "trong",
+            "cách",
+            "thư",
+            "viện",
+            "thông",
+            "minh",
+            "làm",
+            "sạch",
+            "sông",
+            "hoa",
+            "novacare",
+            "tạo"
+          ]
+        },
+        "attempts": [
+          {
+            "query": "Điểm chung chính trong cách các dự án thư viện thông minh, làm sạch sông Minh Hoa và NovaCare tạo ra tác động bền vững là gì?\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: natural_language\n- Key original terms: điểm, chung, chính, trong, cách, thư, viện, thông, minh, làm, sạch, sông, hoa, novacare, tạo",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 108.35600055907942,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 103.83213854923488,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 102.25506469779637,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 93.57965300791722,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "all_scholarship.jpg",
+                "score": 90.30449868527867,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 88.54442985574025,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 84.16671587328997,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 83.69601931401216,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_2_page-0007.jpg",
+                "score": 83.54502623188463,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 83.35290714148128,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 83.09208088231027,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 81.58114291747643,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_2_page-0006.jpg",
+                "score": 81.4366580197582,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0002.jpg",
+                "score": 79.40668594720326,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 76.39721270348244,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 75.71134016052726,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 75.64144018277541,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/TONG-HOP-QUIZ.docx",
+                "score": 74.32807923018767,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 74.03557800477228,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0011.jpg",
+                "score": 72.90351575124764,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0006.jpg",
+                "score": 72.01200317064855,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0013.jpg",
+                "score": 71.66638047923861,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0014.jpg",
+                "score": 71.60233447019297,
+                "reasons": [
+                  "source",
+                  "tfidf"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 69.80153486069595,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "draft_answer": null,
+            "support": {
+              "supported": false,
+              "answer": null,
+              "supporting_evidence_ids": [],
+              "missing_information": "['No evidence about the smart library project or NovaCare project is present in the provided documents.']",
+              "retry_query": null
+            }
+          },
+          {
+            "query": "Điểm chung chính trong cách các dự án thư viện thông minh, làm sạch sông Minh Hoa và NovaCare tạo ra tác động bền vững là gì?\nMissing information to find: ['No evidence about the smart library project or NovaCare project is present in the provided documents.']\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: natural_language\n- Key original terms: điểm, chung, chính, trong, cách, thư, viện, thông, minh, làm, sạch, sông, hoa, novacare, tạo",
+            "retrieved_evidences": [
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 140.74456382031116,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 135.5835479583707,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 134.37028798906707,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 128.95504442377617,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "all_scholarship.jpg",
+                "score": 127.56059685744518,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "scholarship3.jpg",
+                "score": 111.31564925677587,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 108.34111149715353,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_2_page-0007.jpg",
+                "score": 104.80472184818834,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 104.1548522696203,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 103.1100262905178,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "04_ai_customer_support_startup.txt",
+                "score": 102.76632249145791,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 102.30075997903056,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 100.87285215444143,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_2_page-0006.jpg",
+                "score": 100.62727998037968,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "scholarship2.jpeg",
+                "score": 95.90141381368984,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_2_page-0006.jpg",
+                "score": 95.53152772891565,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "05_city_bus_schedule_redesign.txt",
+                "score": 90.04613681301664,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 88.5392277035497,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "05_city_bus_schedule_redesign.txt",
+                "score": 88.07086159912681,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 88.00405921297529,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0010.jpg",
+                "score": 87.44132216510484,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0013.jpg",
+                "score": 85.10923424068807,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0019.jpg",
+                "score": 84.55973136703251,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_2_page-0004.jpg",
+                "score": 84.10396039249314,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "draft_answer": null,
+            "support": {
+              "supported": false,
+              "answer": null,
+              "supporting_evidence_ids": [],
+              "missing_information": "Evidence about the River Minh Hoa cleaning project is not provided.",
+              "retry_query": "Please provide documents or excerpts describing the River Minh Hoa cleaning project and its approach to sustainable impact."
+            }
+          },
+          {
+            "query": "Please provide documents or excerpts describing the River Minh Hoa cleaning project and its approach to sustainable impact.\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: natural_language\n- Key original terms: điểm, chung, chính, trong, cách, thư, viện, thông, minh, làm, sạch, sông, hoa, novacare, tạo",
+            "retrieved_evidences": [
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 140.82716914149506,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 134.70260263082423,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 94.0475131915917,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "all_scholarship.jpg",
+                "score": 89.52831293275256,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0014.jpg",
+                "score": 80.56422291803258,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 79.26204201740215,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 78.6097418118772,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 76.73316582357984,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0019.jpg",
+                "score": 75.85842414185709,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "04_ai_customer_support_startup.txt",
+                "score": 70.7260903014188,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_2_page-0004.jpg",
+                "score": 70.34722755989324,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "scholarship2.jpeg",
+                "score": 69.68231265094741,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_2_page-0006.jpg",
+                "score": 67.46101237942914,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "scholarship3.jpg",
+                "score": 67.37226157264858,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0013.jpg",
+                "score": 66.59753340895674,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0005.jpg",
+                "score": 66.36709256190262,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 64.85752968987232,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "04_ai_customer_support_startup.txt",
+                "score": 64.16965370831498,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 63.785937129861935,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 63.55576706910296,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0002.jpg",
+                "score": 63.39122188238061,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0009.jpg",
+                "score": 63.177653338369026,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 62.966159115680426,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "03_mountain_farming_climate_shift.txt",
+                "score": 61.25927199717822,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "draft_answer": null,
+            "support": {
+              "supported": false,
+              "answer": null,
+              "supporting_evidence_ids": [],
+              "missing_information": "['River Minh Hoa cleaning project details']",
+              "retry_query": "Provide evidence about the River Minh Hoa cleaning project"
+            }
+          }
+        ],
+        "final_support": {
+          "supported": false,
+          "answer": null,
+          "supporting_evidence_ids": [],
+          "missing_information": "['River Minh Hoa cleaning project details']",
+          "retry_query": "Provide evidence about the River Minh Hoa cleaning project"
+        }
+      }
+    },
+    {
+      "id": "13",
+      "answer": "C",
+      "evidences": [
+        "class_grades.sql"
+      ],
+      "scores": [
+        [
+          "class_grades.sql",
+          96.28918964827587,
+          [
+            "filename",
+            "path-token",
+            "source",
+            "tfidf",
+            "embedding"
+          ]
+        ]
+      ],
+      "dag": {
+        "mode": "iterative",
+        "contract": {
+          "language": "same as the Vietnamese question",
+          "answer_format": "multiple_choice",
+          "key_terms": [
+            "điểm",
+            "trung",
+            "bình",
+            "môn",
+            "toán",
+            "lớp",
+            "10a1",
+            "bao",
+            "nhiêu",
+            "lựa",
+            "chọn",
+            "đáp",
+            "đúng",
+            "trong",
+            "dưới"
+          ]
+        },
+        "attempts": [
+          {
+            "query": "Điểm trung bình môn Toán của lớp 10A1 là bao nhiêu? Hãy lựa chọn đáp án đúng trong các đáp án dưới đây\nA. 7.45  \nB. 7.50  \nC. 7.55  \nD. 7.60\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: multiple_choice\n- Key original terms: điểm, trung, bình, môn, toán, lớp, 10a1, bao, nhiêu, lựa, chọn, đáp, đúng, trong, dưới",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 102.35486685017786,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 98.67674502992259,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0006.jpg",
+                "score": 90.89399423010218,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 90.5408855051499,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/TONG-HOP-QUIZ.docx",
+                "score": 89.08585592005005,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 78.77766535032806,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 75.17972510867682,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh3sửa.ppt",
+                "score": 73.15767777506801,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 73.00534026201858,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 72.7783537188709,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 69.52368476893999,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0013.jpg",
+                "score": 68.38271263176351,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh3sửa.ppt",
+                "score": 64.85105983815629,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_2_page-0004.jpg",
+                "score": 63.951873733518575,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0013.jpg",
+                "score": 61.161148711749284,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 60.464140630162206,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0002.jpg",
+                "score": 59.83265634741879,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 59.37604637189271,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 58.73835088791157,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 57.000553544771684,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_2_page-0005.jpg",
+                "score": 56.784610289980435,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/TONG-HOP-QUIZ.docx",
+                "score": 56.49836215244275,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0002.jpg",
+                "score": 55.535755400212736,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0005.jpg",
+                "score": 55.51141901376921,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "draft_answer": null,
+            "support": {
+              "supported": false,
+              "answer": null,
+              "supporting_evidence_ids": [],
+              "missing_information": "No evidence found that specifies the average math score for class 10A1.",
+              "retry_query": null
+            }
+          },
+          {
+            "query": "Điểm trung bình môn Toán của lớp 10A1 là bao nhiêu? Hãy lựa chọn đáp án đúng trong các đáp án dưới đây\nA. 7.45  \nB. 7.50  \nC. 7.55  \nD. 7.60\nMissing information to find: No evidence found that specifies the average math score for class 10A1.\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: multiple_choice\n- Key original terms: điểm, trung, bình, môn, toán, lớp, 10a1, bao, nhiêu, lựa, chọn, đáp, đúng, trong, dưới",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 116.90382836388846,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "class_grades.sql",
+                "score": 113.34087200175018,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 102.57070623966457,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 99.6489598489104,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/TONG-HOP-QUIZ.docx",
+                "score": 98.39010759876697,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "class_grades.sql",
+                "score": 96.28918964827587,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0006.jpg",
+                "score": 95.16588206973843,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 90.13118492775337,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 86.93926254768552,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 82.68045302575028,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_2_page-0004.jpg",
+                "score": 82.65679314249668,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "scholarship2.jpeg",
+                "score": 82.1664964403422,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh3sửa.ppt",
+                "score": 77.40641656584451,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 77.27365032049201,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 77.17713028127135,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0015.jpg",
+                "score": 76.15398064832213,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 75.63673337148491,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/credit-data-post-import.csv",
+                "score": 74.94644689115273,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0005.jpg",
+                "score": 74.40185190816376,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "scholarship3.jpg",
+                "score": 72.71410181416829,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0013.jpg",
+                "score": 72.67355915585198,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_2_page-0006.jpg",
+                "score": 71.13185515906659,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "all_scholarship.jpg",
+                "score": 69.51397747644049,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh3sửa.ppt",
+                "score": 68.91108944106398,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "draft_answer": "7.55",
+            "support": {
+              "supported": true,
+              "answer": "C",
+              "supporting_evidence_ids": [],
+              "missing_information": "",
+              "retry_query": null,
+              "method": "deterministic_structured_tool"
+            }
+          }
+        ],
+        "final_support": {
+          "supported": true,
+          "answer": "C",
+          "supporting_evidence_ids": [],
+          "missing_information": "",
+          "retry_query": null
+        }
+      }
+    },
+    {
+      "id": "14",
+      "answer": "48",
+      "evidences": [
+        "workshop_03.22.m4a"
+      ],
+      "scores": [
+        [
+          "workshop_03.22.m4a",
+          302.136691560704,
+          [
+            "filename",
+            "path-token",
+            "source",
+            "tfidf",
+            "embedding",
+            "contract"
+          ]
+        ],
+        [
+          "workshop_03.22.m4a",
+          290.48767546006974,
+          [
+            "filename",
+            "path-token",
+            "source",
+            "tfidf",
+            "embedding",
+            "contract"
+          ]
+        ]
+      ],
+      "dag": {
+        "mode": "iterative",
+        "contract": {
+          "language": "same as the user question",
+          "answer_format": "count",
+          "modalities": [
+            "audio"
+          ],
+          "key_terms": [
+            "based",
+            "audio",
+            "meeting",
+            "summary",
+            "workshop",
+            "first",
+            "year",
+            "students",
+            "march",
+            "2026",
+            "was",
+            "total",
+            "number",
+            "participants"
+          ]
+        },
+        "attempts": [
+          {
+            "query": "Based on the audio meeting summary for the AI workshop for first-year students on March 22, 2026, what was the total number of workshop participants?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Likely data modalities: audio\n- Key original terms: based, audio, meeting, summary, workshop, first, year, students, march, 2026, was, total, number, participants",
+            "retrieved_evidences": [
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 302.136691560704,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 290.48767546006974,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "topic_16_page-0015.jpg",
+                "score": 143.84699652932431,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "scholarship1.png",
+                "score": 129.56484290393033,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 121.25109950844073,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "04_ai_customer_support_startup.txt",
+                "score": 120.48468824953821,
+                "reasons": [
+                  "filename",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 118.56077685790818,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_2_page-0004.jpg",
+                "score": 115.87295879327668,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "definitely-100-percent-not-ise-members-image.png",
+                "score": 112.63762550862747,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 110.69433565307705,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 109.7628309383385,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "all_scholarship.jpg",
+                "score": 108.48994629751574,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0010.jpg",
+                "score": 106.69468299038788,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "05_city_bus_schedule_redesign.txt",
+                "score": 106.64595482116735,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 105.34945931135039,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 104.40077066545132,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 102.59620433493654,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/climateMeasurements.xlsx",
+                "score": 101.64291145782568,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/ChatGPT-Image-May-20-2026-05-32-09-PM.png",
+                "score": 100.49598399326099,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/Numbers-58d189073df78c3c4ff87ced.jpg",
+                "score": 99.98315795982434,
+                "reasons": [
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0006.jpg",
+                "score": 99.8492404764892,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0008.jpg",
+                "score": 98.37232623652145,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0019.jpg",
+                "score": 97.69382942184232,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "number_image/ChatGPT-Image-May-20-2026-05-32-09-PM.png",
+                "score": 97.10252050738838,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "draft_answer": "48",
+            "support": {
+              "supported": true,
+              "answer": "48",
+              "supporting_evidence_ids": [
+                "E0",
+                "E1"
+              ],
+              "missing_information": "",
+              "retry_query": "False"
+            }
+          }
+        ],
+        "final_support": {
+          "supported": true,
+          "answer": "48",
+          "supporting_evidence_ids": [
+            "E0",
+            "E1"
+          ],
+          "missing_information": "",
+          "retry_query": "False"
+        }
+      }
+    },
+    {
+      "id": "15",
+      "answer": "Các hãng hàng không xuất hiện trong báo cáo là Vietjet Air (VJC) và Vietnam Airlines (HVN).",
+      "evidences": [
+        "topic_16_page-0012.jpg",
+        "topic_16_page-0002.jpg"
+      ],
+      "scores": [
+        [
+          "topic_16_page-0012.jpg",
+          139.9470825758372,
+          [
+            "source",
+            "tfidf",
+            "embedding"
+          ]
+        ],
+        [
+          "topic_16_page-0002.jpg",
+          133.4960962708916,
+          [
+            "source",
+            "tfidf",
+            "embedding"
+          ]
+        ]
+      ],
+      "dag": {
+        "mode": "iterative",
+        "contract": {
+          "language": "same as the Vietnamese question",
+          "answer_format": "natural_language",
+          "key_terms": [
+            "hãng",
+            "hàng",
+            "không",
+            "xuất",
+            "hiện",
+            "trong",
+            "báo",
+            "cáo",
+            "nghiên",
+            "cứu",
+            "tài",
+            "chính",
+            "ngành",
+            "việt"
+          ]
+        },
+        "attempts": [
+          {
+            "query": "Các hãng hàng không xuất hiện trong báo cáo nghiên cứu tài chính ngành hàng không của Việt Nam là gì?\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: natural_language\n- Key original terms: hãng, hàng, không, xuất, hiện, trong, báo, cáo, nghiên, cứu, tài, chính, ngành, việt",
+            "retrieved_evidences": [
+              {
+                "path": "topic_16_page-0013.jpg",
+                "score": 166.15607955773382,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0015.jpg",
+                "score": 145.08721757652103,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0018.jpg",
+                "score": 142.533124287594,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0009.jpg",
+                "score": 140.0576078151855,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0012.jpg",
+                "score": 139.9470825758372,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0011.jpg",
+                "score": 139.09581745257097,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0002.jpg",
+                "score": 133.4960962708916,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0005.jpg",
+                "score": 131.9281571966226,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0018.jpg",
+                "score": 131.59364579579136,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0006.jpg",
+                "score": 129.28240726831038,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0016.jpg",
+                "score": 127.009045994859,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0006.jpg",
+                "score": 124.3068277346893,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0007.jpg",
+                "score": 121.56013626884192,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0003.jpg",
+                "score": 121.14011332285246,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0004.jpg",
+                "score": 119.76441356689432,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 118.94573015115706,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0003.jpg",
+                "score": 118.44170010320079,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0017.jpg",
+                "score": 114.47587020380216,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0009.jpg",
+                "score": 113.63742047683789,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0005.jpg",
+                "score": 112.21996468603876,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 109.90452551546146,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0002.jpg",
+                "score": 107.21908259064794,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 102.66584343843074,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "topic_16_page-0011.jpg",
+                "score": 102.42742819061624,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "draft_answer": "Các hãng hàng không xuất hiện trong báo cáo là Vietjet Air (VJC) và Vietnam Airlines (HVN).",
+            "support": {
+              "supported": true,
+              "answer": "Các hãng hàng không xuất hiện trong báo cáo là Vietjet Air (VJC) và Vietnam Airlines (HVN).",
+              "supporting_evidence_ids": [
+                "E4",
+                "E6"
+              ],
+              "missing_information": "",
+              "retry_query": "False"
+            }
+          }
+        ],
+        "final_support": {
+          "supported": true,
+          "answer": "Các hãng hàng không xuất hiện trong báo cáo là Vietjet Air (VJC) và Vietnam Airlines (HVN).",
+          "supporting_evidence_ids": [
+            "E4",
+            "E6"
+          ],
+          "missing_information": "",
+          "retry_query": "False"
+        }
+      }
+    }
+  ]
+}
+
+
+stderr:
+
+Answering questions:   0%|          | 0/15 [00:00<?, ?item/s]C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Lib\site-packages\openpyxl\worksheet\_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+
+Answering questions:   7%|▋         | 1/15 [04:13<59:06, 253.33s/item]
+Answering questions:  13%|█▎        | 2/15 [05:27<32:05, 148.15s/item]
+Answering questions: 100%|██████████| 15/15 [05:27<00:00, 21.86s/item]

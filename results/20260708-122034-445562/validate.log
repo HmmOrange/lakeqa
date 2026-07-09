@@ -1,0 +1,12 @@
+step: Validating submission
+command: C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Scripts\python.exe -m lakeqa validate --questions "0.Sample_Data - Sample Data.csv" --lake Data-Lake --submission C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\results\20260708-122034-445562\submission.csv
+returncode: 0
+
+stdout:
+{
+  "valid": true,
+  "rows": 15
+}
+
+
+stderr:

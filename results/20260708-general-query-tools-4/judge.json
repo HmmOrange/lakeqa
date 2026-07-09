@@ -1,0 +1,235 @@
+{
+  "rows": 15,
+  "judged_rows": 8,
+  "unjudged_rows": 7,
+  "answer_score": 0.375,
+  "exact_match_score": 0.375,
+  "llm_judge_score": null,
+  "evidence_recall": 0.5222222222222223,
+  "details": [
+    {
+      "id": "1",
+      "answer_type": "exact_match",
+      "prediction": "16",
+      "groundtruth": "16",
+      "answer_score": 1.0,
+      "evidence_recall": 1.0,
+      "evidences": [
+        "biomedical/1-s2.0-S0092867420301070-mmc3.xlsx"
+      ],
+      "expected_sources": [
+        "biomedical/1-s2.0-S0092867420301070-mmc3.xlsx"
+      ],
+      "judgment": "exact_match"
+    },
+    {
+      "id": "2",
+      "answer_type": "llm_judge",
+      "prediction": "CDK12 and SMARCA4",
+      "groundtruth": "CDK12 and SMARCA4",
+      "answer_score": null,
+      "evidence_recall": 0.3333333333333333,
+      "evidences": [
+        "biomedical/hyperactivated.csv"
+      ],
+      "expected_sources": [
+        "biomedical/1-s2.0-S0092867420301070-mmc1.xlsx",
+        "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+        "biomedical/hyperactivated.csv"
+      ],
+      "judgment": "unjudged:no-llm",
+      "reason": "LLM judge rows require --llm with an OpenAI-compatible model config."
+    },
+    {
+      "id": "3",
+      "answer_type": "llm_judge",
+      "prediction": "在隆中对中，诸葛亮为刘备提出了刘备政权长期战略外交规划。",
+      "groundtruth": "诸葛亮建议刘备占据荆州和益州，联合孙权对抗曹操，等待时机再北伐中原。",
+      "answer_score": null,
+      "evidence_recall": 1.0,
+      "evidences": [
+        "诸葛亮 - 维基百科，自由的百科全书.html"
+      ],
+      "expected_sources": [
+        "诸葛亮 - 维基百科，自由的百科全书.html"
+      ],
+      "judgment": "unjudged:no-llm",
+      "reason": "LLM judge rows require --llm with an OpenAI-compatible model config."
+    },
+    {
+      "id": "4",
+      "answer_type": "exact_match",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "8",
+      "answer_score": 0.0,
+      "evidence_recall": 0.0,
+      "evidences": [],
+      "expected_sources": [
+        "number_image/*"
+      ],
+      "judgment": "exact_match"
+    },
+    {
+      "id": "5",
+      "answer_type": "exact_match",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "3",
+      "answer_score": 0.0,
+      "evidence_recall": 0.0,
+      "evidences": [],
+      "expected_sources": [
+        "number_image/*"
+      ],
+      "judgment": "exact_match"
+    },
+    {
+      "id": "6",
+      "answer_type": "exact_match",
+      "prediction": "KUMHO ASIANA",
+      "groundtruth": "SHINNYO",
+      "answer_score": 0.0,
+      "evidence_recall": 1.0,
+      "evidences": [
+        "scholarship1.png"
+      ],
+      "expected_sources": [
+        "scholarship1.png"
+      ],
+      "judgment": "exact_match"
+    },
+    {
+      "id": "7",
+      "answer_type": "exact_match",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "0.86",
+      "answer_score": 0.0,
+      "evidence_recall": 0.0,
+      "evidences": [],
+      "expected_sources": [
+        "da-dev-tables/Credit.csv"
+      ],
+      "judgment": "exact_match"
+    },
+    {
+      "id": "8",
+      "answer_type": "exact_match",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "5",
+      "answer_score": 0.0,
+      "evidence_recall": 0.0,
+      "evidences": [],
+      "expected_sources": [
+        "iSE-AXIOM-Internal Intro.pdf"
+      ],
+      "judgment": "exact_match"
+    },
+    {
+      "id": "9",
+      "answer_type": "llm_judge",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "Not enough data to answer.",
+      "answer_score": null,
+      "evidence_recall": 1.0,
+      "evidences": [],
+      "expected_sources": [],
+      "judgment": "unjudged:no-llm",
+      "reason": "LLM judge rows require --llm with an OpenAI-compatible model config."
+    },
+    {
+      "id": "10",
+      "answer_type": "llm_judge",
+      "prediction": "Nền kinh tế thị trường định hướng xã hội chủ nghĩa",
+      "groundtruth": "Là nền kinh tế vận hành theo các quy luật của thị trường, đồng thời hướng tới từng bước xác lập xã hội dân giàu, nước mạnh, dân chủ, công bằng, văn minh; có sự điều tiết của Nhà nước, do Đảng Cộng sản Việt Nam lãnh đạo.",
+      "answer_score": null,
+      "evidence_recall": 0.0,
+      "evidences": [
+        "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf"
+      ],
+      "expected_sources": [
+        "KTCT/2NewCh5 KTTTrXHCNsửa.ppt"
+      ],
+      "judgment": "unjudged:no-llm",
+      "reason": "LLM judge rows require --llm with an OpenAI-compatible model config."
+    },
+    {
+      "id": "11",
+      "answer_type": "llm_judge",
+      "prediction": "definitely-100-percent-not-ise-members-image.png",
+      "groundtruth": "Ảnh các thành viên của nhóm iSE nằm trong file \"definitely-100-percent-not-ise-members-image.png\".",
+      "answer_score": null,
+      "evidence_recall": 0.5,
+      "evidences": [
+        "ise.md"
+      ],
+      "expected_sources": [
+        "ise.md",
+        "definitely-100-percent-not-ise-members-image.png"
+      ],
+      "judgment": "unjudged:no-llm",
+      "reason": "LLM judge rows require --llm with an OpenAI-compatible model config."
+    },
+    {
+      "id": "12",
+      "answer_type": "llm_judge",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "Cả ba dự án đều không chỉ dùng công nghệ hay dữ liệu như công cụ hỗ trợ, mà còn kết hợp với sự tham gia của con người và cơ chế duy trì lâu dài. Công nghệ giúp vận hành hiệu quả hơn, còn con người, phản hồi và cập nhật định kỳ giúp tác động tiếp tục được duy trì sau triển khai.",
+      "answer_score": null,
+      "evidence_recall": 0.0,
+      "evidences": [],
+      "expected_sources": [
+        "01_smart_library_renovation.txt",
+        "02_river_cleanup_community_project.txt",
+        "04_ai_customer_support_startup.txt"
+      ],
+      "judgment": "unjudged:no-llm",
+      "reason": "LLM judge rows require --llm with an OpenAI-compatible model config."
+    },
+    {
+      "id": "13",
+      "answer_type": "exact_match",
+      "prediction": "C",
+      "groundtruth": "C",
+      "answer_score": 1.0,
+      "evidence_recall": 1.0,
+      "evidences": [
+        "class_grades.sql"
+      ],
+      "expected_sources": [
+        "class_grades.sql"
+      ],
+      "judgment": "exact_match"
+    },
+    {
+      "id": "14",
+      "answer_type": "exact_match",
+      "prediction": "48",
+      "groundtruth": "48",
+      "answer_score": 1.0,
+      "evidence_recall": 1.0,
+      "evidences": [
+        "workshop_03.22.m4a"
+      ],
+      "expected_sources": [
+        "workshop_03.22.m4a"
+      ],
+      "judgment": "exact_match"
+    },
+    {
+      "id": "15",
+      "answer_type": "llm_judge",
+      "prediction": "Các hãng hàng không xuất hiện trong báo cáo là Vietjet Air (VJC) và Vietnam Airlines (HVN).",
+      "groundtruth": "Vietnam Airlines, Vietjet Air và Bamboo Airways",
+      "answer_score": null,
+      "evidence_recall": 1.0,
+      "evidences": [
+        "topic_16_page-0012.jpg",
+        "topic_16_page-0002.jpg"
+      ],
+      "expected_sources": [
+        "topic_16_page-*.jpg"
+      ],
+      "judgment": "unjudged:no-llm",
+      "reason": "LLM judge rows require --llm with an OpenAI-compatible model config."
+    }
+  ]
+}

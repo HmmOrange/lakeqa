@@ -1,0 +1,70 @@
+step: Indexing data lake
+command: C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Scripts\python.exe -m lakeqa ingest --lake Data-Lake --workdir .lakeqa --config lakeqa/config.yaml
+returncode: 0
+
+stdout:
+{
+  "files": 83,
+  "units": 166763,
+  "embedded_units": 166758,
+  "workdir": ".lakeqa",
+  "modalities": {
+    "audio": 1,
+    "document": 19,
+    "image": 41,
+    "table": 22
+  }
+}
+
+
+stderr:
+
+Indexing files:   0%|          | 0/83 [00:00<?, ?item/s]
+Indexing files:   1%|          | 1/83 [00:00<00:31,  2.61item/s]
+Indexing files:   6%|▌         | 5/83 [00:02<00:34,  2.25item/s]
+Indexing files:  10%|▉         | 8/83 [00:02<00:19,  3.91item/s]
+Indexing files:  12%|█▏        | 10/83 [00:02<00:16,  4.49item/s]
+Indexing files:  14%|█▍        | 12/83 [00:03<00:16,  4.37item/s]
+Indexing files:  16%|█▌        | 13/83 [00:05<00:46,  1.49item/s]
+Indexing files:  17%|█▋        | 14/83 [00:06<00:49,  1.39item/s]
+Indexing files:  18%|█▊        | 15/83 [00:09<01:21,  1.20s/item]C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Lib\site-packages\openpyxl\worksheet\_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Lib\site-packages\openpyxl\worksheet\_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Lib\site-packages\openpyxl\worksheet\_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Lib\site-packages\openpyxl\worksheet\_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+
+Indexing files:  19%|█▉        | 16/83 [00:17<03:17,  2.95s/item]
+Indexing files:  20%|██        | 17/83 [00:18<02:32,  2.31s/item]
+Indexing files:  22%|██▏       | 18/83 [00:20<02:30,  2.31s/item]
+Indexing files:  23%|██▎       | 19/83 [00:26<03:30,  3.28s/item]
+Indexing files:  24%|██▍       | 20/83 [00:26<02:29,  2.38s/item]
+Indexing files:  25%|██▌       | 21/83 [00:28<02:11,  2.12s/item]
+Indexing files:  27%|██▋       | 22/83 [00:28<01:35,  1.56s/item]
+Indexing files:  28%|██▊       | 23/83 [00:29<01:29,  1.48s/item]
+Indexing files:  29%|██▉       | 24/83 [00:31<01:27,  1.48s/item]
+Indexing files:  30%|███       | 25/83 [00:31<01:15,  1.30s/item]
+Indexing files:  31%|███▏      | 26/83 [00:33<01:14,  1.30s/item]
+Indexing files:  33%|███▎      | 27/83 [00:36<01:42,  1.82s/item]
+Indexing files:  34%|███▎      | 28/83 [00:36<01:15,  1.37s/item]
+Indexing files:  35%|███▍      | 29/83 [00:37<01:11,  1.32s/item]
+Indexing files:  36%|███▌      | 30/83 [00:40<01:24,  1.60s/item]
+Indexing files:  39%|███▊      | 32/83 [00:41<00:59,  1.17s/item]
+Indexing files:  40%|███▉      | 33/83 [00:41<00:46,  1.07item/s]
+Indexing files:  41%|████      | 34/83 [00:42<00:47,  1.03item/s]
+Indexing files:  42%|████▏     | 35/83 [00:45<01:08,  1.42s/item]
+Indexing files:  43%|████▎     | 36/83 [00:50<01:51,  2.38s/item]
+Indexing files:  45%|████▍     | 37/83 [01:37<11:40, 15.23s/item]
+Indexing files:  67%|██████▋   | 56/83 [01:37<00:47,  1.75s/item]
+Indexing files:  84%|████████▍ | 70/83 [01:37<00:11,  1.10item/s]
+Indexing files:  93%|█████████▎| 77/83 [01:50<00:05,  1.10item/s]
+Indexing files:  94%|█████████▍| 78/83 [01:51<00:05,  1.12s/item]
+Indexing files:  95%|█████████▌| 79/83 [01:54<00:04,  1.23s/item]
+Indexing files:  96%|█████████▋| 80/83 [02:10<00:03,  1.23s/item]
+Indexing files:  98%|█████████▊| 81/83 [02:27<00:06,  3.06s/item]
+Indexing files:  99%|█████████▉| 82/83 [02:30<00:03,  3.09s/item]
+Indexing files:  99%|█████████▉| 82/83 [02:50<00:03,  3.09s/item]
+Indexing files: 100%|██████████| 83/83 [10:37<00:00, 52.38s/item]
+Indexing files: 100%|██████████| 83/83 [10:37<00:00,  7.69s/item]

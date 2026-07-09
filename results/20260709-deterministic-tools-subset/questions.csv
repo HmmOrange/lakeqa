@@ -1,0 +1,9 @@
+STT,Question,Groundtruth,Data Sources,Answer Type
+8,"In the student-score database setup, what table is created immediately after dropping any prior version?",class_scores,"[""class_grades.sql""]",exact_match
+9,Không thực thi truy vấn: chỉ dựa vào các dòng thêm dữ liệu điểm học sinh. Có bao nhiêu học sinh được thêm vào bảng?,10,"[""class_grades.sql""]",exact_match
+10,"Among the inserted students, whose math score beats every other listed math score?",Vo Linh,"[""class_grades.sql""]",exact_match
+18,A credit-card customer dataset has an unnamed index-like first column plus 11 data fields. How many customer records does it contain?,400,"[""da-dev-tables/Credit.csv""]",exact_match
+19,"Trong dữ liệu khách hàng tín dụng, giá trị Income lớn nhất là bao nhiêu?",186.634,"[""da-dev-tables/Credit.csv""]",exact_match
+24,A regional radiocarbon spreadsheet is dominated by one Italian region. Which region has the most records?,Northern Italy,"[""archeology/radiocarbon_database_regional.xlsx""]",exact_match
+46,"Trong bảng tiêm chủng theo quốc gia, bản ghi có tổng số mũi tiêm lớn nhất đáng chú ý ở điểm nào?","The maximum total_vaccinations record belongs to the United States on 2021-02-17 with 56,281,827 total vaccinations, making it the largest cumulative vaccination value in the table.","[""da-dev-tables/country_vaccinations.csv""]",llm_judge
+47,"Dans les données de clients avec Income, Limit, Rating et Balance, décris le client ayant le revenu le plus élevé.","The highest-income customer has Income 186.634, Limit 13414, Balance 1809, is Female, is not a student, is married, and is African American.","[""da-dev-tables/Credit.csv""]",llm_judge

@@ -1,0 +1,97 @@
+{
+  "has_groundtruth": true,
+  "rows": 15,
+  "exact_match": 0.26666666666666666,
+  "judged": [
+    {
+      "id": "1",
+      "prediction": "0",
+      "groundtruth": "16",
+      "exact": false
+    },
+    {
+      "id": "2",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "CDK12 and SMARCA4",
+      "exact": false
+    },
+    {
+      "id": "3",
+      "prediction": "诸葛亮在隆中对中向刘备提出了“先安南，后攻北”的战略规划：先稳固荆州、益州等南方据点，建立自给自足的军事经济基础；再与孙权结盟，统一江东；随后再向北进攻魏国，最终实现统一天下。",
+      "groundtruth": "诸葛亮建议刘备占据荆州和益州，联合孙权对抗曹操，等待时机再北伐中原。",
+      "exact": false
+    },
+    {
+      "id": "4",
+      "prediction": "4",
+      "groundtruth": "8",
+      "exact": false
+    },
+    {
+      "id": "5",
+      "prediction": "3",
+      "groundtruth": "3",
+      "exact": true
+    },
+    {
+      "id": "6",
+      "prediction": "HỌC BỔNG ICCR 2026-2027",
+      "groundtruth": "SHINNYO",
+      "exact": false
+    },
+    {
+      "id": "7",
+      "prediction": "0.86",
+      "groundtruth": "0.86",
+      "exact": true
+    },
+    {
+      "id": "8",
+      "prediction": "5",
+      "groundtruth": "5",
+      "exact": true
+    },
+    {
+      "id": "9",
+      "prediction": "None",
+      "groundtruth": "Not enough data to answer.",
+      "exact": false
+    },
+    {
+      "id": "10",
+      "prediction": "Nền kinh tế thị trường định hướng XHCN ở Việt Nam là mô hình kinh tế trong đó các quan hệ kinh tế được thực hiện trên thị trường, vận hành theo quy luật thị trường nhưng được hướng tới xây dựng xã hội dân giàu, mạnh, công bằng, văn minh, dưới sự điều tiết của nhà nước và lãnh đạo của Đảng Cộng sản Việt Nam.",
+      "groundtruth": "Là nền kinh tế vận hành theo các quy luật của thị trường, đồng thời hướng tới từng bước xác lập xã hội dân giàu, nước mạnh, dân chủ, công bằng, văn minh; có sự điều tiết của Nhà nước, do Đảng Cộng sản Việt Nam lãnh đạo.",
+      "exact": false
+    },
+    {
+      "id": "11",
+      "prediction": "This image does not contain iSE group members.",
+      "groundtruth": "Ảnh các thành viên của nhóm iSE nằm trong file \"definitely-100-percent-not-ise-members-image.png\".",
+      "exact": false
+    },
+    {
+      "id": "12",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "Cả ba dự án đều không chỉ dùng công nghệ hay dữ liệu như công cụ hỗ trợ, mà còn kết hợp với sự tham gia của con người và cơ chế duy trì lâu dài. Công nghệ giúp vận hành hiệu quả hơn, còn con người, phản hồi và cập nhật định kỳ giúp tác động tiếp tục được duy trì sau triển khai.",
+      "exact": false
+    },
+    {
+      "id": "13",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "C",
+      "exact": false
+    },
+    {
+      "id": "14",
+      "prediction": "48",
+      "groundtruth": "48",
+      "exact": true
+    },
+    {
+      "id": "15",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "Vietnam Airlines, Vietjet Air và Bamboo Airways",
+      "exact": false
+    }
+  ]
+}

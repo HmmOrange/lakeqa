@@ -16,6 +16,7 @@ class ProgressBar:
     enabled: bool = True
     width: int = 28
     _bar: object | None = field(default=None, init=False, repr=False)
+    _status: str = field(default="", init=False, repr=False)
 
     def __post_init__(self) -> None:
         self.current = 0
@@ -35,6 +36,15 @@ class ProgressBar:
         else:
             self._render()
 
+    def set_status(self, status: str) -> None:
+        self._status = status
+        if not self.enabled:
+            return
+        if self._bar is not None:
+            self._bar.set_postfix_str(status, refresh=True)
+        else:
+            self._render()
+
     def close(self) -> None:
         if not self.enabled:
             return
@@ -51,4 +61,10 @@ class ProgressBar:
         filled = int(self.width * ratio)
         bar = "#" * filled + "-" * (self.width - filled)
         pct = int(ratio * 100)
-        print(f"\r{self.label}: [{bar}] {self.current}/{self.total} {pct:3d}%", end="", file=sys.stderr, flush=True)
+        suffix = f" | {self._status}" if self._status else ""
+        print(
+            f"\r{self.label}: [{bar}] {self.current}/{self.total} {pct:3d}%{suffix}",
+            end="",
+            file=sys.stderr,
+            flush=True,
+        )

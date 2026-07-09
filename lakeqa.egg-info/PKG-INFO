@@ -7,11 +7,13 @@ Requires-Dist: beautifulsoup4>=4.12
 Requires-Dist: charset-normalizer>=3.3
 Requires-Dist: duckdb>=1.1
 Requires-Dist: faster-whisper>=1.2
+Requires-Dist: markitdown[docx,pdf,pptx,xls,xlsx]>=0.1.6
 Requires-Dist: openpyxl>=3.1
 Requires-Dist: Pillow>=10
 Requires-Dist: PyMuPDF>=1.24
 Requires-Dist: pyarrow>=18
 Requires-Dist: pypdf>=5
+Requires-Dist: pywin32>=311; platform_system == "Windows"
 Requires-Dist: PyYAML>=6
 Requires-Dist: requests>=2.32
 Requires-Dist: tqdm>=4.66

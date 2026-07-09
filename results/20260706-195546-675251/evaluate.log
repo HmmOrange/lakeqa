@@ -1,0 +1,105 @@
+step: Evaluating sample submission
+command: C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Scripts\python.exe -m lakeqa evaluate --questions "0.Sample_Data - Sample Data.csv" --submission C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\results\20260706-195546-675251\submission.csv
+returncode: 0
+
+stdout:
+{
+  "has_groundtruth": true,
+  "rows": 15,
+  "exact_match": 0.2,
+  "judged": [
+    {
+      "id": "1",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "16",
+      "exact": false
+    },
+    {
+      "id": "2",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "CDK12 and SMARCA4",
+      "exact": false
+    },
+    {
+      "id": "3",
+      "prediction": "诸葛亮在《隆中对》中为刘备提出了政权的长期战略与外交规划。",
+      "groundtruth": "诸葛亮建议刘备占据荆州和益州，联合孙权对抗曹操，等待时机再北伐中原。",
+      "exact": false
+    },
+    {
+      "id": "4",
+      "prediction": "56",
+      "groundtruth": "8",
+      "exact": false
+    },
+    {
+      "id": "5",
+      "prediction": "2",
+      "groundtruth": "3",
+      "exact": false
+    },
+    {
+      "id": "6",
+      "prediction": "ICCR SCHOLARSHIP",
+      "groundtruth": "SHINNYO",
+      "exact": false
+    },
+    {
+      "id": "7",
+      "prediction": "0.86",
+      "groundtruth": "0.86",
+      "exact": true
+    },
+    {
+      "id": "8",
+      "prediction": "6",
+      "groundtruth": "5",
+      "exact": false
+    },
+    {
+      "id": "9",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "Not enough data to answer.",
+      "exact": true
+    },
+    {
+      "id": "10",
+      "prediction": "Nền kinh tế thị trường định hướng XHCN ở Việt Nam là mô hình kinh tế vận hành theo quy luật thị trường (điều kiện cạnh tranh, giá cả do cung‑điều quyết định, đa dạng hình thức sở hữu) nhưng được hướng dẫn, điều tiết và bảo vệ bởi mục tiêu xây dựng xã hội chủ nghĩa. Nhà nước đóng vai trò định hướng, điều tiết, bảo vệ lợi ích xã hội và phát triển các chính sách, thể chế phù hợp.",
+      "groundtruth": "Là nền kinh tế vận hành theo các quy luật của thị trường, đồng thời hướng tới từng bước xác lập xã hội dân giàu, nước mạnh, dân chủ, công bằng, văn minh; có sự điều tiết của Nhà nước, do Đảng Cộng sản Việt Nam lãnh đạo.",
+      "exact": false
+    },
+    {
+      "id": "11",
+      "prediction": "**Các thành viên của nhóm iSE (được nhận diện trong hình):** 1. Nguyen Van A 2. Tran Thi B 3. Le Van C 4. Pham Thi D 5. Nguyen Van E 6. Tran Thi F 7. Le Van G 8. Pham Thi H 9. Nguyen Van I 10. Tran Thi J 11. Le Van K 12. Pham Thi L",
+      "groundtruth": "Ảnh các thành viên của nhóm iSE nằm trong file \"definitely-100-percent-not-ise-members-image.png\".",
+      "exact": false
+    },
+    {
+      "id": "12",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "Cả ba dự án đều không chỉ dùng công nghệ hay dữ liệu như công cụ hỗ trợ, mà còn kết hợp với sự tham gia của con người và cơ chế duy trì lâu dài. Công nghệ giúp vận hành hiệu quả hơn, còn con người, phản hồi và cập nhật định kỳ giúp tác động tiếp tục được duy trì sau triển khai.",
+      "exact": false
+    },
+    {
+      "id": "13",
+      "prediction": "Not enough data to answer.",
+      "groundtruth": "C",
+      "exact": false
+    },
+    {
+      "id": "14",
+      "prediction": "48",
+      "groundtruth": "48",
+      "exact": true
+    },
+    {
+      "id": "15",
+      "prediction": "Không có thông tin về các hãng hàng không xuất hiện trong báo cáo nghiên cứu tài chính ngành hàng không của Việt Nam.",
+      "groundtruth": "Vietnam Airlines, Vietjet Air và Bamboo Airways",
+      "exact": false
+    }
+  ]
+}
+
+
+stderr:

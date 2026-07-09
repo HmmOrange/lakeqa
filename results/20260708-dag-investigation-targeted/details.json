@@ -1,0 +1,5234 @@
+{
+  "questions": 6,
+  "output": "results\\20260708-dag-investigation-targeted\\submission.csv",
+  "details": [
+    {
+      "id": "1",
+      "answer": "Not enough data to answer.",
+      "evidences": [],
+      "scores": [],
+      "dag": {
+        "decomposition_source": "llm",
+        "contract": {
+          "language": "same as the user question",
+          "answer_format": "count",
+          "key_terms": [
+            "significant",
+            "genes",
+            "acetylproteomics"
+          ]
+        },
+        "nodes": [
+          {
+            "id": "1",
+            "question": "Welche Datenquelle enthält die Ergebnisse der Acetylproteomik?",
+            "depends_on": [],
+            "retrieval_query": "Welche Datenquelle enthält die Ergebnisse der Acetylproteomik?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Key original terms: significant, genes, acetylproteomics",
+            "retrieval_queries": [
+              "Welche Datenquelle enthält die Ergebnisse der Acetylproteomik?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Key original terms: significant, genes, acetylproteomics"
+            ],
+            "attempts": 1,
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 65.01994252448165,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 62.54139272510409,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 60.8030882189844,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 60.33047519814763,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 53.13058295110204,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cs-test.csv",
+                "score": 52.57070732407588,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 49.377597377708064,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 47.809215192577724,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "2",
+            "question": "Welche Gene gelten in dieser Acetylproteomik als signifikant?",
+            "depends_on": [
+              "1"
+            ],
+            "retrieval_query": "Welche Gene gelten in dieser Acetylproteomik als signifikant?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Key original terms: significant, genes, acetylproteomics\n\nOriginal question: How many are the significant genes by acetylproteomics?",
+            "retrieval_queries": [
+              "Welche Gene gelten in dieser Acetylproteomik als signifikant?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Key original terms: significant, genes, acetylproteomics",
+              "Welche Gene gelten in dieser Acetylproteomik als signifikant?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Key original terms: significant, genes, acetylproteomics\n\nOriginal question: How many are the significant genes by acetylproteomics?"
+            ],
+            "attempts": 2,
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 71.4132520532514,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 67.06289790703639,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 58.170959695010446,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 58.13629937555098,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 55.62677201860687,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "关羽 - 维基百科，自由的百科全书.html",
+                "score": 54.768647816850475,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 53.97251735044116,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc3.xlsx",
+                "score": 53.10040390509831,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc7.xlsx",
+                "score": 73.70035676298465,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 69.65939975292093,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 68.57897595586765,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cs-test.csv",
+                "score": 64.71293563667058,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 64.41324265045557,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cost_data_with_errors.csv",
+                "score": 62.03768936640741,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 61.38605790772862,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Current_Logan.csv",
+                "score": 59.80272784682732,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 59.225780891245826,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "3",
+            "question": "Wie viele Gene wurden in Schritt 2 als signifikant identifiziert?",
+            "depends_on": [
+              "2"
+            ],
+            "retrieval_query": "Wie viele Gene wurden in Schritt 2 als signifikant identifiziert?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Key original terms: significant, genes, acetylproteomics\n\nOriginal question: How many are the significant genes by acetylproteomics?",
+            "retrieval_queries": [
+              "Wie viele Gene wurden in Schritt 2 als signifikant identifiziert?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Key original terms: significant, genes, acetylproteomics",
+              "Wie viele Gene wurden in Schritt 2 als signifikant identifiziert?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Key original terms: significant, genes, acetylproteomics\n\nOriginal question: How many are the significant genes by acetylproteomics?"
+            ],
+            "attempts": 2,
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 73.1206815188535,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 67.05716239398978,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 59.58358423574744,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 58.95927094111795,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 55.56219077651146,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 54.71781041819608,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "关羽 - 维基百科，自由的百科全书.html",
+                "score": 53.632046565083826,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 53.572462945432946,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc3.xlsx",
+                "score": 81.84024451368792,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc7.xlsx",
+                "score": 74.36236440401484,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 71.17011355589065,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cs-test.csv",
+                "score": 66.37303791472768,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 64.60134987611738,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 61.56315817308266,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cost_data_with_errors.csv",
+                "score": 61.23651575795653,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Current_Logan.csv",
+                "score": 59.76233331632517,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 59.03253425047266,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 58.43544387029512,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "4",
+            "question": "Wie lautet die endgültige Antwort auf die ursprüngliche Frage?",
+            "depends_on": [
+              "3"
+            ],
+            "retrieval_query": "Wie lautet die endgültige Antwort auf die ursprüngliche Frage?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Key original terms: significant, genes, acetylproteomics\n\nOriginal question: How many are the significant genes by acetylproteomics?",
+            "retrieval_queries": [
+              "Wie lautet die endgültige Antwort auf die ursprüngliche Frage?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Key original terms: significant, genes, acetylproteomics",
+              "Wie lautet die endgültige Antwort auf die ursprüngliche Frage?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Key original terms: significant, genes, acetylproteomics\n\nOriginal question: How many are the significant genes by acetylproteomics?"
+            ],
+            "attempts": 2,
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 66.63010320649983,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 57.86048391569147,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 56.4717242706067,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 56.317543063885395,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 48.60277504343388,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 48.060014000656686,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cs-test.csv",
+                "score": 47.828999374499006,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "关羽 - 维基百科，自由的百科全书.html",
+                "score": 46.86039984207384,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc3.xlsx",
+                "score": 74.17799050972701,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 70.80871323901042,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 66.41360255392505,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 61.02583648652556,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc7.xlsx",
+                "score": 60.18889288430215,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cost_data_with_errors.csv",
+                "score": 58.426991522200254,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Current_Logan.csv",
+                "score": 56.22024703120107,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Credit.csv",
+                "score": 55.24212132342271,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 53.720180031956815,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 53.04524239267573,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "final",
+            "question": "How many are the significant genes by acetylproteomics?",
+            "depends_on": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "retrieval_query": "How many are the significant genes by acetylproteomics?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Key original terms: significant, genes, acetylproteomics",
+            "retrieval_queries": [
+              "How many are the significant genes by acetylproteomics?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Key original terms: significant, genes, acetylproteomics",
+              "How many are the significant genes by acetylproteomics?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Key original terms: significant, genes, acetylproteomics"
+            ],
+            "attempts": 2,
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 88.97416739891814,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 76.84612042811924,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc3.xlsx",
+                "score": 75.803389483874,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 69.34809632000902,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 67.98237558878827,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 63.507969639834556,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 61.73408651828837,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cs-test.csv",
+                "score": 60.7373500902152,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc7.xlsx",
+                "score": 60.34203253656646,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cost_data_with_errors.csv",
+                "score": 57.983371664006164,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 57.27442277177948,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Current_Logan.csv",
+                "score": 56.40533267039665,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 55.22198176763608,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/Credit.csv",
+                "score": 55.18142612004662,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 53.64469608371135,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 52.96771819759227,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          }
+        ],
+        "fallback": {
+          "id": "direct_fallback",
+          "question": "How many are the significant genes by acetylproteomics?",
+          "retrieval_query": "How many are the significant genes by acetylproteomics?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Key original terms: significant, genes, acetylproteomics",
+          "answer": "Not enough data to answer.",
+          "retrieved_evidences": [
+            {
+              "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+              "score": 88.97416739891814,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "iSE-AXIOM-Internal Intro.pdf",
+              "score": 76.84612042811924,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "biomedical/1-s2.0-S0092867420301070-mmc3.xlsx",
+              "score": 75.803389483874,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "da-dev-tables/country_vaccinations.csv",
+              "score": 69.34809632000902,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/đề-thi-giữa-kì.docx",
+              "score": 67.98237558878827,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "iSE-AXIOM-Internal Intro.pdf",
+              "score": 63.507969639834556,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+              "score": 61.73408651828837,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "da-dev-tables/cs-test.csv",
+              "score": 60.7373500902152,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "biomedical/1-s2.0-S0092867420301070-mmc7.xlsx",
+              "score": 60.34203253656646,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "da-dev-tables/cost_data_with_errors.csv",
+              "score": 57.983371664006164,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "01_smart_library_renovation.txt",
+              "score": 57.27442277177948,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "da-dev-tables/Current_Logan.csv",
+              "score": 56.40533267039665,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "ise.md",
+              "score": 55.22198176763608,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "da-dev-tables/Credit.csv",
+              "score": 55.18142612004662,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+              "score": 53.64469608371135,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "01_smart_library_renovation.txt",
+              "score": 52.96771819759227,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            }
+          ],
+          "evidences": []
+        }
+      }
+    },
+    {
+      "id": "2",
+      "answer": "Not enough data to answer.",
+      "evidences": [],
+      "scores": [],
+      "dag": {
+        "decomposition_source": "llm",
+        "contract": {
+          "language": "same as the user question",
+          "answer_format": "natural_language",
+          "path_hints": [
+            "hyperactivated"
+          ],
+          "key_terms": [
+            "protein",
+            "sites",
+            "found",
+            "hyperactivated",
+            "cnv",
+            "high",
+            "endometroid",
+            "samples",
+            "targeted",
+            "fda",
+            "approved",
+            "drugs"
+          ]
+        },
+        "nodes": [
+          {
+            "id": "n1",
+            "question": "Which protein sites are found to be hyperactivated in CNV-high endometroid samples?",
+            "depends_on": [],
+            "retrieval_query": "Which protein sites are found to be hyperactivated in CNV-high endometroid samples?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Source or path hints: hyperactivated\n- Key original terms: protein, sites, found, hyperactivated, cnv, high, endometroid, samples, targeted, fda, approved, drugs\n\nPrioritize sources matching: hyperactivated\n\nOriginal question: Which protein sites are found to be hyperactivated in CNV-high endometroid samples and are targeted by FDA-approved drugs?",
+            "retrieval_queries": [
+              "Which protein sites are found to be hyperactivated in CNV-high endometroid samples?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Source or path hints: hyperactivated\n- Key original terms: protein, sites, found, hyperactivated, cnv, high, endometroid, samples, targeted, fda, approved, drugs",
+              "Which protein sites are found to be hyperactivated in CNV-high endometroid samples?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Source or path hints: hyperactivated\n- Key original terms: protein, sites, found, hyperactivated, cnv, high, endometroid, samples, targeted, fda, approved, drugs\n\nPrioritize sources matching: hyperactivated\n\nOriginal question: Which protein sites are found to be hyperactivated in CNV-high endometroid samples and are targeted by FDA-approved drugs?"
+            ],
+            "attempts": 2,
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 182.61622140257742,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 138.13599068686455,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 98.48947777413348,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 81.87577547834043,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 80.30890700139334,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 80.24990670566301,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 79.0663952805696,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 75.86523686177738,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 115.30903864991197,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc3.xlsx",
+                "score": 105.06139604470178,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 105.03489278144941,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 102.55806115037626,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "04_ai_customer_support_startup.txt",
+                "score": 101.75091090874474,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 98.800543983443,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/radiocarbon_database_regional.xlsx",
+                "score": 98.05579641672406,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc1.xlsx",
+                "score": 97.62344013065672,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/roman_cities.csv",
+                "score": 96.39718774247507,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "n2",
+            "question": "Which of these protein sites are targeted by FDA-approved drugs?",
+            "depends_on": [],
+            "retrieval_query": "Which of these protein sites are targeted by FDA-approved drugs?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Source or path hints: hyperactivated\n- Key original terms: protein, sites, found, hyperactivated, cnv, high, endometroid, samples, targeted, fda, approved, drugs\n\nPrioritize sources matching: hyperactivated\n\nOriginal question: Which protein sites are found to be hyperactivated in CNV-high endometroid samples and are targeted by FDA-approved drugs?",
+            "retrieval_queries": [
+              "Which of these protein sites are targeted by FDA-approved drugs?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Source or path hints: hyperactivated\n- Key original terms: protein, sites, found, hyperactivated, cnv, high, endometroid, samples, targeted, fda, approved, drugs",
+              "Which of these protein sites are targeted by FDA-approved drugs?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Source or path hints: hyperactivated\n- Key original terms: protein, sites, found, hyperactivated, cnv, high, endometroid, samples, targeted, fda, approved, drugs\n\nPrioritize sources matching: hyperactivated\n\nOriginal question: Which protein sites are found to be hyperactivated in CNV-high endometroid samples and are targeted by FDA-approved drugs?"
+            ],
+            "attempts": 2,
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 164.25274868805258,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 133.2832674978821,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 127.96499157618925,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 107.509026472049,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 89.298955936622,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 73.1674831373993,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 71.49665314940006,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/radiocarbon_database_regional.xlsx",
+                "score": 69.99930488817583,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 113.22721119847415,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "workshop_03.22.m4a",
+                "score": 99.60446554515035,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 99.44834355068537,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 98.90186449886966,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 97.20428031870017,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "04_ai_customer_support_startup.txt",
+                "score": 97.15860768778015,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/roman_cities.csv",
+                "score": 97.05650776515613,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc3.xlsx",
+                "score": 92.92132144411383,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "n3",
+            "question": "Which protein sites are found to be hyperactivated in CNV-high endometroid samples and are targeted by FDA-approved drugs?",
+            "depends_on": [
+              "n1",
+              "n2"
+            ],
+            "retrieval_query": "Which protein sites are found to be hyperactivated in CNV-high endometroid samples and are targeted by FDA-approved drugs?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Source or path hints: hyperactivated\n- Key original terms: protein, sites, found, hyperactivated, cnv, high, endometroid, samples, targeted, fda, approved, drugs\n\nPrioritize sources matching: hyperactivated",
+            "retrieval_queries": [
+              "Which protein sites are found to be hyperactivated in CNV-high endometroid samples and are targeted by FDA-approved drugs?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Source or path hints: hyperactivated\n- Key original terms: protein, sites, found, hyperactivated, cnv, high, endometroid, samples, targeted, fda, approved, drugs",
+              "Which protein sites are found to be hyperactivated in CNV-high endometroid samples and are targeted by FDA-approved drugs?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Source or path hints: hyperactivated\n- Key original terms: protein, sites, found, hyperactivated, cnv, high, endometroid, samples, targeted, fda, approved, drugs\n\nPrioritize sources matching: hyperactivated"
+            ],
+            "attempts": 2,
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 181.52410126267247,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "biomedical/hyperactivated.csv",
+                "score": 136.7208662232512,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 127.4682095736047,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+                "score": 110.31872798047007,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "02_river_cleanup_community_project.txt",
+                "score": 98.84807357379127,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 93.79726277818085,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+                "score": 85.77406988341417,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+                "score": 84.23434072060962,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 95.21039568919592,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/radiocarbon_database_regional.xlsx",
+                "score": 83.96627397319659,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "biomedical/1-s2.0-S0092867420301070-mmc3.xlsx",
+                "score": 83.13700489613115,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 82.19531199498385,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 81.92879186722453,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "04_ai_customer_support_startup.txt",
+                "score": 80.67485566401689,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/roman_cities.csv",
+                "score": 80.45050671385385,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 78.92114378957889,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          }
+        ],
+        "fallback": {
+          "id": "direct_fallback",
+          "question": "Which protein sites are found to be hyperactivated in CNV-high endometroid samples and are targeted by FDA-approved drugs?",
+          "retrieval_query": "Which protein sites are found to be hyperactivated in CNV-high endometroid samples and are targeted by FDA-approved drugs?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Source or path hints: hyperactivated\n- Key original terms: protein, sites, found, hyperactivated, cnv, high, endometroid, samples, targeted, fda, approved, drugs\n\nPrioritize sources matching: hyperactivated",
+          "answer": "Not enough data to answer.",
+          "retrieved_evidences": [
+            {
+              "path": "biomedical/hyperactivated.csv",
+              "score": 190.32153315537803,
+              "reasons": [
+                "filename",
+                "path-token",
+                "source",
+                "tfidf",
+                "embedding",
+                "contract"
+              ]
+            },
+            {
+              "path": "biomedical/hyperactivated.csv",
+              "score": 145.49358973482586,
+              "reasons": [
+                "filename",
+                "path-token",
+                "source",
+                "tfidf",
+                "embedding",
+                "contract"
+              ]
+            },
+            {
+              "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+              "score": 127.47216306878423,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "biomedical/1-s2.0-S0092867420301070-mmc6.xlsx",
+              "score": 110.24285684033542,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "02_river_cleanup_community_project.txt",
+              "score": 98.79795196503265,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "iSE-AXIOM-Internal Intro.pdf",
+              "score": 95.21039568919592,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+              "score": 93.7279393121373,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "biomedical/1-s2.0-S0092867420301070-mmc4.xlsx",
+              "score": 85.72609210363717,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "biomedical/1-s2.0-S0092867420301070-mmc5.xlsx",
+              "score": 84.31597770256711,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "archeology/radiocarbon_database_regional.xlsx",
+              "score": 83.96627397319659,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "biomedical/1-s2.0-S0092867420301070-mmc3.xlsx",
+              "score": 83.13700489613115,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "da-dev-tables/country_vaccinations.csv",
+              "score": 82.19531199498385,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "01_smart_library_renovation.txt",
+              "score": 81.92879186722453,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "04_ai_customer_support_startup.txt",
+              "score": 80.67485566401689,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "archeology/roman_cities.csv",
+              "score": 80.45050671385385,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/đề-thi-giữa-kì.docx",
+              "score": 78.92114378957889,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            }
+          ],
+          "evidences": []
+        }
+      }
+    },
+    {
+      "id": "5",
+      "answer": "Not enough data to answer.",
+      "evidences": [
+        "number_image/images.png",
+        "number_image/images.jpeg",
+        "number_image/images-2.jpeg",
+        "number_image/images-3.jpeg"
+      ],
+      "scores": [
+        [
+          "number_image/images.png",
+          377.1028457908077,
+          [
+            "path:number_image",
+            "filename",
+            "path-token",
+            "source",
+            "tfidf",
+            "embedding",
+            "contract"
+          ]
+        ],
+        [
+          "number_image/images.jpeg",
+          376.9674148427014,
+          [
+            "path:number_image",
+            "filename",
+            "path-token",
+            "source",
+            "tfidf",
+            "embedding",
+            "contract"
+          ]
+        ],
+        [
+          "number_image/images-2.jpeg",
+          375.9365371882604,
+          [
+            "path:number_image",
+            "filename",
+            "path-token",
+            "source",
+            "tfidf",
+            "embedding",
+            "contract"
+          ]
+        ],
+        [
+          "number_image/images-3.jpeg",
+          375.5180234913337,
+          [
+            "path:number_image",
+            "filename",
+            "path-token",
+            "source",
+            "tfidf",
+            "embedding",
+            "contract"
+          ]
+        ]
+      ],
+      "dag": {
+        "decomposition_source": "llm",
+        "contract": {
+          "language": "same as the user question",
+          "answer_format": "count",
+          "modalities": [
+            "image"
+          ],
+          "quoted_terms": [
+            "number_image"
+          ],
+          "path_hints": [
+            "number_image",
+            "images"
+          ],
+          "key_terms": [
+            "images",
+            "number",
+            "image",
+            "contain",
+            "blue",
+            "digit"
+          ]
+        },
+        "nodes": [
+          {
+            "id": "n1",
+            "question": "List all images in the dataset 'number_image'.",
+            "depends_on": [],
+            "retrieval_query": "List all images in the dataset 'number_image'.\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Likely data modalities: image\n- Exact terms to preserve: number_image\n- Source or path hints: number_image, images\n- Key original terms: images, number, image, contain, blue, digit",
+            "retrieval_queries": [
+              "List all images in the dataset 'number_image'.\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Likely data modalities: image\n- Exact terms to preserve: number_image\n- Source or path hints: number_image, images\n- Key original terms: images, number, image, contain, blue, digit"
+            ],
+            "attempts": 1,
+            "answer": "4",
+            "retrieved_evidences": [
+              {
+                "path": "number_image/images.png",
+                "score": 385.831423657173,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images.jpeg",
+                "score": 385.8179494507028,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 384.0748589545069,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images-3.jpeg",
+                "score": 383.9236388951624,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 302.0753847057605,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images-3.jpeg",
+                "score": 302.0753847057605,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images.jpeg",
+                "score": 302.0753847057605,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images.png",
+                "score": 301.1022266699344,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "embedding",
+                  "contract"
+                ]
+              }
+            ],
+            "evidences": [
+              {
+                "path": "number_image/images.png",
+                "score": 385.831423657173,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images.jpeg",
+                "score": 385.8179494507028,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 384.0748589545069,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images-3.jpeg",
+                "score": 383.9236388951624,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "n2",
+            "question": "For each image, detect all digits and determine the color of each digit.",
+            "depends_on": [
+              "n1"
+            ],
+            "retrieval_query": "For each image, detect all digits and determine the color of each digit.\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Likely data modalities: image\n- Exact terms to preserve: number_image\n- Source or path hints: number_image, images\n- Key original terms: images, number, image, contain, blue, digit",
+            "retrieval_queries": [
+              "For each image, detect all digits and determine the color of each digit.\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Likely data modalities: image\n- Exact terms to preserve: number_image\n- Source or path hints: number_image, images\n- Key original terms: images, number, image, contain, blue, digit"
+            ],
+            "attempts": 1,
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "number_image/images.jpeg",
+                "score": 371.0742411440817,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images.png",
+                "score": 370.9926315558089,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 369.4829407346606,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images-3.jpeg",
+                "score": 369.1700918131889,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 303.3007482138245,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images-3.jpeg",
+                "score": 303.3007482138245,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images.jpeg",
+                "score": 303.3007482138245,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images.png",
+                "score": 302.1380978095119,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "embedding",
+                  "contract"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "n3",
+            "question": "Identify which images contain at least one digit that is blue.",
+            "depends_on": [
+              "n2"
+            ],
+            "retrieval_query": "Identify which images contain at least one digit that is blue.\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Likely data modalities: image\n- Exact terms to preserve: number_image\n- Source or path hints: number_image, images\n- Key original terms: images, number, image, contain, blue, digit",
+            "retrieval_queries": [
+              "Identify which images contain at least one digit that is blue.\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Likely data modalities: image\n- Exact terms to preserve: number_image\n- Source or path hints: number_image, images\n- Key original terms: images, number, image, contain, blue, digit"
+            ],
+            "attempts": 1,
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "number_image/images.jpeg",
+                "score": 373.21645071167745,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images.png",
+                "score": 373.2057790794965,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 371.93426245467947,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images-3.jpeg",
+                "score": 371.57672800786304,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 302.9179018382892,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images-3.jpeg",
+                "score": 302.9179018382892,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images.jpeg",
+                "score": 302.9179018382892,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images.png",
+                "score": 301.6301905764788,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "embedding",
+                  "contract"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "n4",
+            "question": "Count the number of images identified in the previous step.",
+            "depends_on": [
+              "n3"
+            ],
+            "retrieval_query": "Count the number of images identified in the previous step.\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Likely data modalities: image\n- Exact terms to preserve: number_image\n- Source or path hints: number_image, images\n- Key original terms: images, number, image, contain, blue, digit",
+            "retrieval_queries": [
+              "Count the number of images identified in the previous step.\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Likely data modalities: image\n- Exact terms to preserve: number_image\n- Source or path hints: number_image, images\n- Key original terms: images, number, image, contain, blue, digit"
+            ],
+            "attempts": 1,
+            "answer": "4",
+            "retrieved_evidences": [
+              {
+                "path": "number_image/images.png",
+                "score": 377.1028457908077,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images.jpeg",
+                "score": 376.9674148427014,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 375.9365371882604,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images-3.jpeg",
+                "score": 375.5180234913337,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 301.6389867997626,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images-3.jpeg",
+                "score": 301.6389867997626,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images.jpeg",
+                "score": 301.6389867997626,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images.png",
+                "score": 301.21214536839057,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "embedding",
+                  "contract"
+                ]
+              }
+            ],
+            "evidences": [
+              {
+                "path": "number_image/images.png",
+                "score": 377.1028457908077,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images.jpeg",
+                "score": 376.9674148427014,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 375.9365371882604,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              },
+              {
+                "path": "number_image/images-3.jpeg",
+                "score": 375.5180234913337,
+                "reasons": [
+                  "path:number_image",
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding",
+                  "contract"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "n5",
+            "question": "How many images in \"number_image\" contain a blue digit?",
+            "depends_on": [
+              "n4",
+              "n1",
+              "n2",
+              "n3"
+            ],
+            "retrieval_query": "How many images in \"number_image\" contain a blue digit?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Likely data modalities: image\n- Exact terms to preserve: number_image\n- Source or path hints: number_image, images\n- Key original terms: images, number, image, contain, blue, digit",
+            "retrieval_queries": [
+              "How many images in \"number_image\" contain a blue digit?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Likely data modalities: image\n- Exact terms to preserve: number_image\n- Source or path hints: number_image, images\n- Key original terms: images, number, image, contain, blue, digit"
+            ],
+            "attempts": 1,
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "number_image/2-cach-viet-chu-so-5.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/2.png",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/ChatGPT-Image-May-20-2026-05-32-09-PM.png",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/Numbers-58d189073df78c3c4ff87ced.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/a6f7e9fe82e7a7c2c10684a35da0c168.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/font-so-ao-bong-da-just-play-striker.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/images-2.jpeg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/images-3.jpeg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/images.jpeg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/images.png",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/istockphoto.jpg",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              },
+              {
+                "path": "number_image/z6473302936020ddbffee85ca2f2a3c657182a830d94ad-1743844193.png",
+                "score": 1000.0,
+                "reasons": [
+                  "explicit-collection"
+                ]
+              }
+            ],
+            "evidences": []
+          }
+        ],
+        "fallback": {
+          "id": "direct_fallback",
+          "question": "How many images in \"number_image\" contain a blue digit?",
+          "retrieval_query": "How many images in \"number_image\" contain a blue digit?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: count\n- Likely data modalities: image\n- Exact terms to preserve: number_image\n- Source or path hints: number_image, images\n- Key original terms: images, number, image, contain, blue, digit\n\nPrioritize sources matching: number_image, images",
+          "answer": "Not enough data to answer.",
+          "retrieved_evidences": [
+            {
+              "path": "number_image/2-cach-viet-chu-so-5.jpg",
+              "score": 1000.0,
+              "reasons": [
+                "explicit-collection"
+              ]
+            },
+            {
+              "path": "number_image/2.png",
+              "score": 1000.0,
+              "reasons": [
+                "explicit-collection"
+              ]
+            },
+            {
+              "path": "number_image/ChatGPT-Image-May-20-2026-05-32-09-PM.png",
+              "score": 1000.0,
+              "reasons": [
+                "explicit-collection"
+              ]
+            },
+            {
+              "path": "number_image/Numbers-58d189073df78c3c4ff87ced.jpg",
+              "score": 1000.0,
+              "reasons": [
+                "explicit-collection"
+              ]
+            },
+            {
+              "path": "number_image/a6f7e9fe82e7a7c2c10684a35da0c168.jpg",
+              "score": 1000.0,
+              "reasons": [
+                "explicit-collection"
+              ]
+            },
+            {
+              "path": "number_image/font-so-ao-bong-da-just-play-striker.jpg",
+              "score": 1000.0,
+              "reasons": [
+                "explicit-collection"
+              ]
+            },
+            {
+              "path": "number_image/images-2.jpeg",
+              "score": 1000.0,
+              "reasons": [
+                "explicit-collection"
+              ]
+            },
+            {
+              "path": "number_image/images-3.jpeg",
+              "score": 1000.0,
+              "reasons": [
+                "explicit-collection"
+              ]
+            },
+            {
+              "path": "number_image/images.jpeg",
+              "score": 1000.0,
+              "reasons": [
+                "explicit-collection"
+              ]
+            },
+            {
+              "path": "number_image/images.png",
+              "score": 1000.0,
+              "reasons": [
+                "explicit-collection"
+              ]
+            },
+            {
+              "path": "number_image/istockphoto.jpg",
+              "score": 1000.0,
+              "reasons": [
+                "explicit-collection"
+              ]
+            },
+            {
+              "path": "number_image/z6473302936020ddbffee85ca2f2a3c657182a830d94ad-1743844193.png",
+              "score": 1000.0,
+              "reasons": [
+                "explicit-collection"
+              ]
+            }
+          ],
+          "evidences": []
+        }
+      }
+    },
+    {
+      "id": "6",
+      "answer": "Not enough data to answer.",
+      "evidences": [],
+      "scores": [],
+      "dag": {
+        "decomposition_source": "llm",
+        "contract": {
+          "language": "same as the Vietnamese question",
+          "answer_format": "uppercase_name",
+          "key_terms": [
+            "học",
+            "bổng",
+            "ngoài",
+            "ngân",
+            "sách",
+            "nào",
+            "đại",
+            "quốc",
+            "gia",
+            "nội",
+            "lượng",
+            "suất",
+            "trao",
+            "nhiều",
+            "nhất"
+          ]
+        },
+        "nodes": [
+          {
+            "id": "node1",
+            "question": "Liệt kê các học bổng ngoài ngân sách của Đại học Quốc gia Hà Nội.",
+            "depends_on": [],
+            "retrieval_query": "Liệt kê các học bổng ngoài ngân sách của Đại học Quốc gia Hà Nội.\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: uppercase_name\n- Key original terms: học, bổng, ngoài, ngân, sách, nào, đại, quốc, gia, nội, lượng, suất, trao, nhiều, nhất\n\nOriginal question: Học bổng ngoài ngân sách nào của Đại học Quốc gia Hà Nội có số lượng suất trao nhiều nhất? Yêu cầu trả về duy nhất tên học bổng viết dưới dạng chữ hoa, không kèm theo tên quốc gia.",
+            "retrieval_queries": [
+              "Liệt kê các học bổng ngoài ngân sách của Đại học Quốc gia Hà Nội.\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: uppercase_name\n- Key original terms: học, bổng, ngoài, ngân, sách, nào, đại, quốc, gia, nội, lượng, suất, trao, nhiều, nhất",
+              "Liệt kê các học bổng ngoài ngân sách của Đại học Quốc gia Hà Nội.\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: uppercase_name\n- Key original terms: học, bổng, ngoài, ngân, sách, nào, đại, quốc, gia, nội, lượng, suất, trao, nhiều, nhất\n\nOriginal question: Học bổng ngoài ngân sách nào của Đại học Quốc gia Hà Nội có số lượng suất trao nhiều nhất? Yêu cầu trả về duy nhất tên học bổng viết dưới dạng chữ hoa, không kèm theo tên quốc gia."
+            ],
+            "attempts": 2,
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 94.0698607647815,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 94.01192401077833,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 93.4804674585802,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 87.54979744758892,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 82.81659642257806,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 81.43840911780363,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 80.12247956733344,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/TONG-HOP-QUIZ.docx",
+                "score": 71.55624203525423,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 139.39188054878304,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 125.11833279756137,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 112.90458210045675,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 107.21882173901024,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 102.88560692109691,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 100.10834300580711,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 95.80464436360896,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh3sửa.ppt",
+                "score": 89.9787451682232,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 89.46709163403119,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "node2",
+            "question": "Xác định số lượng suất trao cho mỗi học bổng trong danh sách ở node1.",
+            "depends_on": [
+              "node1"
+            ],
+            "retrieval_query": "Xác định số lượng suất trao cho mỗi học bổng trong danh sách ở node1.\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: uppercase_name\n- Key original terms: học, bổng, ngoài, ngân, sách, nào, đại, quốc, gia, nội, lượng, suất, trao, nhiều, nhất\n\nOriginal question: Học bổng ngoài ngân sách nào của Đại học Quốc gia Hà Nội có số lượng suất trao nhiều nhất? Yêu cầu trả về duy nhất tên học bổng viết dưới dạng chữ hoa, không kèm theo tên quốc gia.",
+            "retrieval_queries": [
+              "Xác định số lượng suất trao cho mỗi học bổng trong danh sách ở node1.\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: uppercase_name\n- Key original terms: học, bổng, ngoài, ngân, sách, nào, đại, quốc, gia, nội, lượng, suất, trao, nhiều, nhất",
+              "Xác định số lượng suất trao cho mỗi học bổng trong danh sách ở node1.\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: uppercase_name\n- Key original terms: học, bổng, ngoài, ngân, sách, nào, đại, quốc, gia, nội, lượng, suất, trao, nhiều, nhất\n\nOriginal question: Học bổng ngoài ngân sách nào của Đại học Quốc gia Hà Nội có số lượng suất trao nhiều nhất? Yêu cầu trả về duy nhất tên học bổng viết dưới dạng chữ hoa, không kèm theo tên quốc gia."
+            ],
+            "attempts": 2,
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 87.83588148373067,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 84.14737978786326,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 79.19898009218815,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 79.09631910046141,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 75.50278524815633,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 75.15676464025982,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 69.93378220015136,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 68.62597344451464,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 133.01589069768525,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 129.59433343421526,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 110.4551796593176,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 109.06451411343356,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/TONG-HOP-QUIZ.docx",
+                "score": 106.22552339382032,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 98.77521968397132,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh3sửa.ppt",
+                "score": 95.88919277015377,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 89.85707359977162,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh3sửa.ppt",
+                "score": 85.40043713431874,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "node3",
+            "question": "Tìm học bổng có số lượng suất trao nhiều nhất từ kết quả node2.",
+            "depends_on": [
+              "node2"
+            ],
+            "retrieval_query": "Tìm học bổng có số lượng suất trao nhiều nhất từ kết quả node2.\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: uppercase_name\n- Key original terms: học, bổng, ngoài, ngân, sách, nào, đại, quốc, gia, nội, lượng, suất, trao, nhiều, nhất\n\nOriginal question: Học bổng ngoài ngân sách nào của Đại học Quốc gia Hà Nội có số lượng suất trao nhiều nhất? Yêu cầu trả về duy nhất tên học bổng viết dưới dạng chữ hoa, không kèm theo tên quốc gia.",
+            "retrieval_queries": [
+              "Tìm học bổng có số lượng suất trao nhiều nhất từ kết quả node2.\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: uppercase_name\n- Key original terms: học, bổng, ngoài, ngân, sách, nào, đại, quốc, gia, nội, lượng, suất, trao, nhiều, nhất",
+              "Tìm học bổng có số lượng suất trao nhiều nhất từ kết quả node2.\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: uppercase_name\n- Key original terms: học, bổng, ngoài, ngân, sách, nào, đại, quốc, gia, nội, lượng, suất, trao, nhiều, nhất\n\nOriginal question: Học bổng ngoài ngân sách nào của Đại học Quốc gia Hà Nội có số lượng suất trao nhiều nhất? Yêu cầu trả về duy nhất tên học bổng viết dưới dạng chữ hoa, không kèm theo tên quốc gia."
+            ],
+            "attempts": 2,
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 89.24833897412961,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 87.0683238390588,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 85.89250032704291,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 80.686673679162,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 79.27571444637873,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 77.2619204629752,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 74.2451225743724,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 73.13235401403,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 136.83962380635796,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 123.34439374015189,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/TONG-HOP-QUIZ.docx",
+                "score": 114.05770569455629,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 106.19529716075857,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 100.31925759893315,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 99.5434241807153,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh3sửa.ppt",
+                "score": 95.58551258208523,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh3sửa.ppt",
+                "score": 92.76357962565837,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "node4",
+            "question": "Trả về tên học bổng viết hoa, không kèm theo tên quốc gia.",
+            "depends_on": [
+              "node3"
+            ],
+            "retrieval_query": "Trả về tên học bổng viết hoa, không kèm theo tên quốc gia.\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: uppercase_name\n- Key original terms: học, bổng, ngoài, ngân, sách, nào, đại, quốc, gia, nội, lượng, suất, trao, nhiều, nhất\n\nOriginal question: Học bổng ngoài ngân sách nào của Đại học Quốc gia Hà Nội có số lượng suất trao nhiều nhất? Yêu cầu trả về duy nhất tên học bổng viết dưới dạng chữ hoa, không kèm theo tên quốc gia.",
+            "retrieval_queries": [
+              "Trả về tên học bổng viết hoa, không kèm theo tên quốc gia.\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: uppercase_name\n- Key original terms: học, bổng, ngoài, ngân, sách, nào, đại, quốc, gia, nội, lượng, suất, trao, nhiều, nhất",
+              "Trả về tên học bổng viết hoa, không kèm theo tên quốc gia.\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: uppercase_name\n- Key original terms: học, bổng, ngoài, ngân, sách, nào, đại, quốc, gia, nội, lượng, suất, trao, nhiều, nhất\n\nOriginal question: Học bổng ngoài ngân sách nào của Đại học Quốc gia Hà Nội có số lượng suất trao nhiều nhất? Yêu cầu trả về duy nhất tên học bổng viết dưới dạng chữ hoa, không kèm theo tên quốc gia."
+            ],
+            "attempts": 2,
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 90.48467367016138,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 89.30492514020754,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 79.77254049362686,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 71.20398194062341,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 69.53206392181994,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 69.16211375804896,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 65.91928619792895,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 65.28732961158018,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 131.04911132810219,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 116.68320123369043,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 115.94555466944082,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/TONG-HOP-QUIZ.docx",
+                "score": 109.05427830172222,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 100.63935710252072,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 99.21893523524135,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 96.59474056085416,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 89.01103247527611,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh3sửa.ppt",
+                "score": 85.47556940102933,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 85.41017107873716,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "final",
+            "question": "Học bổng ngoài ngân sách nào của Đại học Quốc gia Hà Nội có số lượng suất trao nhiều nhất? Yêu cầu trả về duy nhất tên học bổng viết dưới dạng chữ hoa, không kèm theo tên quốc gia.",
+            "depends_on": [
+              "node1",
+              "node2",
+              "node3",
+              "node4"
+            ],
+            "retrieval_query": "Học bổng ngoài ngân sách nào của Đại học Quốc gia Hà Nội có số lượng suất trao nhiều nhất? Yêu cầu trả về duy nhất tên học bổng viết dưới dạng chữ hoa, không kèm theo tên quốc gia.\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: uppercase_name\n- Key original terms: học, bổng, ngoài, ngân, sách, nào, đại, quốc, gia, nội, lượng, suất, trao, nhiều, nhất",
+            "retrieval_queries": [
+              "Học bổng ngoài ngân sách nào của Đại học Quốc gia Hà Nội có số lượng suất trao nhiều nhất? Yêu cầu trả về duy nhất tên học bổng viết dưới dạng chữ hoa, không kèm theo tên quốc gia.\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: uppercase_name\n- Key original terms: học, bổng, ngoài, ngân, sách, nào, đại, quốc, gia, nội, lượng, suất, trao, nhiều, nhất",
+              "Học bổng ngoài ngân sách nào của Đại học Quốc gia Hà Nội có số lượng suất trao nhiều nhất? Yêu cầu trả về duy nhất tên học bổng viết dưới dạng chữ hoa, không kèm theo tên quốc gia.\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: uppercase_name\n- Key original terms: học, bổng, ngoài, ngân, sách, nào, đại, quốc, gia, nội, lượng, suất, trao, nhiều, nhất"
+            ],
+            "attempts": 2,
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 159.7300295876384,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 119.385393559975,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 111.8885391468464,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 111.12388016383436,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 107.94254554933929,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 105.30795785614853,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 99.71025747667514,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 98.97631692349817,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/TONG-HOP-QUIZ.docx",
+                "score": 98.31873397827886,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 93.81903578635968,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 93.52493398637631,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 91.82449928756375,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 81.82135848255226,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 81.68408519989936,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh3sửa.ppt",
+                "score": 80.08071155141498,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh3sửa.ppt",
+                "score": 75.89626081552375,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          }
+        ],
+        "fallback": {
+          "id": "direct_fallback",
+          "question": "Học bổng ngoài ngân sách nào của Đại học Quốc gia Hà Nội có số lượng suất trao nhiều nhất? Yêu cầu trả về duy nhất tên học bổng viết dưới dạng chữ hoa, không kèm theo tên quốc gia.",
+          "retrieval_query": "Học bổng ngoài ngân sách nào của Đại học Quốc gia Hà Nội có số lượng suất trao nhiều nhất? Yêu cầu trả về duy nhất tên học bổng viết dưới dạng chữ hoa, không kèm theo tên quốc gia.\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: uppercase_name\n- Key original terms: học, bổng, ngoài, ngân, sách, nào, đại, quốc, gia, nội, lượng, suất, trao, nhiều, nhất",
+          "answer": "Not enough data to answer.",
+          "retrieved_evidences": [
+            {
+              "path": "KTCT/Chương1.docx",
+              "score": 159.7300295876384,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+              "score": 119.385393559975,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/Chương1.docx",
+              "score": 111.8885391468464,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/2NewCH4-2019sửa.ppt",
+              "score": 111.12388016383436,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+              "score": 107.94254554933929,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/2NewCH4-2019sửa.ppt",
+              "score": 105.30795785614853,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "iSE-AXIOM-Internal Intro.pdf",
+              "score": 99.71025747667514,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/đề-thi-giữa-kì.docx",
+              "score": 98.97631692349817,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/TONG-HOP-QUIZ.docx",
+              "score": 98.31873397827886,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/2 NewCh1&2sửa.ppt",
+              "score": 93.81903578635968,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+              "score": 93.52493398637631,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/2 NewCh1&2sửa.ppt",
+              "score": 91.82449928756375,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+              "score": 81.82135848255226,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "iSE-AXIOM-Internal Intro.pdf",
+              "score": 81.68408519989936,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/2NewCh3sửa.ppt",
+              "score": 80.08071155141498,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/2NewCh3sửa.ppt",
+              "score": 75.89626081552375,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            }
+          ],
+          "evidences": []
+        }
+      }
+    },
+    {
+      "id": "9",
+      "answer": "Not enough data to answer.",
+      "evidences": [],
+      "scores": [],
+      "dag": {
+        "decomposition_source": "llm",
+        "contract": {
+          "language": "same as the user question",
+          "answer_format": "natural_language",
+          "key_terms": [
+            "city",
+            "contained",
+            "both",
+            "southern",
+            "western",
+            "hemispheres",
+            "has",
+            "highest",
+            "population"
+          ]
+        },
+        "nodes": [
+          {
+            "id": "n1",
+            "question": "Welche Städte liegen im südlichen Hemisphäre?",
+            "depends_on": [],
+            "retrieval_query": "Welche Städte liegen im südlichen Hemisphäre?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Key original terms: city, contained, both, southern, western, hemispheres, has, highest, population\n\nOriginal question: What city contained in both the southern and western hemispheres has the highest population?",
+            "retrieval_queries": [
+              "Welche Städte liegen im südlichen Hemisphäre?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Key original terms: city, contained, both, southern, western, hemispheres, has, highest, population",
+              "Welche Städte liegen im südlichen Hemisphäre?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Key original terms: city, contained, both, southern, western, hemispheres, has, highest, population\n\nOriginal question: What city contained in both the southern and western hemispheres has the highest population?"
+            ],
+            "attempts": 2,
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 65.26384487618711,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/city_departments_in_current_budget.csv",
+                "score": 64.55777580772842,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 57.18709238960541,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "05_city_bus_schedule_redesign.txt",
+                "score": 52.57833602041333,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "05_city_bus_schedule_redesign.txt",
+                "score": 52.324686236213545,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/city_departments_in_current_budget.csv",
+                "score": 50.35500596563126,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 49.46660037850236,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 48.371400621899134,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/bitconnect_price.csv",
+                "score": 74.51153937577416,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/radiocarbon_database_regional.xlsx",
+                "score": 67.59152311248565,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 67.4748709599649,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 62.767778879585634,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/roman_cities.csv",
+                "score": 62.752241414638306,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "关羽 - 维基百科，自由的百科全书.html",
+                "score": 61.66064285288584,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "03_mountain_farming_climate_shift.txt",
+                "score": 59.68789743073624,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "诸葛亮 - 维基百科，自由的百科全书.html",
+                "score": 58.21947665601691,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "n2",
+            "question": "Welche Städte liegen im westlichen Hemisphäre?",
+            "depends_on": [],
+            "retrieval_query": "Welche Städte liegen im westlichen Hemisphäre?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Key original terms: city, contained, both, southern, western, hemispheres, has, highest, population\n\nOriginal question: What city contained in both the southern and western hemispheres has the highest population?",
+            "retrieval_queries": [
+              "Welche Städte liegen im westlichen Hemisphäre?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Key original terms: city, contained, both, southern, western, hemispheres, has, highest, population",
+              "Welche Städte liegen im westlichen Hemisphäre?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Key original terms: city, contained, both, southern, western, hemispheres, has, highest, population\n\nOriginal question: What city contained in both the southern and western hemispheres has the highest population?"
+            ],
+            "attempts": 2,
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 65.26181294987735,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/city_departments_in_current_budget.csv",
+                "score": 64.36038305777207,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 56.85564798120175,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "05_city_bus_schedule_redesign.txt",
+                "score": 52.64898998206033,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "05_city_bus_schedule_redesign.txt",
+                "score": 52.19868291139033,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/city_departments_in_current_budget.csv",
+                "score": 50.434494401416075,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 49.92646923936072,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 48.15884823328421,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/bitconnect_price.csv",
+                "score": 74.27058201535728,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/radiocarbon_database_regional.xlsx",
+                "score": 67.35349077078615,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 67.2184486379556,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 62.9768639916516,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/roman_cities.csv",
+                "score": 62.666386105283465,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "关羽 - 维基百科，自由的百科全书.html",
+                "score": 61.925006372294064,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "03_mountain_farming_climate_shift.txt",
+                "score": 59.67023700927031,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "诸葛亮 - 维基百科，自由的百科全书.html",
+                "score": 58.36262145574949,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "n3",
+            "question": "Welche Städte befinden sich sowohl im südlichen als auch im westlichen Hemisphäre?",
+            "depends_on": [
+              "n1",
+              "n2"
+            ],
+            "retrieval_query": "Welche Städte befinden sich sowohl im südlichen als auch im westlichen Hemisphäre?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Key original terms: city, contained, both, southern, western, hemispheres, has, highest, population\n\nOriginal question: What city contained in both the southern and western hemispheres has the highest population?",
+            "retrieval_queries": [
+              "Welche Städte befinden sich sowohl im südlichen als auch im westlichen Hemisphäre?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Key original terms: city, contained, both, southern, western, hemispheres, has, highest, population",
+              "Welche Städte befinden sich sowohl im südlichen als auch im westlichen Hemisphäre?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Key original terms: city, contained, both, southern, western, hemispheres, has, highest, population\n\nOriginal question: What city contained in both the southern and western hemispheres has the highest population?"
+            ],
+            "attempts": 2,
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 65.15958894980939,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/city_departments_in_current_budget.csv",
+                "score": 64.47895845901851,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 56.75014736265831,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "05_city_bus_schedule_redesign.txt",
+                "score": 52.55788320382336,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "05_city_bus_schedule_redesign.txt",
+                "score": 52.282804622408946,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/city_departments_in_current_budget.csv",
+                "score": 50.725116410600265,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/radiocarbon_database_regional.xlsx",
+                "score": 50.31295012110303,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 49.137022543706536,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 84.09043743634717,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/bitconnect_price.csv",
+                "score": 74.37637520052533,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 67.37543407971478,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 66.48803407443206,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "关羽 - 维基百科，自由的百科全书.html",
+                "score": 66.16248087295402,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/roman_cities.csv",
+                "score": 63.067063010042716,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "诸葛亮 - 维基百科，自由的百科全书.html",
+                "score": 62.40662913240234,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/cms_hospital_readmissions.csv",
+                "score": 60.603607828957884,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "n4",
+            "question": "Wie hoch ist die Bevölkerung jeder dieser Städte?",
+            "depends_on": [
+              "n3"
+            ],
+            "retrieval_query": "Wie hoch ist die Bevölkerung jeder dieser Städte?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Key original terms: city, contained, both, southern, western, hemispheres, has, highest, population\n\nOriginal question: What city contained in both the southern and western hemispheres has the highest population?",
+            "retrieval_queries": [
+              "Wie hoch ist die Bevölkerung jeder dieser Städte?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Key original terms: city, contained, both, southern, western, hemispheres, has, highest, population",
+              "Wie hoch ist die Bevölkerung jeder dieser Städte?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Key original terms: city, contained, both, southern, western, hemispheres, has, highest, population\n\nOriginal question: What city contained in both the southern and western hemispheres has the highest population?"
+            ],
+            "attempts": 2,
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "da-dev-tables/city_departments_in_current_budget.csv",
+                "score": 68.27738292100436,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 65.80839960269878,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "05_city_bus_schedule_redesign.txt",
+                "score": 57.3174899783193,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 56.864536842651866,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "05_city_bus_schedule_redesign.txt",
+                "score": 56.53475494442499,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/city_departments_in_current_budget.csv",
+                "score": 54.73219012633961,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 53.05615812213321,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 52.03556733716206,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/bitconnect_price.csv",
+                "score": 74.95725203499954,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/radiocarbon_database_regional.xlsx",
+                "score": 67.55944788004072,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/roman_cities.csv",
+                "score": 67.3158796325721,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 67.25049146802913,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/country_vaccinations.csv",
+                "score": 67.17206459067368,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "关羽 - 维基百科，自由的百科全书.html",
+                "score": 66.26732972657614,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "03_mountain_farming_climate_shift.txt",
+                "score": 64.26872861463794,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "诸葛亮 - 维基百科，自由的百科全书.html",
+                "score": 62.58482108259211,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "n5",
+            "question": "What city contained in both the southern and western hemispheres has the highest population?",
+            "depends_on": [
+              "n4",
+              "n1",
+              "n2",
+              "n3"
+            ],
+            "retrieval_query": "What city contained in both the southern and western hemispheres has the highest population?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Key original terms: city, contained, both, southern, western, hemispheres, has, highest, population",
+            "retrieval_queries": [
+              "What city contained in both the southern and western hemispheres has the highest population?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Key original terms: city, contained, both, southern, western, hemispheres, has, highest, population",
+              "What city contained in both the southern and western hemispheres has the highest population?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Key original terms: city, contained, both, southern, western, hemispheres, has, highest, population"
+            ],
+            "attempts": 2,
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "da-dev-tables/city_departments_in_current_budget.csv",
+                "score": 98.23511458284929,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 81.08037682185923,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/city_departments_in_current_budget.csv",
+                "score": 79.92084558868162,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 77.8188549635693,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "05_city_bus_schedule_redesign.txt",
+                "score": 77.67282293070872,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 76.56671392870926,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "05_city_bus_schedule_redesign.txt",
+                "score": 74.71327190742343,
+                "reasons": [
+                  "filename",
+                  "path-token",
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "da-dev-tables/bitconnect_price.csv",
+                "score": 74.65248103139314,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/radiocarbon_database_regional.xlsx",
+                "score": 66.7865971363049,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 65.01220287211255,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "archeology/roman_cities.csv",
+                "score": 62.59778748374801,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "关羽 - 维基百科，自由的百科全书.html",
+                "score": 61.65651536736288,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "03_mountain_farming_climate_shift.txt",
+                "score": 60.496649821271625,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 60.10235015763275,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "诸葛亮 - 维基百科，自由的百科全书.html",
+                "score": 58.31130781938574,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "01_smart_library_renovation.txt",
+                "score": 56.46534076186299,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          }
+        ],
+        "fallback": {
+          "id": "direct_fallback",
+          "question": "What city contained in both the southern and western hemispheres has the highest population?",
+          "retrieval_query": "What city contained in both the southern and western hemispheres has the highest population?\n\nQuestion contract:\n- Answer language: same as the user question\n- Required answer format: natural_language\n- Key original terms: city, contained, both, southern, western, hemispheres, has, highest, population",
+          "answer": "Not enough data to answer.",
+          "retrieved_evidences": [
+            {
+              "path": "da-dev-tables/city_departments_in_current_budget.csv",
+              "score": 98.23511458284929,
+              "reasons": [
+                "filename",
+                "path-token",
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/đề-thi-giữa-kì.docx",
+              "score": 81.08037682185923,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "da-dev-tables/city_departments_in_current_budget.csv",
+              "score": 79.92084558868162,
+              "reasons": [
+                "filename",
+                "path-token",
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "01_smart_library_renovation.txt",
+              "score": 77.8188549635693,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "05_city_bus_schedule_redesign.txt",
+              "score": 77.67282293070872,
+              "reasons": [
+                "filename",
+                "path-token",
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "iSE-AXIOM-Internal Intro.pdf",
+              "score": 76.56671392870926,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "05_city_bus_schedule_redesign.txt",
+              "score": 74.71327190742343,
+              "reasons": [
+                "filename",
+                "path-token",
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "da-dev-tables/bitconnect_price.csv",
+              "score": 74.65248103139314,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "archeology/radiocarbon_database_regional.xlsx",
+              "score": 66.7865971363049,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "iSE-AXIOM-Internal Intro.pdf",
+              "score": 65.01220287211255,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "archeology/roman_cities.csv",
+              "score": 62.59778748374801,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "关羽 - 维基百科，自由的百科全书.html",
+              "score": 61.65651536736288,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "03_mountain_farming_climate_shift.txt",
+              "score": 60.496649821271625,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "ise.md",
+              "score": 60.10235015763275,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "诸葛亮 - 维基百科，自由的百科全书.html",
+              "score": 58.31130781938574,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "01_smart_library_renovation.txt",
+              "score": 56.46534076186299,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            }
+          ],
+          "evidences": []
+        }
+      }
+    },
+    {
+      "id": "15",
+      "answer": "Not enough data to answer.",
+      "evidences": [],
+      "scores": [],
+      "dag": {
+        "decomposition_source": "llm",
+        "contract": {
+          "language": "same as the Vietnamese question",
+          "answer_format": "natural_language",
+          "key_terms": [
+            "hãng",
+            "hàng",
+            "không",
+            "xuất",
+            "hiện",
+            "trong",
+            "báo",
+            "cáo",
+            "nghiên",
+            "cứu",
+            "tài",
+            "chính",
+            "ngành",
+            "việt"
+          ]
+        },
+        "nodes": [
+          {
+            "id": "node1",
+            "question": "Báo cáo nghiên cứu tài chính ngành hàng không của Việt Nam là gì?",
+            "depends_on": [],
+            "retrieval_query": "Báo cáo nghiên cứu tài chính ngành hàng không của Việt Nam là gì?\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: natural_language\n- Key original terms: hãng, hàng, không, xuất, hiện, trong, báo, cáo, nghiên, cứu, tài, chính, ngành, việt\n\nOriginal question: Các hãng hàng không xuất hiện trong báo cáo nghiên cứu tài chính ngành hàng không của Việt Nam là gì?",
+            "retrieval_queries": [
+              "Báo cáo nghiên cứu tài chính ngành hàng không của Việt Nam là gì?\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: natural_language\n- Key original terms: hãng, hàng, không, xuất, hiện, trong, báo, cáo, nghiên, cứu, tài, chính, ngành, việt",
+              "Báo cáo nghiên cứu tài chính ngành hàng không của Việt Nam là gì?\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: natural_language\n- Key original terms: hãng, hàng, không, xuất, hiện, trong, báo, cáo, nghiên, cứu, tài, chính, ngành, việt\n\nOriginal question: Các hãng hàng không xuất hiện trong báo cáo nghiên cứu tài chính ngành hàng không của Việt Nam là gì?"
+            ],
+            "attempts": 2,
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 105.63363445597484,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 91.9437756088776,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 87.78720387680897,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 85.45441983925579,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 83.71619412804614,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 80.38476996559224,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 79.52820436635596,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 78.561972912404,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 117.33323927794144,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/TONG-HOP-QUIZ.docx",
+                "score": 115.99781027764404,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/TONG-HOP-QUIZ.docx",
+                "score": 111.4162500918693,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 111.23418025041384,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 99.55816464158642,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 95.17779160835761,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 95.02036648657703,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "ise.md",
+                "score": 93.59529890814969,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "node2",
+            "question": "Các hãng hàng không xuất hiện trong báo cáo đó là gì?",
+            "depends_on": [
+              "node1"
+            ],
+            "retrieval_query": "Các hãng hàng không xuất hiện trong báo cáo đó là gì?\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: natural_language\n- Key original terms: hãng, hàng, không, xuất, hiện, trong, báo, cáo, nghiên, cứu, tài, chính, ngành, việt\n\nOriginal question: Các hãng hàng không xuất hiện trong báo cáo nghiên cứu tài chính ngành hàng không của Việt Nam là gì?",
+            "retrieval_queries": [
+              "Các hãng hàng không xuất hiện trong báo cáo đó là gì?\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: natural_language\n- Key original terms: hãng, hàng, không, xuất, hiện, trong, báo, cáo, nghiên, cứu, tài, chính, ngành, việt",
+              "Các hãng hàng không xuất hiện trong báo cáo đó là gì?\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: natural_language\n- Key original terms: hãng, hàng, không, xuất, hiện, trong, báo, cáo, nghiên, cứu, tài, chính, ngành, việt\n\nOriginal question: Các hãng hàng không xuất hiện trong báo cáo nghiên cứu tài chính ngành hàng không của Việt Nam là gì?"
+            ],
+            "attempts": 2,
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 103.6394320519512,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 89.81688413482841,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 82.55535703271158,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 82.32375862762788,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 79.29335248720237,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/TONG-HOP-QUIZ.docx",
+                "score": 73.98174468400398,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 73.91474788783403,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 73.2498773324048,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 112.30640640633716,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 111.47044801982959,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/TONG-HOP-QUIZ.docx",
+                "score": 109.4869914424184,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 105.18381739872005,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 100.20786117977832,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh3sửa.ppt",
+                "score": 97.22844425978893,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 94.24119560090654,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh3sửa.ppt",
+                "score": 91.70399645712789,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          },
+          {
+            "id": "node3",
+            "question": "Các hãng hàng không xuất hiện trong báo cáo nghiên cứu tài chính ngành hàng không của Việt Nam là gì?",
+            "depends_on": [
+              "node2"
+            ],
+            "retrieval_query": "Các hãng hàng không xuất hiện trong báo cáo nghiên cứu tài chính ngành hàng không của Việt Nam là gì?\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: natural_language\n- Key original terms: hãng, hàng, không, xuất, hiện, trong, báo, cáo, nghiên, cứu, tài, chính, ngành, việt",
+            "retrieval_queries": [
+              "Các hãng hàng không xuất hiện trong báo cáo nghiên cứu tài chính ngành hàng không của Việt Nam là gì?\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: natural_language\n- Key original terms: hãng, hàng, không, xuất, hiện, trong, báo, cáo, nghiên, cứu, tài, chính, ngành, việt",
+              "Các hãng hàng không xuất hiện trong báo cáo nghiên cứu tài chính ngành hàng không của Việt Nam là gì?\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: natural_language\n- Key original terms: hãng, hàng, không, xuất, hiện, trong, báo, cáo, nghiên, cứu, tài, chính, ngành, việt"
+            ],
+            "attempts": 2,
+            "answer": "Not enough data to answer.",
+            "retrieved_evidences": [
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 126.02215564766871,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+                "score": 113.54732820996615,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 102.81054237925746,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 94.7568260346474,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/TONG-HOP-QUIZ.docx",
+                "score": 92.57925786149157,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 92.03240561011084,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/TONG-HOP-QUIZ.docx",
+                "score": 91.48048021535638,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/Chương1.docx",
+                "score": 91.2209145840325,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCH4-2019sửa.ppt",
+                "score": 90.35515632162792,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 88.83352494808737,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2 NewCh1&2sửa.ppt",
+                "score": 88.73816281546901,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/đề-thi-giữa-kì.docx",
+                "score": 84.25496206036932,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 77.21750347328211,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh3sửa.ppt",
+                "score": 76.12613405499229,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+                "score": 75.55945556930223,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              },
+              {
+                "path": "iSE-AXIOM-Internal Intro.pdf",
+                "score": 73.7880635135933,
+                "reasons": [
+                  "source",
+                  "tfidf",
+                  "embedding"
+                ]
+              }
+            ],
+            "evidences": []
+          }
+        ],
+        "fallback": {
+          "id": "direct_fallback",
+          "question": "Các hãng hàng không xuất hiện trong báo cáo nghiên cứu tài chính ngành hàng không của Việt Nam là gì?",
+          "retrieval_query": "Các hãng hàng không xuất hiện trong báo cáo nghiên cứu tài chính ngành hàng không của Việt Nam là gì?\n\nQuestion contract:\n- Answer language: same as the Vietnamese question\n- Required answer format: natural_language\n- Key original terms: hãng, hàng, không, xuất, hiện, trong, báo, cáo, nghiên, cứu, tài, chính, ngành, việt",
+          "answer": "Not enough data to answer.",
+          "retrieved_evidences": [
+            {
+              "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+              "score": 126.02215564766871,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/GIAO-TRINH-KHONG-CHUYEN.pdf",
+              "score": 113.54732820996615,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/2NewCH4-2019sửa.ppt",
+              "score": 102.81054237925746,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/Chương1.docx",
+              "score": 94.7568260346474,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/TONG-HOP-QUIZ.docx",
+              "score": 92.57925786149157,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "iSE-AXIOM-Internal Intro.pdf",
+              "score": 92.03240561011084,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/TONG-HOP-QUIZ.docx",
+              "score": 91.48048021535638,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/Chương1.docx",
+              "score": 91.2209145840325,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/2NewCH4-2019sửa.ppt",
+              "score": 90.35515632162792,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/2 NewCh1&2sửa.ppt",
+              "score": 88.83352494808737,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/2 NewCh1&2sửa.ppt",
+              "score": 88.73816281546901,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/đề-thi-giữa-kì.docx",
+              "score": 84.25496206036932,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+              "score": 77.21750347328211,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/2NewCh3sửa.ppt",
+              "score": 76.12613405499229,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "KTCT/2NewCh5KTTTrXHCNsửa.ppt",
+              "score": 75.55945556930223,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            },
+            {
+              "path": "iSE-AXIOM-Internal Intro.pdf",
+              "score": 73.7880635135933,
+              "reasons": [
+                "source",
+                "tfidf",
+                "embedding"
+              ]
+            }
+          ],
+          "evidences": []
+        }
+      }
+    }
+  ]
+}

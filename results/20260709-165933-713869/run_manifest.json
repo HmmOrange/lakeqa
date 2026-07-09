@@ -1,0 +1,18 @@
+{
+  "run_dir": "results\\20260709-165933-713869",
+  "submission": "results\\20260709-165933-713869\\submission.csv",
+  "root_submission": "submission.csv",
+  "lake": "Data-Lake",
+  "questions": "0.Sample_Data - Sample Data.csv",
+  "workdir": ".lakeqa",
+  "config": "lakeqa/config.yaml",
+  "started_at": "2026-07-09T16:59:33.713869+07:00",
+  "steps": [
+    "answer",
+    "validate",
+    "evaluate"
+  ],
+  "root_submission_copied": true,
+  "completed_at": "2026-07-09T17:05:50.258454+07:00",
+  "elapsed_seconds": 376.546
+}

@@ -5,7 +5,7 @@ from typing import Any
 from ..indexing.audio import AudioClient
 from ..model_client import ModelClient, audio_part
 from ..models import FileRecord
-from ..text import compact_answer
+from ..text import compact_answer, is_abstention
 
 
 def solve_audio(question: str, audio: list[FileRecord], config: dict[str, Any]) -> str | None:
@@ -36,7 +36,7 @@ def _answer_from_audio(question: str, audio: list[FileRecord], config: dict[str,
         content.append({"type": "text", "text": f"File: {record.path}"})
         content.append(audio_part(record.abs_path))
     reply = client.chat([{"role": "user", "content": content}], timeout=180)
-    return compact_answer(reply) if reply and reply.strip() != "Not enough data to answer." else None
+    return compact_answer(reply) if not is_abstention(reply) else None
 
 
 def _answer_from_transcripts(question: str, audio: list[FileRecord], config: dict[str, Any]) -> str | None:
@@ -57,7 +57,10 @@ def _answer_from_transcripts(question: str, audio: list[FileRecord], config: dic
         [
             {
                 "role": "system",
-                "content": "Answer the question using only the audio transcripts. Return only the answer.",
+                "content": (
+                    "Answer the question using only the audio transcripts. Return only the answer. "
+                    "If the transcripts are insufficient, answer exactly: Not enough data to answer."
+                ),
             },
             {
                 "role": "user",
@@ -66,4 +69,4 @@ def _answer_from_transcripts(question: str, audio: list[FileRecord], config: dic
         ],
         timeout=90,
     )
-    return compact_answer(reply) if reply else None
+    return compact_answer(reply) if not is_abstention(reply) else None

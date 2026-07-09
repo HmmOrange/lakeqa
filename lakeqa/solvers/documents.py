@@ -18,7 +18,13 @@ def solve_from_context(question: str, evidences: list[Evidence], workdir: Path, 
         [
             {
                 "role": "system",
-                "content": "Answer from the provided data-lake context only. If the context is insufficient, answer exactly: Not enough data to answer. Return only the answer.",
+                "content": (
+                    "Answer from the provided data-lake context only. "
+                    "The question may include a Question contract; obey its language, source, modality, and format constraints exactly. "
+                    "Use known intermediate answers when they are supported by the context. "
+                    "If the context is insufficient, answer exactly: Not enough data to answer. "
+                    "Return only the answer."
+                ),
             },
             {"role": "user", "content": f"Question:\n{question}\n\nContext:\n{context}"},
         ]

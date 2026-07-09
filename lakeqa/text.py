@@ -30,3 +30,19 @@ def compact_answer(value: str) -> str:
     value = repair_mojibake(str(value)).strip()
     value = re.sub(r"\s+", " ", value)
     return value if value else "Not enough data to answer."
+
+
+def is_abstention(value: str | None) -> bool:
+    if not value or not value.strip():
+        return True
+    text = normalize_text(value).replace("’", "'").replace("‘", "'").strip(" .!?:;\"'")
+    if text == "not enough data to answer":
+        return True
+    patterns = (
+        r"^(?:i (?:could not|couldn't|cannot|can't|was unable to) (?:find|determine|answer)).*",
+        r"^(?:the )?(?:provided )?(?:data|context|document|file|image|audio|transcript) "
+        r"(?:does not|doesn't|did not|didn't) (?:mention|provide|contain|include).*",
+        r"^(?:no|insufficient) (?:relevant )?(?:data|information|evidence)(?: is| was)? (?:available|provided|found).*",
+        r"^(?:unable|impossible) to (?:answer|determine).*",
+    )
+    return any(re.fullmatch(pattern, text) for pattern in patterns)

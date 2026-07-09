@@ -1,0 +1,41 @@
+step: Installing LakeQA
+command: C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Scripts\python.exe -m pip install -e .
+returncode: 1
+
+stdout:
+Obtaining file:///C:/Users/ADMIN/Documents/Data-Lake-20260622T160416Z-3-001
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'error'
+
+
+stderr:
+  error: subprocess-exited-with-error
+  
+  pip subprocess to install build dependencies did not run successfully.
+  exit code: 1
+  
+  [10 lines of output]
+  WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x0000023149F29D60>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed')': /simple/setuptools/
+  WARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x000002314989FA70>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed')': /simple/setuptools/
+  WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x000002314A097B30>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed')': /simple/setuptools/
+  WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x000002314A097E90>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed')': /simple/setuptools/
+  WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<pip._vendor.urllib3.connection.HTTPSConnection object at 0x000002314A097E00>: Failed to establish a new connection: [Errno 11001] getaddrinfo failed')': /simple/setuptools/
+  ERROR: Could not find a version that satisfies the requirement setuptools>=69 (from versions: none)
+  ERROR: No matching distribution found for setuptools>=69
+  
+  [notice] A new release of pip is available: 24.0 -> 26.1.2
+  [notice] To update, run: C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Scripts\python.exe -m pip install --upgrade pip
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+error: subprocess-exited-with-error
+
+pip subprocess to install build dependencies did not run successfully.
+exit code: 1
+
+See above for output.
+
+note: This error originates from a subprocess, and is likely not a problem with pip.
+
+[notice] A new release of pip is available: 24.0 -> 26.1.2
+[notice] To update, run: C:\Users\ADMIN\Documents\Data-Lake-20260622T160416Z-3-001\.venv\Scripts\python.exe -m pip install --upgrade pip
